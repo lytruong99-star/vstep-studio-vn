@@ -1567,3 +1567,2823 @@ Ultimately, when healthcare, workplaces, and urban spaces evolve in tandem with 
     }
   }
 ];
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-01");
+  exam.reading = [exam.reading,
+  {
+    "title": "The answers nobody marked",
+    "topicVi": "Sai lệch do cách chọn mẫu đánh giá",
+    "wordCount": 537,
+    "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-r0p1\">When the admissions office at the fictional North Quay Institute introduced a program to flag applications for closer reading, it was careful about the language of its announcement. The program would advise, the announcement said, while people would continue to decide. On paper this distinction was clear. In practice an adviser can exercise considerable influence without making a single final decision. An application marked for discussion would occupy several minutes of a meeting. An unmarked one might pass across a reader's desk in the time it took to reach for the next folder. The question was therefore less who signed the decision than what the signatory had been invited to notice.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-r0p2\">To check the system, the institute asked two experienced tutors to examine a hundred flagged applications independently. They agreed that most deserved the extra attention. A report described this agreement as evidence that the system was finding the right cases. That statement was defensible within limits. It told the reader something about the files the program selected. It said nothing directly about files it had left alone. Imagine judging the accuracy of a lost-property office solely by inspecting the umbrellas on its shelves. Even if every umbrella there belonged to someone who had reported a loss, there might still be dozens waiting in railway carriages.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-r0p3\">A tutor called Malik proposed reading a random sample from the unmarked pile. His suggestion met a practical objection. There were so many more unmarked files that a sample small enough for staff to read might contain very few interesting cases. Increasing the sample would take time away from current applicants. Malik accepted this difficulty, but objected to treating it as evidence that no problem existed. He suggested a modest initial sample and a clear statement about how much uncertainty would remain. A result that was too uncertain to support a confident conclusion could still guide the design of the next check.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-r0p4\">Something unexpected happened during that first check. The tutors disagreed about a group of applications from people returning to education after work. One tutor regarded a long break in formal study as a reason to look more closely. The other looked for evidence of recent independent learning and found it in descriptions of work. Neither was accusing the other of careless reading. They were applying different interpretations of what counted as preparation. Calling one tutor's judgement the correct answer would make the figures tidier, but it would also quietly settle a question that the admissions committee had never discussed.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-r0p5\">The committee consequently separated two tasks that had previously appeared under the single heading of accuracy. It would ask whether the program consistently followed the agreed reading policy and, separately, whether that policy directed attention to the evidence the institute valued. Adjusting the program might improve the first without resolving the second. A committee member who had hoped for a straightforward comparison of machine and human performance found the outcome disappointing. Malik saw a different benefit. A device introduced to spare readers from reconsidering familiar decisions had forced them to explain those decisions more precisely. Whether this amounted to progress would depend, he added, on what happened to the applicants whose files were now being read in a different light.</mark></p>",
+    "questions": [
+      {
+        "stem": "How could the program influence decisions without formally making them?",
+        "options": [
+          "It could sign files after meetings.",
+          "It could remove tutors from the committee.",
+          "It could redistribute readers' attention.",
+          "It could rewrite an applicant's statement."
+        ],
+        "answer": 2,
+        "explainVi": "Gắn cờ quyết định hồ sơ nào được thảo luận lâu, qua đó định hướng điều người ký chú ý.",
+        "id": "c1-01-q11",
+        "qNum": 11,
+        "type": "Inference",
+        "evidenceId": "c1-01-r0p1"
+      },
+      {
+        "stem": "Who is “the signatory” in the final sentence?",
+        "options": [
+          "The software supplier",
+          "The person formally approving the decision",
+          "The applicant who wrote the file",
+          "The officer writing the announcement"
+        ],
+        "answer": 1,
+        "explainVi": "Đoạn văn đối chiếu người ký quyết định với hệ thống định hướng sự chú ý của họ.",
+        "id": "c1-01-q12",
+        "qNum": 12,
+        "type": "Reference",
+        "evidenceId": "c1-01-r0p1"
+      },
+      {
+        "stem": "Which claim did the tutors' first check directly support?",
+        "options": [
+          "All deserving cases had been flagged.",
+          "Unmarked cases required no reading.",
+          "Human decisions were equally accurate.",
+          "Many selected files merited attention."
+        ],
+        "answer": 3,
+        "explainVi": "Họ chỉ đọc hồ sơ đã gắn cờ nên chỉ kết luận được về nhóm đó.",
+        "id": "c1-01-q13",
+        "qNum": 13,
+        "type": "Scope",
+        "evidenceId": "c1-01-r0p2"
+      },
+      {
+        "stem": "What do umbrellas left in railway carriages represent?",
+        "options": [
+          "Cases warranting attention that were never selected",
+          "Applications already judged correctly",
+          "Flagged files that need no further review",
+          "Tutors whose judgements conflict"
+        ],
+        "answer": 0,
+        "explainVi": "Ô còn trên tàu tương ứng trường hợp cần xét nhưng chưa lọt vào nhóm được kiểm.",
+        "id": "c1-01-q14",
+        "qNum": 14,
+        "type": "Analogy",
+        "evidenceId": "c1-01-r0p2"
+      },
+      {
+        "stem": "Why might a feasible random sample prove inconclusive?",
+        "options": [
+          "Tutors could identify every applicant.",
+          "Relevant exceptions might be too rare in it.",
+          "The program selected files at random.",
+          "All unmarked applications had been destroyed."
+        ],
+        "answer": 1,
+        "explainVi": "Mẫu nhỏ từ nhóm lớn có thể chứa rất ít trường hợp đáng chú ý.",
+        "id": "c1-01-q15",
+        "qNum": 15,
+        "type": "Reasoning",
+        "evidenceId": "c1-01-r0p3"
+      },
+      {
+        "stem": "How does Malik respond to the cost objection?",
+        "options": [
+          "By demanding an immediate census",
+          "By treating uncertainty as proof of failure",
+          "By proposing a limited check with explicit uncertainty",
+          "By transferring every decision to the program"
+        ],
+        "answer": 2,
+        "explainVi": "Ông chấp nhận khó khăn và đề nghị mẫu bước đầu kèm nêu rõ bất định.",
+        "id": "c1-01-q16",
+        "qNum": 16,
+        "type": "Attitude",
+        "evidenceId": "c1-01-r0p3"
+      },
+      {
+        "stem": "What did the disagreement over returning learners expose?",
+        "options": [
+          "A data-entry error",
+          "An attempt to mislead the tutors",
+          "A conflict over who signed the report",
+          "An unsettled meaning of academic preparation"
+        ],
+        "answer": 3,
+        "explainVi": "Hai người coi trọng khoảng nghỉ học và bằng chứng tự học khác nhau.",
+        "id": "c1-01-q17",
+        "qNum": 17,
+        "type": "Inference",
+        "evidenceId": "c1-01-r0p4"
+      },
+      {
+        "stem": "Why would naming one tutor's judgement correct be consequential?",
+        "options": [
+          "It would implicitly set a policy standard.",
+          "It would require every applicant to reapply.",
+          "It would make random sampling impossible.",
+          "It would show both tutors read carelessly."
+        ],
+        "answer": 0,
+        "explainVi": "Chọn đáp án chuẩn sẽ ngầm giải quyết câu hỏi chính sách mà hội đồng chưa bàn.",
+        "id": "c1-01-q18",
+        "qNum": 18,
+        "type": "Implication",
+        "evidenceId": "c1-01-r0p4"
+      },
+      {
+        "stem": "Which change could improve consistency while leaving the policy question open?",
+        "options": [
+          "Inviting applicants to chair meetings",
+          "Making the program follow existing guidance more faithfully",
+          "Removing reading criteria entirely",
+          "Asking tutors to ignore all flags"
+        ],
+        "answer": 1,
+        "explainVi": "Tuân thủ quy tắc tốt hơn không xác nhận quy tắc coi trọng đúng bằng chứng.",
+        "id": "c1-01-q19",
+        "qNum": 19,
+        "type": "Distinction",
+        "evidenceId": "c1-01-r0p5"
+      },
+      {
+        "stem": "What qualification does Malik attach to his positive interpretation?",
+        "options": [
+          "A smaller sample would always be better.",
+          "Tutors must agree before assessing any file.",
+          "Clearer reasoning matters insofar as it affects applicants in practice.",
+          "The software must ultimately replace human review."
+        ],
+        "answer": 2,
+        "explainVi": "Malik nói tiến bộ còn tùy điều thực sự xảy ra với ứng viên được đọc theo cách mới.",
+        "id": "c1-01-q20",
+        "qNum": 20,
+        "type": "Attitude",
+        "evidenceId": "c1-01-r0p5"
+      }
+    ]
+  }
+];
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-01");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "A caption with two authors",
+  "topicVi": "Quyết định biên tập trong phụ đề tự động",
+  "wordCount": 522,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q21p1\">Before the Marlow Archive began putting its interviews online, its catalogue identified recordings by speaker, date and subject. A visitor who wanted to find an account of the old fish market might spend an afternoon listening. Automatic captions promised to turn that afternoon into a search lasting seconds. The first demonstration was impressive: a researcher entered the name of a street and heard a shopkeeper describing it in her own voice. What the demonstration did not reveal was how the researcher would discover a street whose name the system had failed to recognise. A successful search announced itself; an unsuccessful one might leave no trace of the question that had been asked.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q21p2\">Volunteers were invited to correct the captions. One changed a sentence from “we used to wait for the bell” to “we used to wait for Belle”. She knew that Belle had driven the market bus. The correction transformed a vague reference to a sound into a precise reference to a person. Another volunteer, hearing the same passage, thought there really had been a bell at the depot. Neither interpretation was absurd. The recording included a laugh immediately after the disputed word, and the interviewer had moved on without asking what the speaker meant. Turning the preferred reading into ordinary printed text would remove any sign that a choice had been made.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q21p3\">The archive considered displaying a confidence percentage beside each word. This appealed to the engineer, whose software already produced such figures, but it did not answer the volunteers' disagreement. A percentage described how readily the system had selected one string of sounds over another. It could not say whether a local historian possessed relevant knowledge about a bus driver or whether a visitor might read a capital letter as proof of identity. Indeed, a confident mistake was precisely the kind that an editor rushing through a long transcript might be least inclined to inspect.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q21p4\">A different arrangement emerged from a test with readers. The main caption kept the volunteers' preferred interpretation, while a small note at the disputed point gave the alternative and linked to the original sound. The archive indexed both forms. Someone searching for a depot bell might now find an account of a bus driver, which was an inconvenience, but they could listen and decide whether it belonged in their research. The staff chose to accept a few irrelevant results in order to reduce the risk that relevant ones disappeared without anyone knowing. They did not apply this treatment to every word, reserving it for alternatives that changed an identifiable person, place or event.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q21p5\">The greatest surprise came after the new catalogue opened. A relative of the driver supplied a dated photograph with the bus registration visible. It supported Belle's connection to the market without establishing what the interviewee had intended on that particular occasion. The archive added the photograph to the note and kept both readings. Some visitors found this indecisive. For the archivist, however, preserving the difference between evidence about the world and evidence about a particular utterance was part of making the past searchable without pretending that it had suddenly become perfectly legible.</mark></p>",
+  "questions": [
+    {
+      "qNum": 21,
+      "id": "c1-01-q21i0",
+      "evidenceId": "c1-01-q21p1",
+      "type": "Inference",
+      "stem": "Which limitation was least visible in the demonstration?",
+      "options": [
+        "The delay before audio began playing",
+        "The number of interviews indexed",
+        "Relevant recordings omitted by a search",
+        "The absence of speakers' voices"
+      ],
+      "answer": 2,
+      "explainVi": "Tìm thành công thì thấy ngay; tên bị nhận sai có thể làm mất kết quả mà không ai biết."
+    },
+    {
+      "qNum": 22,
+      "id": "c1-01-q21i1",
+      "evidenceId": "c1-01-q21p1",
+      "type": "Purpose",
+      "stem": "Why contrast an afternoon with seconds?",
+      "options": [
+        "To show what made automated indexing attractive",
+        "To establish the ideal interview length",
+        "To measure how often searches failed",
+        "To show that the catalogue already indexed every word"
+      ],
+      "answer": 0,
+      "explainVi": "So sánh làm rõ lợi ích thời gian mà phụ đề hứa hẹn."
+    },
+    {
+      "qNum": 23,
+      "id": "c1-01-q21i2",
+      "evidenceId": "c1-01-q21p2",
+      "type": "Implication",
+      "stem": "What would an unqualified printed correction conceal?",
+      "options": [
+        "The identity of the interviewer",
+        "The fact that a bus existed",
+        "The time of the recording",
+        "The interpretive decision behind the capital letter"
+      ],
+      "answer": 3,
+      "explainVi": "Viết Belle như chữ thông thường che việc người sửa đã chọn một cách hiểu."
+    },
+    {
+      "qNum": 24,
+      "id": "c1-01-q21i3",
+      "evidenceId": "c1-01-q21p2",
+      "type": "Evidence",
+      "stem": "Why did the recording itself fail to settle the dispute?",
+      "options": [
+        "The original tape had been erased",
+        "The speaker's reference was never clarified",
+        "Both volunteers had missed the laugh",
+        "The interview explicitly named two drivers"
+      ],
+      "answer": 1,
+      "explainVi": "Sau tiếng cười, người phỏng vấn chuyển chủ đề mà không làm rõ."
+    },
+    {
+      "qNum": 25,
+      "id": "c1-01-q21i4",
+      "evidenceId": "c1-01-q21p3",
+      "type": "Distinction",
+      "stem": "What did the proposed percentage primarily reflect?",
+      "options": [
+        "The system's preference among candidate forms",
+        "An expert's knowledge of local history",
+        "The probability that Belle owned a bus",
+        "The editorial importance of a word"
+      ],
+      "answer": 0,
+      "explainVi": "Điểm số mô tả quá trình chọn dạng âm của máy chứ không đánh giá tư liệu địa phương."
+    },
+    {
+      "qNum": 26,
+      "id": "c1-01-q21i5",
+      "evidenceId": "c1-01-q21p3",
+      "type": "Inference",
+      "stem": "How might confidence figures inadvertently preserve errors?",
+      "options": [
+        "Readers may refuse to hear uncertain audio",
+        "Volunteers may correct only street names",
+        "Editors may overlook confidently rendered words",
+        "Low scores necessarily indicate wrong words"
+      ],
+      "answer": 2,
+      "explainVi": "Biên tập viên vội dễ bỏ qua chỗ máy tỏ ra chắc chắn dù sai."
+    },
+    {
+      "qNum": 27,
+      "id": "c1-01-q21i6",
+      "evidenceId": "c1-01-q21p4",
+      "type": "Trade-off",
+      "stem": "What price did the archive accept for broader retrieval?",
+      "options": [
+        "Every word would need two captions",
+        "Original recordings would load more slowly",
+        "Researchers would lose access to the preferred reading",
+        "Some searches would retrieve irrelevant material"
+      ],
+      "answer": 3,
+      "explainVi": "Lập chỉ mục cả hai dạng có thể trả kết quả thừa nhưng giảm bỏ sót."
+    },
+    {
+      "qNum": 28,
+      "id": "c1-01-q21i7",
+      "evidenceId": "c1-01-q21p4",
+      "type": "Scope",
+      "stem": "Which dispute would most clearly qualify for a note?",
+      "options": [
+        "A different reading that identifies another person",
+        "A minor pause with no effect on meaning",
+        "A change of font size",
+        "A volunteer's preference for shorter sentences"
+      ],
+      "answer": 0,
+      "explainVi": "Ghi chú dành cho cách hiểu làm đổi người, địa điểm hay sự kiện có thể xác định."
+    },
+    {
+      "qNum": 29,
+      "id": "c1-01-q21i8",
+      "evidenceId": "c1-01-q21p5",
+      "type": "Evidence",
+      "stem": "What did the photograph support most directly?",
+      "options": [
+        "The intended meaning of the disputed word",
+        "The absence of a bell at the depot",
+        "A historical link between Belle and the market",
+        "The date on which the interview took place"
+      ],
+      "answer": 2,
+      "explainVi": "Ảnh chứng thực liên hệ của Belle với chợ, không chứng minh lời nói hôm đó chỉ ai."
+    },
+    {
+      "qNum": 30,
+      "id": "c1-01-q21i9",
+      "evidenceId": "c1-01-q21p5",
+      "type": "Attitude",
+      "stem": "How would the archivist defend retaining both readings?",
+      "options": [
+        "It gives each volunteer an equal vote forever",
+        "It treats all interpretations as equally probable",
+        "It postpones digitisation until proof arrives",
+        "It keeps distinct questions about evidence separate"
+      ],
+      "answer": 3,
+      "explainVi": "Lời kết phân biệt bằng chứng về thực tế lịch sử và bằng chứng về ý của một phát ngôn."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-01");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "The work inside a clean table",
+  "topicVi": "Giả định trong dữ liệu giá thuê",
+  "wordCount": 521,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q31p1\">At the foot of a published map of local rents, a line of small print thanked the volunteers who had collected the figures. There was no space to describe what collecting them involved. A volunteer seeing a flat advertised twice had to decide whether the second notice concerned the same flat at a different price or an identical flat upstairs. Someone else had to decide whether a room described as a studio but sharing a kitchen belonged with studios or with rooms. By the time the figures reached the analyst, these choices appeared as tidy rows. Their tidiness made comparison possible, but it also made the choices themselves unusually easy to forget.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q31p2\">The analyst's first map suggested that rents near the station had fallen. A volunteer remembered removing several advertisements from that area because they quoted weekly prices without saying whether bills were included. Similar advertisements outside the centre had specified the bills and consequently remained in the table. The volunteer did not claim that removing the notices had caused the apparent fall. Their prices might have been high or low. What she disputed was the assumption that applying one rule everywhere guaranteed comparable coverage everywhere. A rule can be perfectly uniform while the circumstances in which it operates vary systematically from street to street.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q31p3\">One response was to preserve every entry and let future users decide what to exclude. This had an attractive sound of openness. Yet an address that appeared three times under slightly different spellings would then count three times unless every user repeated the volunteers' work. Nor would a doubtful entry announce why it was doubtful. Returning to the original notices was sometimes impossible because landlords removed them as soon as a room was taken. Keeping everything without keeping the grounds for a decision could leave a future analyst with more material and fewer practical means of assessing it.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q31p4\">Instead the volunteers tried recording reasons beside a limited set of decisions. They first wrote a note for every doubtful case, but the task soon consumed the evenings in which they normally collected new listings. The group then concentrated on decisions likely to affect a comparison: uncertain duplicates, bills whose treatment was unclear and rooms that changed category depending on the definition chosen. A routine spelling correction did not require a paragraph. An entry whose inclusion moved a whole street from one colour band to another did. This priority reflected the purpose of the map, rather than a universal ranking of which uncertainties mattered most.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-01-q31p5\">On the revised map the area near the station appeared in two shades. One showed the result using only entries with clearly stated bills; the other showed how the result changed under a stated alternative treatment. Visitors occasionally asked which shade was the real one. The analyst replied that neither could stand for a complete survey of what tenants actually paid. Both were summaries of advertised rents under particular decisions. That reply sounded less satisfying than pointing to a single colour. It was considerably more useful to a housing group deciding whether the map justified sending someone to investigate conditions near the station.</mark></p>",
+  "questions": [
+    {
+      "qNum": 31,
+      "id": "c1-01-q31i0",
+      "evidenceId": "c1-01-q31p1",
+      "type": "Inference",
+      "stem": "What disappears most readily when a table looks tidy?",
+      "options": [
+        "The ability to compare rows",
+        "All evidence of duplicate advertisements",
+        "The judgement involved in constructing categories",
+        "The names of every neighbourhood"
+      ],
+      "answer": 2,
+      "explainVi": "Dòng dữ liệu sạch làm những lựa chọn phân loại trước đó khó thấy."
+    },
+    {
+      "qNum": 32,
+      "id": "c1-01-q31i1",
+      "evidenceId": "c1-01-q31p1",
+      "type": "Detail",
+      "stem": "What ambiguity does the shared kitchen illustrate?",
+      "options": [
+        "Whether an advertised unit belongs in a category",
+        "Whether tenants have paid rent",
+        "Whether a flat has been listed twice",
+        "Whether a station is within walking distance"
+      ],
+      "answer": 0,
+      "explainVi": "Phòng mang tên studio nhưng dùng chung bếp khiến việc phân loại không hiển nhiên."
+    },
+    {
+      "qNum": 33,
+      "id": "c1-01-q31i2",
+      "evidenceId": "c1-01-q31p2",
+      "type": "Reasoning",
+      "stem": "What did the volunteer actually challenge?",
+      "options": [
+        "The claim that excluded listings all had high rents",
+        "The claim that the station area had become dearer",
+        "The conversion of weekly rents to monthly figures",
+        "The claim that uniform rules imply equal coverage"
+      ],
+      "answer": 3,
+      "explainVi": "Cô phản đối suy luận từ quy tắc đồng nhất sang độ bao phủ đồng nhất."
+    },
+    {
+      "qNum": 34,
+      "id": "c1-01-q31i3",
+      "evidenceId": "c1-01-q31p2",
+      "type": "Qualification",
+      "stem": "Why refrain from attributing the apparent fall to exclusions?",
+      "options": [
+        "The original map showed no fall",
+        "The missing prices could pull the result in either direction",
+        "All missing notices concerned studios",
+        "The volunteer had included every notice"
+      ],
+      "answer": 1,
+      "explainVi": "Giá bị loại có thể cao hoặc thấp nên chưa biết hướng ảnh hưởng."
+    },
+    {
+      "qNum": 35,
+      "id": "c1-01-q31i4",
+      "evidenceId": "c1-01-q31p3",
+      "type": "Implication",
+      "stem": "How could a policy of retaining everything distort later analysis?",
+      "options": [
+        "Repeated listings could receive extra weight",
+        "Future users would necessarily exclude all studios",
+        "The oldest listings would automatically disappear",
+        "It would prevent future reclassification"
+      ],
+      "answer": 0,
+      "explainVi": "Các địa chỉ viết khác nhau có thể bị tính nhiều lần."
+    },
+    {
+      "qNum": 36,
+      "id": "c1-01-q31i5",
+      "evidenceId": "c1-01-q31p3",
+      "type": "Evidence",
+      "stem": "What made retrospective checking difficult?",
+      "options": [
+        "Volunteers had withheld their names",
+        "The map had no spelling corrections",
+        "Original adverts could cease to be accessible",
+        "Landlords refused to quote weekly rates"
+      ],
+      "answer": 2,
+      "explainVi": "Chủ nhà gỡ thông báo khi tìm được người thuê."
+    },
+    {
+      "qNum": 37,
+      "id": "c1-01-q31i6",
+      "evidenceId": "c1-01-q31p4",
+      "type": "Method",
+      "stem": "Why did the group narrow its note-taking?",
+      "options": [
+        "All doubtful cases had already been resolved",
+        "Users wanted the original map restored",
+        "The software limited each note to one sentence",
+        "Extensive documentation displaced collection work"
+      ],
+      "answer": 3,
+      "explainVi": "Viết hết hồ sơ nghi vấn chiếm những tối vốn dành để thu tin mới."
+    },
+    {
+      "qNum": 38,
+      "id": "c1-01-q31i7",
+      "evidenceId": "c1-01-q31p4",
+      "type": "Inference",
+      "stem": "What determined whether an uncertainty deserved a fuller account?",
+      "options": [
+        "Its likely effect on the intended comparison",
+        "The number of words in the listing",
+        "The volunteer's length of service",
+        "Whether the landlord lived locally"
+      ],
+      "answer": 0,
+      "explainVi": "Nhóm ưu tiên quyết định có thể làm đổi so sánh, như đổi màu cả phố."
+    },
+    {
+      "qNum": 39,
+      "id": "c1-01-q31i8",
+      "evidenceId": "c1-01-q31p5",
+      "type": "Interpretation",
+      "stem": "What do the two shades represent?",
+      "options": [
+        "Advertised rents versus verified payments",
+        "Old rents versus future forecasts",
+        "Results under alternative treatments of the evidence",
+        "Two independent surveys of tenants"
+      ],
+      "answer": 2,
+      "explainVi": "Hai màu diễn tả hai cách xử lý tin có phí dịch vụ không rõ."
+    },
+    {
+      "qNum": 40,
+      "id": "c1-01-q31i9",
+      "evidenceId": "c1-01-q31p5",
+      "type": "Purpose",
+      "stem": "What use of the map does the ending endorse?",
+      "options": [
+        "Settling exactly what each tenant pays",
+        "Selecting the more attractive shade as correct",
+        "Replacing local enquiries with a universal measure",
+        "Identifying a question worth investigating on the ground"
+      ],
+      "answer": 3,
+      "explainVi": "Nhóm nhà ở dùng bản đồ để quyết định có cần đi xác minh hay không."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-01");
+  const additions = [
+  {
+    "part": 0,
+    "id": "c1-01-ext-l0",
+    "title": "Dataset release",
+    "lines": [
+      {
+        "speaker": "Curator",
+        "en": "The sample on today's programme is cleared for teaching. That permission follows the sample, not the full collection from which we drew it. If your handout includes even one additional interview, send us the revised list before circulating it.",
+        "vi": "Mẫu trong chương trình hôm nay được phép dùng để dạy. Quyền đó chỉ áp dụng cho mẫu, không bao gồm cả bộ. Nếu tài liệu có thêm dù chỉ một cuộc phỏng vấn, hãy gửi lại danh sách trước khi phát."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 13,
+        "stem": "What triggers another permissions check?",
+        "options": [
+          "Changing the order of sampled interviews",
+          "Teaching the sample a second time",
+          "Removing one item from the handout",
+          "Adding material outside the approved sample"
+        ],
+        "answer": 3,
+        "explainVi": "Phải gửi lại danh sách nếu thêm một phỏng vấn ngoài mẫu."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-01-ext-l1",
+    "title": "Poster session",
+    "lines": [
+      {
+        "speaker": "Chair",
+        "en": "Your poster may remain in the hall tomorrow, but the discussion attached to it counts towards assessment only this afternoon. Leaving a voice recording is welcome as a courtesy to later visitors; it cannot substitute for answering today's questions.",
+        "vi": "Áp phích có thể để đến mai nhưng chỉ thảo luận chiều nay được đánh giá. Bản ghi âm giúp khách tới sau chứ không thay việc trả lời hôm nay."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 14,
+        "stem": "Which distinction does the chair make?",
+        "options": [
+          "Later access differs from assessed participation",
+          "Recording is preferred to live discussion",
+          "Poster design outweighs discussion",
+          "Assessment continues as long as a poster remains"
+        ],
+        "answer": 0,
+        "explainVi": "Áp phích và ghi âm vẫn có ích sau buổi, còn đánh giá cần đối đáp chiều nay."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-01-ext-l2",
+    "title": "Blind review",
+    "lines": [
+      {
+        "speaker": "Editor",
+        "en": "Please remove your name from the review copy but leave the name of the archive in your methods section. We recognise that an expert might guess your identity. Removing the archive would make the account impossible to evaluate, which is the greater difficulty here.",
+        "vi": "Hãy bỏ tên tác giả trên bản phản biện nhưng giữ tên kho tư liệu. Chuyên gia có thể đoán ra tác giả; tuy nhiên bỏ tên kho thì không đánh giá được phương pháp, vấn đề này lớn hơn."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 15,
+        "stem": "Why retain the archive name despite anonymous review?",
+        "options": [
+          "It guarantees anonymity",
+          "The archive employs every reviewer",
+          "Its methodological value outweighs a risk of identification",
+          "The author has waived review"
+        ],
+        "answer": 2,
+        "explainVi": "Biên tập viên ưu tiên đủ thông tin thẩm định dù thừa nhận rủi ro đoán danh tính."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-01-ext-l3",
+    "title": "Transcription booth",
+    "lines": [
+      {
+        "speaker": "Technician",
+        "en": "A green light means the booth is recording, not that sound is reaching it. Before your guest arrives, play back a sentence you have just recorded. A moving counter alone told last week's interviewer remarkably little.",
+        "vi": "Đèn xanh chỉ báo máy đang ghi, không chứng minh thu được âm. Hãy phát lại một câu vừa ghi trước khi khách tới. Tuần trước bộ đếm vẫn chạy nhưng không giúp người phỏng vấn biết chất lượng thu."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 16,
+        "stem": "Which check supplies the evidence the technician wants?",
+        "options": [
+          "Seeing elapsed time increase",
+          "Watching for a green lamp",
+          "Asking the guest to speak louder first",
+          "Listening to the test capture"
+        ],
+        "answer": 3,
+        "explainVi": "Phát lại mới xác nhận câu nói thực sự được thu."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-01-ext-l4",
+    "title": "Award shortlist",
+    "lines": [
+      {
+        "speaker": "Secretary",
+        "en": "We've invited comments on factual errors in the shortlist, rather than on its order. In fact the names appear alphabetically. A correction may alter eligibility, but moving a name higher on the page would confer no advantage.",
+        "vi": "Chúng tôi nhận phản ánh lỗi thông tin trong danh sách, không xét vị trí. Danh sách xếp theo bảng chữ cái. Sửa dữ kiện có thể đổi tư cách dự xét nhưng đưa tên lên trên không mang lợi thế."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 17,
+        "stem": "What would be relevant feedback?",
+        "options": [
+          "A request to promote the strongest name to first place",
+          "Evidence that a listed candidate fails a requirement",
+          "A preferred order for the interviews",
+          "An argument that the final name is disadvantaged"
+        ],
+        "answer": 1,
+        "explainVi": "Sai dữ kiện ảnh hưởng tư cách thuộc phạm vi góp ý; vị trí chỉ theo chữ cái."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "c1-01-ext-l5",
+    "title": "The fluent answer",
+    "lines": [
+      {
+        "speaker": "Mira",
+        "en": "The students rated the assistant highly for explanations. Shall we say it improved their understanding?",
+        "vi": "Sinh viên đánh giá cao lời giải thích của trợ lý. Ta viết nó cải thiện hiểu biết nhé?"
+      },
+      {
+        "speaker": "Ian",
+        "en": "I'd say they liked the explanations. They rated them before attempting anything independently. A fluent explanation can feel like an ability you haven't actually acquired.",
+        "vi": "Nên nói họ thích lời giải. Họ chấm trước khi tự làm. Lời giải trôi chảy dễ cho cảm giác mình đã có khả năng dù chưa có."
+      },
+      {
+        "speaker": "Mira",
+        "en": "Then I'll use the exercise at the end. It asks them to repeat the example with different numbers.",
+        "vi": "Vậy dùng bài cuối, yêu cầu lặp ví dụ với số khác."
+      },
+      {
+        "speaker": "Ian",
+        "en": "That would test something, certainly. But the claim in the abstract is that they can choose a method. If the exercise tells them which method to apply, we're giving away the very decision we claim they've learned.",
+        "vi": "Có kiểm tra một phần. Nhưng tóm tắt nói họ biết chọn phương pháp. Nếu đề chỉ sẵn phương pháp, ta đã cho luôn quyết định mà mình nói họ học được."
+      },
+      {
+        "speaker": "Mira",
+        "en": "I'll keep the ratings as a measure of reception and add an unfamiliar problem without a method label. A poor result won't tell us the explanations were disliked; it will answer a different question.",
+        "vi": "Mình giữ đánh giá để đo mức đón nhận, thêm bài lạ không ghi phương pháp. Làm kém không có nghĩa họ không thích lời giải mà trả lời câu hỏi khác."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 18,
+        "stem": "What conclusion does Ian initially consider warranted?",
+        "options": [
+          "Students acquired a transferable method",
+          "Students preferred independent work",
+          "Students responded favourably to the explanations",
+          "Students rated their own test performance"
+        ],
+        "answer": 2,
+        "explainVi": "Đánh giá trước thực hành chỉ cho thấy mức đón nhận tích cực."
+      },
+      {
+        "qNum": 19,
+        "stem": "What does Ian imply about fluency?",
+        "options": [
+          "It may disguise the gap between following and doing",
+          "It makes a method impossible to repeat",
+          "It indicates an independent solution",
+          "It is irrelevant to the learning experience"
+        ],
+        "answer": 0,
+        "explainVi": "Lời giải dễ theo dõi có thể tạo cảm giác đã biết tự làm."
+      },
+      {
+        "qNum": 20,
+        "stem": "Why is changing the numbers insufficient for the abstract's claim?",
+        "options": [
+          "The original example contained errors",
+          "Students know how ratings are calculated",
+          "All numerical changes alter difficulty",
+          "The exercise still chooses the method for students"
+        ],
+        "answer": 3,
+        "explainVi": "Khẳng định là tự chọn cách làm nhưng bài vẫn nêu sẵn cách."
+      },
+      {
+        "qNum": 21,
+        "stem": "How will Mira interpret a weak unfamiliar-problem result?",
+        "options": [
+          "As grounds to delete the original ratings",
+          "As proof students misunderstood the survey",
+          "As evidence about performance distinct from liking",
+          "As proof the unfamiliar task is unfair"
+        ],
+        "answer": 2,
+        "explainVi": "Hai phép đo trả lời hai câu hỏi khác nhau."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "c1-01-ext-l6",
+    "title": "An interview code",
+    "lines": [
+      {
+        "speaker": "Ana",
+        "en": "I've marked every pause in the interviews as hesitation. It gives us something countable, which the reviewers wanted.",
+        "vi": "Mình mã hóa mọi chỗ ngừng là do dự. Như thế có cái đếm được theo yêu cầu phản biện."
+      },
+      {
+        "speaker": "Duc",
+        "en": "Listen to the third one. The speaker pauses because a trolley passes. Our label assigns her an attitude she may never have held.",
+        "vi": "Nghe đoạn ba. Người nói dừng vì xe đẩy đi qua. Nhãn đang gán cho cô một thái độ có thể không tồn tại."
+      },
+      {
+        "speaker": "Ana",
+        "en": "We could delete every pause accompanied by noise.",
+        "vi": "Hay bỏ mọi chỗ ngừng kèm tiếng động."
+      },
+      {
+        "speaker": "Duc",
+        "en": "That assumes noise and uncertainty never coincide. Why not record the pause and audible event separately, then distinguish our interpretation from both?",
+        "vi": "Thế lại giả định ồn và thiếu chắc chắn không bao giờ trùng nhau. Hãy ghi chỗ ngừng và sự kiện nghe thấy riêng rồi tách nhận định khỏi cả hai."
+      },
+      {
+        "speaker": "Ana",
+        "en": "Our figures will be harder to summarise.",
+        "vi": "Số liệu sẽ khó tóm tắt hơn."
+      },
+      {
+        "speaker": "Duc",
+        "en": "Granted. But when two coders disagree we'll be able to ask whether they heard different things or interpreted the same thing differently. At present both disagreements look identical.",
+        "vi": "Đúng. Nhưng khi hai người bất đồng ta sẽ biết họ nghe khác nhau hay diễn giải cùng âm khác nhau. Giờ hai dạng bất đồng nhìn giống hệt."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 22,
+        "stem": "What motivated Ana's original coding decision?",
+        "options": [
+          "A demand for a quantifiable feature",
+          "A request to exclude all noise",
+          "Evidence that pauses always express doubt",
+          "A disagreement over interview length"
+        ],
+        "answer": 0,
+        "explainVi": "Phản biện muốn có thứ đếm được."
+      },
+      {
+        "qNum": 23,
+        "stem": "What is Duc's objection to the label on interview three?",
+        "options": [
+          "It omits the precise duration of the trolley noise",
+          "It turns an observation into an unsupported mental-state claim",
+          "It describes the interviewer's reaction",
+          "It counts the same speaker twice"
+        ],
+        "answer": 1,
+        "explainVi": "Dừng khi xe đi qua không chứng minh người nói do dự."
+      },
+      {
+        "qNum": 24,
+        "stem": "Why reject automatic deletion of noisy pauses?",
+        "options": [
+          "Noise is always evidence of uncertainty",
+          "Removing pauses would shorten the interviews",
+          "The reviewers requested identical totals",
+          "A speaker could be both uncertain and interrupted"
+        ],
+        "answer": 3,
+        "explainVi": "Hai hiện tượng có thể đồng thời xảy ra."
+      },
+      {
+        "qNum": 25,
+        "stem": "What benefit does Duc set against a less simple summary?",
+        "options": [
+          "Disagreements can be traced to observation or interpretation",
+          "All coders will reach the same conclusion",
+          "The figures will contain fewer pauses",
+          "External reviewers can skip the recordings"
+        ],
+        "answer": 0,
+        "explainVi": "Tách lớp dữ liệu giúp định vị nguồn bất đồng."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "c1-01-ext-l7",
+    "title": "The prize for the fastest answer",
+    "lines": [
+      {
+        "speaker": "Lecturer",
+        "en": "At a student contest I helped judge, competitors answered questions against a clock. We advertised the winner as the most resourceful researcher. Then a librarian asked what we meant by resourceful. In the final round a contestant recognised a quotation and typed the author's name immediately. Another checked two catalogues and discovered that the quotation appeared under different names. By then the clock had run out. The first answer matched our key. Was it better research? Possibly: recognition can reflect years of reading. But the contest had given the second student no way to earn credit for a justified reservation. We considered removing the clock, until the librarian reminded us that some real enquiries do have deadlines. The next year we kept one timed round and introduced a second round in which contestants submitted a short account of their checks. Crucially, a long list of searches earned nothing by itself. A single well-chosen comparison might settle a question more convincingly than an afternoon of browsing. The two results appeared separately. A newspaper still asked for a single winner. We gave them the contest rules and both names. That may make a poor headline, but the choice of what to combine was precisely the judgement we wanted readers to notice.",
+        "vi": "Trong cuộc thi sinh viên tôi chấm, thí sinh trả lời có tính giờ. Chúng tôi gọi người thắng là nhà nghiên cứu tháo vát nhất. Một thủ thư hỏi tháo vát nghĩa gì. Ở vòng cuối một người nhận ra trích dẫn và gõ tên tác giả ngay. Người khác tra hai mục lục, thấy trích dẫn mang hai tên khác nhau nhưng đã hết giờ. Câu đầu khớp đáp án. Có thể đó là nghiên cứu tốt vì nhận ra nhờ nhiều năm đọc. Nhưng cuộc thi không cho người thứ hai điểm vì nghi vấn có căn cứ. Định bỏ đồng hồ thì thủ thư nhắc có yêu cầu thực tế cần hạn chót. Năm sau giữ một vòng tính giờ, thêm vòng trình bày cách kiểm tra. Danh sách tìm kiếm dài tự nó không được điểm; một so sánh đúng chỗ có thể thuyết phục hơn cả buổi lướt. Hai kết quả công bố riêng. Khi báo muốn một người thắng duy nhất, chúng tôi gửi thể lệ và cả hai tên để người đọc thấy quyết định gộp tiêu chí cũng là một phán đoán."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 26,
+        "stem": "What prompted reconsideration of the prize's description?",
+        "options": [
+          "A timing device that failed in the final",
+          "A demand to disqualify the first contestant",
+          "A question about the quality it purported to measure",
+          "A complaint that the quotation was invented"
+        ],
+        "answer": 2,
+        "explainVi": "Thủ thư chất vấn nghĩa của phẩm chất tháo vát mà giải tự nhận đo."
+      },
+      {
+        "qNum": 27,
+        "stem": "Why does the lecturer concede that recognition may count?",
+        "options": [
+          "It proves the rival catalogue is wrong",
+          "It is the only useful response to a deadline",
+          "It makes checking sources unnecessary",
+          "It can embody accumulated reading experience"
+        ],
+        "answer": 3,
+        "explainVi": "Nhận ra nhanh có thể nhờ nhiều năm đọc."
+      },
+      {
+        "qNum": 28,
+        "stem": "What did the initial scoring overlook?",
+        "options": [
+          "Time saved by immediate recall",
+          "Merit in an evidence-based qualification",
+          "The need for a published answer key",
+          "Whether either student attended the final"
+        ],
+        "answer": 1,
+        "explainVi": "Thí sinh phát hiện hai tên nhưng không có cách nhận điểm cho nghi vấn."
+      },
+      {
+        "qNum": 29,
+        "stem": "What would earn credit in the new verification round?",
+        "options": [
+          "A check that materially resolves the issue",
+          "The highest number of catalogues opened",
+          "The most time spent browsing",
+          "An answer matching the fastest contestant"
+        ],
+        "answer": 0,
+        "explainVi": "Chất lượng so sánh có giá trị, không phải độ dài danh sách thao tác."
+      },
+      {
+        "qNum": 30,
+        "stem": "What is implied by sending the newspaper both names?",
+        "options": [
+          "The judges had lost the official ranking",
+          "The newspaper was expected to run a third round",
+          "Combining distinct results requires a value judgement",
+          "Both students answered at identical speeds"
+        ],
+        "answer": 2,
+        "explainVi": "Người nói muốn độc giả thấy việc gộp các tiêu chí cần quyết định chủ quan."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "c1-01-ext-l8",
+    "title": "The missing margin",
+    "lines": [
+      {
+        "speaker": "Researcher",
+        "en": "While digitising exercise books, we cropped each page to the rectangle containing the final answer. It made the files smaller and kept the handwriting easy to read on phones. A teacher then asked for the margins. She wanted to see an abandoned drawing beside an otherwise correct answer. My first reaction was that an abandoned drawing was an unreliable account of a pupil's reasoning. She agreed, which rather surprised me. What interested her was precisely the possibility that two pupils reaching the same answer had tried different representations. The sketch would give her a question to ask them; it would not answer that question on their behalf. Restoring the whole page to public view raised another issue. Some margins contained names of friends who had never agreed to appear in the collection. We therefore kept a restricted original and prepared a separate view for teaching, masking identifying details while preserving the position and sequence of the marks. This took more time than our first plan and still lost something: a masked word may have mattered to the writer. Our catalogue consequently describes what was removed. Without that note a tidy white square might be taken for a silence belonging to the pupil, when it was actually a decision belonging to us.",
+        "vi": "Khi số hóa vở bài tập chúng tôi cắt mỗi trang còn vùng đáp án cuối để giảm dung lượng và dễ đọc trên điện thoại. Một giáo viên xin xem lề có hình vẽ bị bỏ cạnh đáp án đúng. Tôi nghĩ hình bỏ dở không phản ánh chắc chắn lập luận của học sinh. Cô đồng ý, làm tôi ngạc nhiên: cô muốn xem liệu hai em cùng đáp án đã thử biểu diễn khác nhau không. Hình vẽ gợi câu hỏi để hỏi học sinh chứ không trả lời thay. Đưa cả trang ra công khai lại gặp tên bạn bè chưa đồng ý tham gia. Chúng tôi giữ bản gốc hạn chế và làm bản dạy học che thông tin định danh nhưng giữ vị trí và trình tự nét. Tốn công mà vẫn mất vài ý nghĩa vì từ bị che có thể quan trọng với người viết. Mục lục vì vậy ghi rõ thứ đã bỏ để ô trắng do người biên tập tạo ra không bị hiểu nhầm là sự im lặng của học sinh."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 31,
+        "stem": "What practical consideration shaped the initial crops?",
+        "options": [
+          "A request from the pupils' friends",
+          "A presumption that all answers were correct",
+          "A need to preserve every sketch",
+          "Legibility on small screens"
+        ],
+        "answer": 3,
+        "explainVi": "Cắt vùng đáp án giúp tệp nhỏ và dễ đọc trên điện thoại."
+      },
+      {
+        "qNum": 32,
+        "stem": "What surprised the researcher about the teacher?",
+        "options": [
+          "She accepted the sketch's limits as evidence",
+          "She preferred small files to whole pages",
+          "She could identify the pupil from handwriting",
+          "She rejected the final answer as incorrect"
+        ],
+        "answer": 0,
+        "explainVi": "Cô đồng ý hình vẽ không tự chứng minh quá trình suy nghĩ."
+      },
+      {
+        "qNum": 33,
+        "stem": "Which use of the sketch did the teacher envisage?",
+        "options": [
+          "Assigning a definitive reasoning score",
+          "Replacing discussion with visual analysis",
+          "Prompting a follow-up enquiry with the pupil",
+          "Deciding which classmate drew it"
+        ],
+        "answer": 2,
+        "explainVi": "Hình gợi câu hỏi để hỏi lại chứ không trả lời thay."
+      },
+      {
+        "qNum": 34,
+        "stem": "Why maintain different versions of a page?",
+        "options": [
+          "To compare different camera resolutions",
+          "To give each pupil an independently graded copy",
+          "To remove every uncertain mark from the original",
+          "To reconcile teaching value with third-party privacy"
+        ],
+        "answer": 3,
+        "explainVi": "Bản gốc hạn chế và bản dạy che tên giúp giữ ích lợi mà bảo vệ người ngoài."
+      },
+      {
+        "qNum": 35,
+        "stem": "What misconception is the catalogue note designed to prevent?",
+        "options": [
+          "Attributing an editorial omission to the original writer",
+          "Assuming the teacher corrected the final result",
+          "Mistaking one pupil's name for another",
+          "Believing a large file is harder to search"
+        ],
+        "answer": 0,
+        "explainVi": "Khoảng trắng do che sửa có thể bị tưởng là học sinh không viết gì."
+      }
+    ]
+  }
+];
+  for (const {part,...rec} of additions) exam.listening[part].recordings.push(rec);
+  exam.listening.forEach((p,i)=>{p.partLabel=["Part 1 • Thông báo","Part 2 • Hội thoại","Part 3 • Bài nói"][i];});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-02");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "A river in two ledgers",
+  "topicVi": "Hạch toán nước trong lưu vực",
+  "wordCount": 524,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q11p1\">When the Vale board announced that a factory had cut its summer water use in half, the photograph beside the announcement showed a shallow river running over pale stones. Readers understandably assumed that more water would now reach that particular stretch. The board had good evidence about the factory: a meter at its intake recorded half as much water passing through the gate as before. What it lacked was a corresponding measurement beside the pale stones. Between the gate and those stones lay several other users and, more importantly, the pipe through which the factory had formerly returned much of the water it took.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q11p2\">The factory had installed equipment that allowed the same water to circulate through its cooling system several times. Previously, cool water entered at one end and most of it left at the other, warmer but still flowing. Under the new arrangement less water entered, but less came out as well. This did not make the investment worthless. A smaller volume of warm discharge might itself matter to river life. It did mean that the fall at the intake could not simply be read as an equal rise downstream. The two figures belonged to different accounts, though both were commonly described as water saved.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q11p3\">A residents' group asked why the board did not just compare the river before and after installation. The engineer welcomed the question but hesitated over the word just. During the previous summer, a temporary barrier upstream had been removed and rain had fallen on fewer days but in heavier bursts. Even a perfectly maintained gauge beside the stones would record the combined effects of these changes. A nearby branch of the river without a factory might provide a comparison, provided it responded similarly to rain. Choosing it because it happened to support the board's announcement would defeat the purpose of having a comparison in the first place.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q11p4\">The discussion changed when a grower further downstream described the timing of his irrigation. He was concerned less with the total volume passing his land in a month than with whether water reached him on the two mornings when his cooperative could operate its shared pump. A monthly average that looked satisfactory to the board could conceal a serious difficulty for him. Conversely, an improvement on those two mornings might be valuable to the cooperative without making a visible difference to the monthly total. His intervention did not overturn the engineer's measurements; it supplied a reason to measure at another interval.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q11p5\">The board eventually published a revised account. It retained the clear statement about withdrawals, listed reduced warm discharge as a separate possible benefit and marked the downstream change as a question still under investigation. Some members objected that the revised headline sounded less decisive than the original. The residents' group preferred it for precisely that reason. They could now see which improvement had been observed, which was plausible and which required another season of evidence. That distinction also made it possible to support the factory's investment while asking whether the next public grant should go to the same kind of equipment or to better information about the river itself.</mark></p>",
+  "questions": [
+    {
+      "qNum": 11,
+      "id": "c1-02-q11i0",
+      "evidenceId": "c1-02-q11p1",
+      "type": "Implication",
+      "stem": "Why might the accompanying photograph mislead readers?",
+      "options": [
+        "It conceals the existence of a meter",
+        "It depicts an entirely different season as summer",
+        "It invites a local inference the intake meter cannot establish",
+        "It shows that the stones had been moved"
+      ],
+      "answer": 2,
+      "explainVi": "Ảnh gợi nước sẽ tăng ngay ở đoạn sông đó dù đồng hồ chỉ đo lượng lấy vào."
+    },
+    {
+      "qNum": 12,
+      "id": "c1-02-q11i1",
+      "evidenceId": "c1-02-q11p1",
+      "type": "Detail",
+      "stem": "Which feature between the two locations complicates the inference most directly?",
+      "options": [
+        "A pipe returning water to the river",
+        "A new gauge on the stones",
+        "A gate preventing all withdrawals",
+        "A pump owned by the board"
+      ],
+      "answer": 0,
+      "explainVi": "Nước trước kia quay lại qua ống xả nên giảm đầu vào chưa cho biết thay đổi ròng."
+    },
+    {
+      "qNum": 13,
+      "id": "c1-02-q11i2",
+      "evidenceId": "c1-02-q11p2",
+      "type": "Reasoning",
+      "stem": "Why might the investment still benefit river life?",
+      "options": [
+        "It guarantees a cooler river in every month",
+        "The factory now returns more water than it takes",
+        "The same water no longer circulates",
+        "The volume of warmed water discharged may decline"
+      ],
+      "answer": 3,
+      "explainVi": "Tác giả nêu lợi ích có thể có từ giảm nước ấm xả ra."
+    },
+    {
+      "qNum": 14,
+      "id": "c1-02-q11i3",
+      "evidenceId": "c1-02-q11p2",
+      "type": "Reference",
+      "stem": "What are the “different accounts” concerned with?",
+      "options": [
+        "Cooling costs and staff wages",
+        "Water withdrawn and water available downstream",
+        "Warm and cold rainfall",
+        "Private and publicly owned factories"
+      ],
+      "answer": 1,
+      "explainVi": "Hai đại lượng là nước lấy ở cổng và thay đổi lượng nước hạ lưu."
+    },
+    {
+      "qNum": 15,
+      "id": "c1-02-q11i4",
+      "evidenceId": "c1-02-q11p3",
+      "type": "Attitude",
+      "stem": "Why does the engineer hesitate over “just”?",
+      "options": [
+        "A time comparison would mix several influences",
+        "The gauge would be too difficult to maintain",
+        "The residents had selected a false photograph",
+        "Only rainfall totals were legally relevant"
+      ],
+      "answer": 0,
+      "explainVi": "Dỡ đập tạm và thay đổi mưa diễn ra đồng thời."
+    },
+    {
+      "qNum": 16,
+      "id": "c1-02-q11i5",
+      "evidenceId": "c1-02-q11p3",
+      "type": "Method",
+      "stem": "What would undermine a comparison with another branch?",
+      "options": [
+        "Checking whether rainfall affects both similarly",
+        "Choosing somewhere without a factory",
+        "Selecting it because its outcome favours the announcement",
+        "Collecting measurements in the same season"
+      ],
+      "answer": 2,
+      "explainVi": "Chọn theo kết quả mong muốn làm mất ý nghĩa đối chứng."
+    },
+    {
+      "qNum": 17,
+      "id": "c1-02-q11i6",
+      "evidenceId": "c1-02-q11p4",
+      "type": "Distinction",
+      "stem": "Why could a satisfactory monthly figure disappoint the grower?",
+      "options": [
+        "It excludes all water used for irrigation",
+        "It measures only water inside the factory",
+        "His cooperative can pump every morning",
+        "It might mask scarcity during his access window"
+      ],
+      "answer": 3,
+      "explainVi": "Hợp tác xã chỉ được vận hành bơm hai buổi sáng cụ thể."
+    },
+    {
+      "qNum": 18,
+      "id": "c1-02-q11i7",
+      "evidenceId": "c1-02-q11p4",
+      "type": "Function",
+      "stem": "What does the grower's intervention add?",
+      "options": [
+        "A purpose for examining a finer timescale",
+        "Proof that the meter is broken",
+        "A reason to abandon all monthly records",
+        "Evidence that the grant must be withdrawn"
+      ],
+      "answer": 0,
+      "explainVi": "Nhu cầu thực làm rõ vì sao cần khoảng đo khác."
+    },
+    {
+      "qNum": 19,
+      "id": "c1-02-q11i8",
+      "evidenceId": "c1-02-q11p5",
+      "type": "Evidence",
+      "stem": "Which benefit did the revised account present as observed?",
+      "options": [
+        "An increase at the pale stones",
+        "A measured recovery in river life",
+        "A reduction in withdrawals",
+        "A more reliable pumping schedule"
+      ],
+      "answer": 2,
+      "explainVi": "Đồng hồ xác nhận lượng lấy giảm; các lợi ích khác được phân theo mức chứng cứ."
+    },
+    {
+      "qNum": 20,
+      "id": "c1-02-q11i9",
+      "evidenceId": "c1-02-q11p5",
+      "type": "Inference",
+      "stem": "What decision does the revised account make easier to debate?",
+      "options": [
+        "Whether the original meter should be discarded",
+        "Whether every factory must abandon cooling",
+        "Whether residents should replace the board",
+        "Whether future funding should prioritise equipment or knowledge"
+      ],
+      "answer": 3,
+      "explainVi": "Minh bạch mức chứng cứ cho phép thảo luận đầu tư tiếp vào thiết bị hay đo đạc."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-02");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "A chair with a return address",
+  "topicVi": "Tái sử dụng và giá trị của khả năng sửa chữa",
+  "wordCount": 546,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q21p1\">When East Yard College ordered chairs for its new studios, the supplier offered to take each chair back whenever the college no longer wanted it. The brochure called this a circular arrangement and showed an arrow running from a classroom back to the factory. To the purchasing officer the arrow was reassuring. Too many old chairs had accumulated in a storeroom because nobody knew which replacement feet would fit them. A named destination seemed a considerable advance. A technician who repaired the college furniture noticed something else about the drawing: the arrow began with a chair leaving the classroom, as if departure were the natural beginning of its useful second life.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q21p2\">The technician asked to see a returned chair. At the factory she found several with stained seats but sound frames. Removing the seat required a special tool kept at the factory. Sending the whole chair there would certainly put it in the hands of somebody able to repair it. It would also occupy a place on a lorry on the outward journey and another on the journey back. If a technician at the college could change the seat, the same repair might require two small parcels rather than two trips by a chair. The return promise and the ability to make local repairs were therefore different benefits, though the sales material had allowed them to run together.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q21p3\">The supplier objected that tools alone would not settle the matter. A poorly fitted seat might loosen, and the factory would be blamed for a repair it had never inspected. The college accepted that objection and proposed training two named technicians. They would record the part used and the repair date, and send photographs when a fitting was unfamiliar. The supplier agreed to a trial on one condition: chairs with damaged frames would still be returned. The restriction disappointed a manager who wanted complete local independence. To the technician it was a useful recognition that having permission to open an object did not automatically confer the skill to judge every defect inside it.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q21p4\">At the end of the year the number of returns had fallen sharply. The purchasing officer initially described this as a success. Before publishing the figure, however, she remembered the chairs still locked in the old storeroom. A chair that stayed in service and a chair left unused behind a closed door both failed to appear on a return lorry. She therefore asked departments to distinguish chairs in use, chairs awaiting parts and chairs that had effectively been abandoned. The extra categories made her table longer but prevented an absence of movement from being mistaken for evidence of continued use.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q21p5\">The next contract retained the return address and added a commitment to supply parts for a stated period. It also gave the college the option of buying the specialist tool when the trial ended. The most significant change was easily missed in the final photograph, which again showed a neat row of chairs in a bright classroom. The college had acquired a choice about where the next decision would be made. For some chairs the best route might still lead back to the factory. For others the achievement would be that, years after delivery, the arrow in the brochure had still not needed to move.</mark></p>",
+  "questions": [
+    {
+      "qNum": 21,
+      "id": "c1-02-q21i0",
+      "evidenceId": "c1-02-q21p1",
+      "type": "Inference",
+      "stem": "What assumption does the technician detect in the arrow?",
+      "options": [
+        "The college already has suitable spare feet",
+        "The supplier will dispose of every chair",
+        "A chair's next useful stage starts by leaving its user",
+        "The storeroom is the agreed return destination"
+      ],
+      "answer": 2,
+      "explainVi": "Mũi tên mặc định phải rời lớp mới bắt đầu vòng đời kế tiếp."
+    },
+    {
+      "qNum": 22,
+      "id": "c1-02-q21i1",
+      "evidenceId": "c1-02-q21p1",
+      "type": "Detail",
+      "stem": "Why did the return address appeal to purchasing staff?",
+      "options": [
+        "Earlier furniture had lacked a clear route to resolution",
+        "All old chairs had broken frames",
+        "Transport had previously been free",
+        "Technicians refused to inspect stored furniture"
+      ],
+      "answer": 0,
+      "explainVi": "Ghế cũ tồn vì không rõ phụ tùng; có đầu mối tiếp nhận là tiến bộ."
+    },
+    {
+      "qNum": 23,
+      "id": "c1-02-q21i2",
+      "evidenceId": "c1-02-q21p2",
+      "type": "Reasoning",
+      "stem": "Which benefit depends on access to the specialist tool locally?",
+      "options": [
+        "Guaranteeing that no seat ever loosens",
+        "Returning damaged frames without charge",
+        "Identifying the original supplier",
+        "Avoiding shipment of the entire chair for a seat repair"
+      ],
+      "answer": 3,
+      "explainVi": "Có dụng cụ tại trường thì thay phần ghế ngồi bằng kiện nhỏ thay vì chở cả ghế."
+    },
+    {
+      "qNum": 24,
+      "id": "c1-02-q21i3",
+      "evidenceId": "c1-02-q21p2",
+      "type": "Reference",
+      "stem": "What had the sales material allowed to “run together”?",
+      "options": [
+        "Damage to frames and stains on fabric",
+        "Return arrangements and local repair capability",
+        "Outbound and inbound shipping prices",
+        "Classroom use and workshop training"
+      ],
+      "answer": 1,
+      "explainVi": "Cam kết nhận lại và khả năng sửa tại chỗ là hai lợi ích riêng."
+    },
+    {
+      "qNum": 25,
+      "id": "c1-02-q21i4",
+      "evidenceId": "c1-02-q21p3",
+      "type": "Perspective",
+      "stem": "What risk concerns the supplier?",
+      "options": [
+        "Being held responsible for unverified workmanship",
+        "The college obtaining a cheaper lorry",
+        "The technicians refusing to record dates",
+        "A shortage of undamaged frames"
+      ],
+      "answer": 0,
+      "explainVi": "Nhà máy có thể bị quy trách nhiệm nếu sửa sai mà họ chưa kiểm."
+    },
+    {
+      "qNum": 26,
+      "id": "c1-02-q21i5",
+      "evidenceId": "c1-02-q21p3",
+      "type": "Attitude",
+      "stem": "Why does the technician accept the frame restriction?",
+      "options": [
+        "It grants full local independence",
+        "It makes training unnecessary",
+        "It distinguishes access from competence to diagnose",
+        "It eliminates uncertainty about every seat"
+      ],
+      "answer": 2,
+      "explainVi": "Mở được đồ vật không đồng nghĩa đủ chuyên môn đánh giá mọi lỗi."
+    },
+    {
+      "qNum": 27,
+      "id": "c1-02-q21i6",
+      "evidenceId": "c1-02-q21p4",
+      "type": "Evidence",
+      "stem": "Why were fewer returns ambiguous?",
+      "options": [
+        "The factory had changed its address",
+        "More departments had bought new chairs",
+        "The lorries carried only tools",
+        "Idle and actively used chairs both stayed off the lorry"
+      ],
+      "answer": 3,
+      "explainVi": "Ghế đang dùng và ghế bỏ kho đều không được trả."
+    },
+    {
+      "qNum": 28,
+      "id": "c1-02-q21i7",
+      "evidenceId": "c1-02-q21p4",
+      "type": "Purpose",
+      "stem": "What did the new categories reveal that transport counts could not?",
+      "options": [
+        "The condition of the chairs' continued presence at the college",
+        "The driver's route between buildings",
+        "The precise cost of each repair",
+        "The number of original suppliers"
+      ],
+      "answer": 0,
+      "explainVi": "Phân biệt đang dùng, chờ phụ tùng và đã bỏ để giải thích số ghế còn ở trường."
+    },
+    {
+      "qNum": 29,
+      "id": "c1-02-q21i8",
+      "evidenceId": "c1-02-q21p5",
+      "type": "Detail",
+      "stem": "What did the new contract add beyond a return destination?",
+      "options": [
+        "An indefinite guarantee against staining",
+        "A requirement that every chair travel annually",
+        "A time-bound parts commitment and a tool purchase option",
+        "Ownership of the supplier's factory"
+      ],
+      "answer": 2,
+      "explainVi": "Hợp đồng bổ sung thời hạn cung ứng phụ tùng và quyền chọn mua dụng cụ."
+    },
+    {
+      "qNum": 30,
+      "id": "c1-02-q21i9",
+      "evidenceId": "c1-02-q21p5",
+      "type": "Implication",
+      "stem": "What does the final unused arrow represent?",
+      "options": [
+        "A supplier failing to honour a return",
+        "A decision to abandon all factory repair",
+        "A chair lost in the old storeroom",
+        "A chair continuing to serve without a return journey"
+      ],
+      "answer": 3,
+      "explainVi": "Với ghế còn dùng tốt nhờ sửa tại chỗ, không phải trả đi chính là kết quả mong muốn."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-02");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "Renting the right to be early",
+  "topicVi": "Lịch tiêu thụ điện và chính sách carbon",
+  "wordCount": 528,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q31p1\">The ovens at a small tile works could not simply be turned off at lunchtime and restarted when prices fell. A batch had to pass through a complete sequence of temperatures or the glaze would be uneven. The owner nevertheless joined an electricity trial that offered lower prices during hours when the regional network expected abundant wind generation. He could move the beginning of a batch even if he could not interrupt the middle. The trial leaflet described customers like him as flexible users. The description sounded like a property of the equipment. In his workshop, flexibility depended at least as much on who could arrive early enough to unlock the door.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q31p2\">During the first month the owner himself came in before dawn whenever the following day's prices were announced as favourable. The bills fell, and the network operator asked permission to use the workshop as an example in a report. The owner agreed on condition that his hours were mentioned. His sister, who kept the accounts, had noticed that a saving on electricity appeared in the ledger while the time he spent waiting for the first temperature check appeared nowhere. She did not argue that his time was worth exactly what the workshop had saved. She argued that omitting it altogether made the example difficult for another employer to interpret.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q31p3\">There was a second complication. Cheap periods did not always coincide with the cleanest periods. The trial price was set the previous afternoon using a forecast. On one memorable morning the expected wind arrived several hours late. The owner had followed the published signal perfectly and still started a batch when the network was drawing on other sources. It would be unfair to accuse him of ignoring the wind; he could not observe tomorrow's weather when deciding today's staff rota. It would be equally misleading to count every discounted unit he bought as a unit known to have been supplied by wind.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q31p4\">For the next phase, the operator proposed publishing a second record after each day, showing how actual generation had compared with the forecast. This would improve the report but could not retrospectively move a batch of tiles. A worker suggested giving the workshop a short period in which it could delay its start without losing the discount. That offered a different benefit, provided the glaze schedule and the delivery deadline still allowed enough room. Neither proposal made the other redundant. One made performance easier to evaluate, while the other changed the choice available before a decision became irreversible.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-02-q31p5\">When the final report appeared, the workshop still featured on its first page. The accompanying table now distinguished money saved, changes to working hours and the best available estimate of the electricity sources actually used. The numbers refused to tell a single uncomplicated story. For the owner's sister, that was an advantage. A bakery reading the report could ask whether its dough could wait, whether its staff could change shifts and whether the published prices were a reliable guide to the environmental outcome it cared about. To reproduce the tile works' result, it would first have to discover which part of that result it wished to reproduce.</mark></p>",
+  "questions": [
+    {
+      "qNum": 31,
+      "id": "c1-02-q31i0",
+      "evidenceId": "c1-02-q31p1",
+      "type": "Distinction",
+      "stem": "Which adjustment was technically feasible at the tile works?",
+      "options": [
+        "Pausing the glaze halfway through",
+        "Lowering every firing temperature",
+        "Changing when a batch began",
+        "Switching power sources inside the oven"
+      ],
+      "answer": 2,
+      "explainVi": "Mẻ cần chu trình liên tục nhưng có thể dời thời điểm bắt đầu."
+    },
+    {
+      "qNum": 32,
+      "id": "c1-02-q31i1",
+      "evidenceId": "c1-02-q31p1",
+      "type": "Inference",
+      "stem": "What does the reference to unlocking the door qualify?",
+      "options": [
+        "The idea that flexibility is a feature of machinery alone",
+        "The claim that wind generation is regional",
+        "The need for a complete temperature sequence",
+        "The assumption that keys should be shared"
+      ],
+      "answer": 0,
+      "explainVi": "Lịch lao động cũng quyết định khả năng linh hoạt."
+    },
+    {
+      "qNum": 33,
+      "id": "c1-02-q31i2",
+      "evidenceId": "c1-02-q31p2",
+      "type": "Purpose",
+      "stem": "Why insist that the owner's hours appear in the report?",
+      "options": [
+        "To value each hour at the price of electricity",
+        "To prove the workshop made an overall loss",
+        "To charge the network for every shift",
+        "To expose an input absent from the financial saving"
+      ],
+      "answer": 3,
+      "explainVi": "Thời gian chờ của chủ không vào sổ dù tiết kiệm tiền điện được ghi."
+    },
+    {
+      "qNum": 34,
+      "id": "c1-02-q31i3",
+      "evidenceId": "c1-02-q31p2",
+      "type": "Qualification",
+      "stem": "Which claim does the sister specifically avoid?",
+      "options": [
+        "That another employer may have different costs",
+        "That the extra time precisely cancels the bill reduction",
+        "That the ledger leaves something out",
+        "That the owner arrived before dawn"
+      ],
+      "answer": 1,
+      "explainVi": "Bà không khẳng định thời gian có giá trị đúng bằng khoản tiết kiệm."
+    },
+    {
+      "qNum": 35,
+      "id": "c1-02-q31i4",
+      "evidenceId": "c1-02-q31p3",
+      "type": "Reasoning",
+      "stem": "What does the late wind illustrate?",
+      "options": [
+        "Following a forecast signal can diverge from using actual wind generation",
+        "The owner disregarded the announced price",
+        "Lower prices necessarily predict calm weather",
+        "All early batches use the same energy mix"
+      ],
+      "answer": 0,
+      "explainVi": "Giá định trước dựa dự báo, còn gió thực đến muộn."
+    },
+    {
+      "qNum": 36,
+      "id": "c1-02-q31i5",
+      "evidenceId": "c1-02-q31p3",
+      "type": "Perspective",
+      "stem": "Why would blaming the owner be unfair?",
+      "options": [
+        "He chose the forecast model himself",
+        "He could postpone tiles after firing began",
+        "He had to schedule staff before actual conditions were known",
+        "The trial guaranteed wind at every hour"
+      ],
+      "answer": 2,
+      "explainVi": "Lập lịch khi chưa biết thời tiết thực của hôm sau."
+    },
+    {
+      "qNum": 37,
+      "id": "c1-02-q31i6",
+      "evidenceId": "c1-02-q31p4",
+      "type": "Contrast",
+      "stem": "What could the retrospective record achieve?",
+      "options": [
+        "A later start for yesterday's batch",
+        "An automatic extension to the deadline",
+        "A replacement for production planning",
+        "Better assessment of what happened"
+      ],
+      "answer": 3,
+      "explainVi": "Bản ghi sau ngày giúp đánh giá chứ không đảo ngược mẻ đã nung."
+    },
+    {
+      "qNum": 38,
+      "id": "c1-02-q31i7",
+      "evidenceId": "c1-02-q31p4",
+      "type": "Condition",
+      "stem": "What limits the usefulness of a delay window?",
+      "options": [
+        "The remaining time before technical and delivery constraints bind",
+        "The owner's ability to change past forecasts",
+        "The need for all winds to arrive late",
+        "The absence of any price differences"
+      ],
+      "answer": 0,
+      "explainVi": "Dời được nếu lịch men và hạn giao còn khoảng trống."
+    },
+    {
+      "qNum": 39,
+      "id": "c1-02-q31i8",
+      "evidenceId": "c1-02-q31p5",
+      "type": "Function",
+      "stem": "Why introduce a bakery in the last paragraph?",
+      "options": [
+        "To name the next guaranteed beneficiary",
+        "To compare the price of tiles with bread",
+        "To test how transferable the workshop's example is",
+        "To establish that dough is easier to store"
+      ],
+      "answer": 2,
+      "explainVi": "Xưởng bánh phải xem điều kiện và mục tiêu riêng trước khi áp dụng."
+    },
+    {
+      "qNum": 40,
+      "id": "c1-02-q31i9",
+      "evidenceId": "c1-02-q31p5",
+      "type": "Main idea",
+      "stem": "What makes replication a more precise question in the final report?",
+      "options": [
+        "Treating a cheaper bill as the sole measure",
+        "Publishing only the most favourable day",
+        "Giving every business the same rota",
+        "Separating financial, labour and environmental outcomes"
+      ],
+      "answer": 3,
+      "explainVi": "Tách ba loại kết quả giúp nơi khác xác định chính xác điều muốn lặp lại."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-02");
+  const additions = [
+  {
+    "part": 0,
+    "id": "c1-02-ext-l0",
+    "title": "Flood map legend",
+    "lines": [
+      {
+        "speaker": "Planner",
+        "en": "The shaded strip is where we lack reliable elevation readings. It is tempting to read a narrow strip as a narrow flood risk, but the shading indicates the reach of our uncertainty. The risk boundary will be drawn after the survey.",
+        "vi": "Dải tô màu là nơi thiếu số liệu cao độ đáng tin. Dải hẹp dễ bị tưởng là nguy cơ ngập hẹp, nhưng màu chỉ phạm vi chưa chắc chắn. Ranh giới rủi ro sẽ vẽ sau khảo sát."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 13,
+        "stem": "What does the strip delimit?",
+        "options": [
+          "Land confirmed safe from flooding",
+          "The maximum predicted flood",
+          "The boundary of a completed survey",
+          "An area with insufficient measurement"
+        ],
+        "answer": 3,
+        "explainVi": "Màu thể hiện thiếu số liệu chứ chưa khoanh vùng ngập."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-02-ext-l1",
+    "title": "Reusable crate deposit",
+    "lines": [
+      {
+        "speaker": "Clerk",
+        "en": "A deposit is refunded for a crate we can accept back into circulation. A scratched surface is immaterial; a cracked corner isn't. Please show the corner at collection rather than polishing away evidence of perfectly ordinary use.",
+        "vi": "Hoàn cọc khi thùng đủ điều kiện quay vòng. Trầy mặt không sao, góc nứt thì khác. Khi thu hãy cho xem góc thay vì đánh bóng vết dùng bình thường."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 14,
+        "stem": "What matters most when assessing the crate?",
+        "options": [
+          "Structural fitness for another trip",
+          "A surface free of visible wear",
+          "Proof of a recent cleaning",
+          "Matching every scratch to a user"
+        ],
+        "answer": 0,
+        "explainVi": "Góc nứt ảnh hưởng tái sử dụng, vết xước bề mặt thì không."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-02-ext-l2",
+    "title": "Community meter",
+    "lines": [
+      {
+        "speaker": "Coordinator",
+        "en": "Our display compares this hall with itself last winter. It doesn't compare households with one another. If your flat seems absent from the league table, that's because there is no league table, not because your meter has failed.",
+        "vi": "Bảng so hội trường này với chính nó mùa đông trước. Không xếp hạng hộ dân. Nếu không thấy căn hộ mình thì do không có bảng xếp hạng, không phải hỏng đồng hồ."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 15,
+        "stem": "Which comparison is supported by the display?",
+        "options": [
+          "One household against its neighbour",
+          "A flat meter against the hall meter",
+          "The hall's use across two winters",
+          "Different halls during the same week"
+        ],
+        "answer": 2,
+        "explainVi": "Bảng theo dõi một hội trường qua thời gian."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-02-ext-l3",
+    "title": "Consultation deadline",
+    "lines": [
+      {
+        "speaker": "Secretary",
+        "en": "Comments received after Friday cannot alter the draft being printed on Monday. They will, however, accompany it to the committee. Missing the print deadline therefore changes where your comment appears, not whether members can read it.",
+        "vi": "Ý kiến sau thứ Sáu không sửa được bản in thứ Hai nhưng sẽ đi kèm khi gửi ủy ban. Lỡ hạn in chỉ đổi nơi xuất hiện chứ thành viên vẫn đọc được."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 16,
+        "stem": "How will a late comment be treated?",
+        "options": [
+          "It will postpone printing automatically",
+          "It will be withheld from committee members",
+          "It will replace an earlier comment",
+          "It will accompany the unchanged printed draft"
+        ],
+        "answer": 3,
+        "explainVi": "Ý kiến muộn đính kèm thay vì sửa nội dung bản in."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-02-ext-l4",
+    "title": "Seed exchange",
+    "lines": [
+      {
+        "speaker": "Gardener",
+        "en": "Today's labels give the garden where the seeds were collected, not necessarily where the variety originated. If you're tracing its history, treat the label as the last address we can document, rather than a birth certificate.",
+        "vi": "Nhãn hôm nay ghi vườn thu hạt, chưa chắc là nơi giống cây bắt nguồn. Khi tìm lịch sử hãy xem đó là địa chỉ gần nhất có tư liệu, không phải giấy khai sinh."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 17,
+        "stem": "Which claim would the seed label justify?",
+        "options": [
+          "The region where the variety first developed",
+          "The immediate documented source of the seed",
+          "The age of the original plant population",
+          "An unbroken history of every transfer"
+        ],
+        "answer": 1,
+        "explainVi": "Nhãn chỉ xác nhận nơi thu hạt có chứng cứ."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "c1-02-ext-l5",
+    "title": "The replacement bottle",
+    "lines": [
+      {
+        "speaker": "Kim",
+        "en": "Our refill station sold twice as many bottles this year. I'd like the report to say we've displaced twice as many disposable ones.",
+        "vi": "Trạm nạp bán gấp đôi số chai năm nay. Mình muốn báo cáo nói đã thay thế gấp đôi chai một lần."
+      },
+      {
+        "speaker": "Lou",
+        "en": "Do we know what buyers did before? I bought one of yours when the cap on my old refillable bottle broke. I wasn't using disposables.",
+        "vi": "Ta biết trước đó khách dùng gì không? Mình mua chai của bạn vì nắp chai dùng lại cũ hỏng chứ không dùng chai một lần."
+      },
+      {
+        "speaker": "Kim",
+        "en": "We could ask whether they intend to refill it.",
+        "vi": "Có thể hỏi họ định nạp lại không."
+      },
+      {
+        "speaker": "Lou",
+        "en": "Intention helps us design the service. It doesn't tell us what actually gets replaced. Ask a sample to keep a brief diary, including days they forget their bottle. And offer spare caps; my case suggests a sale we might reasonably prefer to lose.",
+        "vi": "Ý định giúp thiết kế dịch vụ nhưng chưa cho biết thứ thực sự bị thay. Hãy mời một mẫu ghi nhật ký ngắn cả ngày quên chai. Bán nắp rời nữa; trường hợp mình cho thấy đôi khi nên mất một đơn chai."
+      },
+      {
+        "speaker": "Kim",
+        "en": "So a fall in bottle sales could mean the scheme was working better, provided people kept using the old ones. I'll keep sales in the report but change what we claim they show.",
+        "vi": "Vậy doanh số chai giảm có thể là chương trình tốt hơn nếu người ta dùng tiếp chai cũ. Mình giữ số bán nhưng sửa kết luận."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 18,
+        "stem": "Which assumption underlies Kim's initial claim?",
+        "options": [
+          "All caps fit all bottles",
+          "The diary sample is representative",
+          "Each sale substitutes for disposable use",
+          "Users never forget to refill"
+        ],
+        "answer": 2,
+        "explainVi": "Đồng nhất bán chai mới với thay được chai một lần."
+      },
+      {
+        "qNum": 19,
+        "stem": "Why does Lou mention a broken cap?",
+        "options": [
+          "To illustrate replacement within the reusable category",
+          "To criticise the price of drinking water",
+          "To prove the new bottles are faulty",
+          "To explain missing diary entries"
+        ],
+        "answer": 0,
+        "explainVi": "Lou đổi một chai dùng lại bằng chai dùng lại khác."
+      },
+      {
+        "qNum": 20,
+        "stem": "Why record days without the bottle?",
+        "options": [
+          "They prove the station is closed",
+          "They identify defective caps",
+          "They measure the shop's profit",
+          "They affect actual substitution despite good intentions"
+        ],
+        "answer": 3,
+        "explainVi": "Ngày quên chai cũng quyết định có thật sự thay đồ dùng một lần không."
+      },
+      {
+        "qNum": 21,
+        "stem": "Under what condition could lower sales be encouraging?",
+        "options": [
+          "Customers stop drinking at the station",
+          "Every buyer reports positive intentions",
+          "Existing bottles remain in use for longer",
+          "Replacement caps cost more than bottles"
+        ],
+        "answer": 2,
+        "explainVi": "Nếu nắp rời giúp tiếp tục dùng chai cũ, ít bán chai mới là dấu hiệu tốt."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "c1-02-ext-l6",
+    "title": "Meeting upstream",
+    "lines": [
+      {
+        "speaker": "Ivo",
+        "en": "All three villages attended the reservoir consultation. We can say the whole valley was represented.",
+        "vi": "Cả ba làng đều dự họp hồ chứa. Ta có thể nói toàn thung lũng đã có đại diện."
+      },
+      {
+        "speaker": "Lea",
+        "en": "Geographically, perhaps. The names on the sheet are mostly landowners. People who rent plots may have different worries, especially if compensation goes to the owner.",
+        "vi": "Về địa lý có thể đúng. Danh sách chủ yếu là chủ đất. Người thuê ruộng có lo ngại khác, nhất là nếu đền bù trả cho chủ."
+      },
+      {
+        "speaker": "Ivo",
+        "en": "The invitation was open to anyone. We sent it through each village office.",
+        "vi": "Thư mời mở cho tất cả và gửi qua văn phòng từng làng."
+      },
+      {
+        "speaker": "Lea",
+        "en": "I wouldn't describe that as exclusion by design. But the meeting was at noon on a working day. We should distinguish the invitation from the opportunity to take it up.",
+        "vi": "Mình không gọi đó là cố tình loại trừ. Nhưng họp giữa trưa ngày làm việc. Cần phân biệt được mời và có cơ hội thực sự đi dự."
+      },
+      {
+        "speaker": "Ivo",
+        "en": "Would an evening session settle it?",
+        "vi": "Họp tối sẽ giải quyết được không?"
+      },
+      {
+        "speaker": "Lea",
+        "en": "It would remove one obstacle. I'd also ask tenants where they get local news. A second invitation travelling along the same route might reach the same people twice.",
+        "vi": "Giảm được một rào cản. Nên hỏi người thuê nhận tin địa phương từ đâu. Gửi lần hai qua kênh cũ có thể chỉ tới cùng một nhóm hai lần."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 22,
+        "stem": "What does Lea concede about representation?",
+        "options": [
+          "Every village had a presence",
+          "Every livelihood had equal influence",
+          "All tenants knew the compensation rules",
+          "Attendance reflected village populations"
+        ],
+        "answer": 0,
+        "explainVi": "Lea chấp nhận đủ địa bàn nhưng chưa chắc đủ nhóm lợi ích."
+      },
+      {
+        "qNum": 23,
+        "stem": "Why might tenants view the reservoir differently?",
+        "options": [
+          "They are legally barred from meetings",
+          "Compensation may reach owners instead",
+          "They operate all village offices",
+          "They necessarily live outside the valley"
+        ],
+        "answer": 1,
+        "explainVi": "Người thuê chịu tác động nhưng tiền đền bù có thể đến chủ đất."
+      },
+      {
+        "qNum": 24,
+        "stem": "How does Lea qualify her criticism of the invitation?",
+        "options": [
+          "The invitation explicitly excluded tenants",
+          "Noon was convenient for all workers",
+          "A village office cannot send messages",
+          "Unequal access need not have been intentional"
+        ],
+        "answer": 3,
+        "explainVi": "Cô không quy động cơ cố ý mà phân biệt quyền dự với cơ hội dự."
+      },
+      {
+        "qNum": 25,
+        "stem": "What extra step would complement an evening session?",
+        "options": [
+          "Identify channels tenants actually use",
+          "Send the unchanged notice twice at noon",
+          "Count only people owning several plots",
+          "Cancel compensation discussions"
+        ],
+        "answer": 0,
+        "explainVi": "Đổi giờ chưa đủ nếu vẫn gửi kênh không tới người thuê."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "c1-02-ext-l7",
+    "title": "What happened to the scrap?",
+    "lines": [
+      {
+        "speaker": "Auditor",
+        "en": "A workshop claimed to have eliminated waste because every sack of offcuts left its gate with a buyer. When I asked where the sacks went, the owner showed me invoices. Those were good evidence that the material had changed hands. They were rather less informative about its next use. One buyer separated long pieces for a school workshop. Another accepted mixed sacks because a few useful pieces covered his costs; he disposed of the rest. From the seller's viewpoint the transactions looked identical. We asked both buyers for information, without insisting on a piece-by-piece record that would cost more than the scraps were worth. For a fortnight they weighed the fractions they used and discarded. We reported the findings as a sample, since a different order next month could produce different shapes. A manager asked whether the school deserved full credit even if pupils eventually threw their projects away. That depends on the question. If we ask whether the scraps provided another useful service, the answer may be yes. If we ask whether the material stayed in use indefinitely, a school project proves no such thing. Calling both questions recycling saves a word and loses a distinction.",
+        "vi": "Một xưởng tuyên bố hết rác vì mọi bao mảnh thừa rời xưởng đều có người mua. Hóa đơn chứng minh đổi chủ nhưng ít nói về sử dụng sau đó. Một người lấy miếng dài cho xưởng trường; người khác nhận bao lẫn vì vài miếng bán được đủ bù phí rồi bỏ phần còn lại. Với người bán hai giao dịch giống hệt. Chúng tôi hỏi cả hai mà không đòi theo dấu từng miếng đắt hơn giá phế liệu. Trong hai tuần họ cân phần dùng và bỏ. Chúng tôi ghi kết quả là mẫu vì đơn tháng sau có thể tạo hình khác. Có người hỏi trường có đáng ghi công nếu học sinh cuối cùng bỏ sản phẩm không. Tùy câu hỏi: mảnh thừa có thể đã phục vụ thêm lần nữa nhưng dự án trường không chứng minh sử dụng vô hạn. Gọi cả hai là tái chế thì ngắn mà mất phân biệt."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 26,
+        "stem": "What did the invoices establish most securely?",
+        "options": [
+          "The buyer's eventual disposal cost",
+          "The proportion reused in schools",
+          "Transfer to another holder",
+          "Elimination of the underlying waste"
+        ],
+        "answer": 2,
+        "explainVi": "Hóa đơn xác nhận đổi chủ, không xác nhận số phận vật liệu."
+      },
+      {
+        "qNum": 27,
+        "stem": "Why did one buyer accept mixed sacks?",
+        "options": [
+          "Schools demanded every shape in equal amounts",
+          "The auditor required him to accept all material",
+          "He had a use for every fragment",
+          "Valuable pieces could offset the cost of accepting the rest"
+        ],
+        "answer": 3,
+        "explainVi": "Vài miếng hữu dụng đủ bù chi phí nên vẫn nhận dù bỏ phần còn lại."
+      },
+      {
+        "qNum": 28,
+        "stem": "Why avoid tracking each separate piece?",
+        "options": [
+          "The buyers refused all weighing",
+          "The information cost would be disproportionate",
+          "Every sack had identical contents",
+          "The workshop had already closed"
+        ],
+        "answer": 1,
+        "explainVi": "Chi phí theo dõi có thể vượt giá trị mảnh vụn."
+      },
+      {
+        "qNum": 29,
+        "stem": "Why label the fortnight's result a sample?",
+        "options": [
+          "Future production may change the composition",
+          "The scales were known to be inaccurate",
+          "Only the seller supplied invoices",
+          "The school had not paid its bill"
+        ],
+        "answer": 0,
+        "explainVi": "Đơn khác tạo hình mảnh thừa khác nên kết quả không mặc nhiên đại diện mãi."
+      },
+      {
+        "qNum": 30,
+        "stem": "Which judgement does the school example support?",
+        "options": [
+          "A temporary use has no value",
+          "Any sale ensures permanent material recovery",
+          "Temporary additional usefulness and indefinite retention are different claims",
+          "Schools must store every pupil project"
+        ],
+        "answer": 2,
+        "explainVi": "Thêm một công dụng có thật nhưng không chứng minh vật liệu được giữ mãi."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "c1-02-ext-l8",
+    "title": "The unlit street",
+    "lines": [
+      {
+        "speaker": "Analyst",
+        "en": "A town replaced its street lamps and predicted lower electricity use by multiplying the old hours of operation by the new power rating. That is a perfectly respectable calculation if the hours remain constant. They did not. The council extended lighting into a previously unlit lane beside a late bus stop. Total use fell less than predicted. Some commentators called the project a failure; others pointed to passengers who no longer walked in darkness. Both sides were answering questions the original calculation had silently treated as one. To compare the hardware, we can calculate what the old lamps would have consumed while providing the new schedule. To describe the bill, we must use what the town actually bought. And to judge the decision about the lane, we need evidence about who used it and what difference lighting made to them. A councillor wanted to subtract an estimated social benefit from the electricity figure. I asked what unit the result would be in. That wasn't a joke. Putting two benefits in different columns doesn't mean refusing to choose between them. It means showing the council exactly where its political judgement enters, rather than hiding that judgement inside what looks like a meter reading.",
+        "vi": "Thị trấn thay đèn đường và dự báo điện dùng bằng số giờ cũ nhân công suất mới. Phép tính hợp lý nếu giờ giữ nguyên, nhưng hội đồng chiếu sáng thêm ngõ trước kia tối cạnh bến xe muộn. Tổng dùng giảm ít hơn dự báo. Có người gọi thất bại; người khác nói khách nay không đi trong tối. Hai bên đang trả lời các câu hỏi khác nhau. So phần cứng phải tính đèn cũ sẽ dùng bao nhiêu theo lịch mới. Mô tả hóa đơn cần điện thực mua. Đánh giá chiếu ngõ cần chứng cứ ai dùng và được lợi gì. Một nghị viên muốn lấy lợi ích xã hội ước tính trừ vào lượng điện. Tôi hỏi kết quả có đơn vị gì. Tách hai cột không có nghĩa từ chối lựa chọn mà làm rõ nơi phán đoán chính sách tham gia, không giấu nó trong thứ trông như số đọc công tơ."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 31,
+        "stem": "What assumption made the initial prediction conditional?",
+        "options": [
+          "All lanes already had identical lamps",
+          "The late bus would cease operating",
+          "Electricity prices would always fall",
+          "The service schedule would remain unchanged"
+        ],
+        "answer": 3,
+        "explainVi": "Dự báo dùng số giờ cũ nên phụ thuộc giả định giờ không đổi."
+      },
+      {
+        "qNum": 32,
+        "stem": "What explains the smaller-than-expected reduction?",
+        "options": [
+          "Lighting service was extended",
+          "The new lamps drew more power than rated",
+          "Passengers requested darker lanes",
+          "The meter excluded the bus stop"
+        ],
+        "answer": 0,
+        "explainVi": "Ngõ trước đây tối nay được chiếu nên phạm vi dịch vụ tăng."
+      },
+      {
+        "qNum": 33,
+        "stem": "Which comparison isolates the hardware change?",
+        "options": [
+          "Two actual bills with different service levels alone",
+          "Passenger counts before and after sunset",
+          "Old and new equipment under the new service schedule",
+          "The original prediction and the social benefit in one unit"
+        ],
+        "answer": 2,
+        "explainVi": "Giữ lịch chiếu như nhau rồi so đèn cũ và mới."
+      },
+      {
+        "qNum": 34,
+        "stem": "Why ask about units when social benefit is subtracted?",
+        "options": [
+          "To deny that passengers gained anything",
+          "To request a larger electricity meter",
+          "To calculate the price of a bus ticket",
+          "To expose a judgement disguised as a physical measurement"
+        ],
+        "answer": 3,
+        "explainVi": "Lợi ích xã hội không tự mang đơn vị điện; gộp cần quyết định giá trị."
+      },
+      {
+        "qNum": 35,
+        "stem": "What does the analyst expect from separate columns?",
+        "options": [
+          "A transparent basis for a policy choice",
+          "An automatic ranking free of judgement",
+          "A ban on expanding lighting services",
+          "A report concerned only with the electricity bill"
+        ],
+        "answer": 0,
+        "explainVi": "Tách chỉ số làm rõ lúc hội đồng phải lựa chọn chính sách."
+      }
+    ]
+  }
+];
+  for (const {part,...rec} of additions) exam.listening[part].recordings.push(rec);
+  exam.listening.forEach((p,i)=>{p.partLabel=["Part 1 • Thông báo","Part 2 • Hội thoại","Part 3 • Bài nói"][i];});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-03");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "The appointment that never appeared",
+  "topicVi": "Tiếp cận dịch vụ khi dân số già đi",
+  "wordCount": 514,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q11p1\">A clinic in the fictional town of Beechgate shortened its waiting list by replacing its morning telephone queue with an online appointment form. Before the change, callers regularly waited twenty minutes merely to speak to the receptionist. Afterwards, the form produced an immediate confirmation and the list of requests awaiting attention grew shorter. A newspaper reported that the clinic had finally caught up with local demand. The receptionist was less certain. Several older patients whose voices she had previously recognised every Monday no longer appeared on the list. It was possible that their need had diminished. It was also possible that the new arrangement had removed the occasion on which anyone would have noticed it.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q11p2\">To investigate, a volunteer visited the neighbourhood lunch club with a tablet. Most members could complete the form after a demonstration. The volunteer returned delighted, convinced that a short course would solve the remaining problem. One member, Mrs Bell, pointed out that the tablet belonged to the club, the demonstration had taken place in a warm room with a reliable connection, and the volunteer had read aloud a sentence printed in small grey letters. None of those conditions would necessarily be present when she needed an appointment at home. Her successful performance established that the form was usable under certain circumstances; it did not establish that those circumstances travelled home with her.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q11p3\">The clinic offered to telephone anyone who requested a call through the form. This reassured several patients who disliked describing a complicated problem in writing. It did less for those unable to reach the form at all. A patient's daughter proposed taking requests at the lunch club, where she already helped with deliveries. Other members objected that asking for help in a familiar room might reveal a private concern to neighbours. A place could be socially welcoming and still be a poor place to ask a confidential question. The daughter therefore offered to distribute cards giving a separate number, rather than collect the requests herself.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q11p4\">For a month the receptionist recorded both the route by which a request arrived and whether a patient had tried a different route first. A surprising number of apparently successful online requests had been submitted by relatives after an unsuccessful telephone call. Counting only the final route made the form appear to have replaced the telephone entirely. Counting the full sequence showed a service assembled by several people, some of whose effort never appeared in the clinic's accounts. The receptionist did not suggest assigning a cash value to every minute a daughter spent helping. She wanted the clinic to recognise what would disappear for a patient who had nobody available to ask.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q11p5\">When the waiting list next grew, the newspaper treated the rise as a return to failure. The receptionist asked for one more figure before agreeing: how many requests now came from people absent during the first month of the new system? A longer list could indeed mean slower work. It could also mean that the clinic was once again hearing from people whose silence it had prematurely counted as satisfaction.</mark></p>",
+  "questions": [
+    {
+      "qNum": 11,
+      "id": "c1-03-q11i0",
+      "evidenceId": "c1-03-q11p1",
+      "type": "Inference",
+      "stem": "What uncertainty does the receptionist identify in the shorter list?",
+      "options": [
+        "Regular patients necessarily recovered faster",
+        "Telephone staff had deleted confirmed forms",
+        "Need and visibility may have changed differently",
+        "The clinic had counted every resident twice"
+      ],
+      "answer": 2,
+      "explainVi": "Không có tên có thể do giảm nhu cầu hoặc mất cơ hội bày tỏ nhu cầu."
+    },
+    {
+      "qNum": 12,
+      "id": "c1-03-q11i1",
+      "evidenceId": "c1-03-q11p1",
+      "type": "Reference",
+      "stem": "What had previously made the absent patients noticeable?",
+      "options": [
+        "A recurring interaction with a familiar staff member",
+        "A newspaper survey of waiting times",
+        "A volunteer checking their tablet",
+        "An automatic weekly reminder"
+      ],
+      "answer": 0,
+      "explainVi": "Lễ tân nhận ra tiếng những người gọi hằng thứ Hai."
+    },
+    {
+      "qNum": 13,
+      "id": "c1-03-q11i2",
+      "evidenceId": "c1-03-q11p2",
+      "type": "Evaluation",
+      "stem": "What did the tablet demonstration actually establish?",
+      "options": [
+        "A course had removed every access barrier",
+        "Participants could repeat it unaided at home",
+        "The print was readable without assistance",
+        "Participants could complete the task with support in that setting"
+      ],
+      "answer": 3,
+      "explainVi": "Kết quả chỉ đúng dưới điều kiện cụ thể ở câu lạc bộ."
+    },
+    {
+      "qNum": 14,
+      "id": "c1-03-q11i3",
+      "evidenceId": "c1-03-q11p2",
+      "type": "Purpose",
+      "stem": "Why mention the volunteer reading grey letters aloud?",
+      "options": [
+        "To prove that every member had impaired vision",
+        "To expose assistance hidden within an apparent success",
+        "To show why the form should contain more text",
+        "To criticise the volunteer for giving incorrect information"
+      ],
+      "answer": 1,
+      "explainVi": "Đọc hộ là hỗ trợ khiến kết quả không đại diện lúc làm một mình."
+    },
+    {
+      "qNum": 15,
+      "id": "c1-03-q11i4",
+      "evidenceId": "c1-03-q11p3",
+      "type": "Limitation",
+      "stem": "Which difficulty would a callback requested online leave unresolved?",
+      "options": [
+        "Inability to initiate the digital request",
+        "Reluctance to describe a complex issue in writing",
+        "Preference for a spoken explanation after contact",
+        "Uncertainty about how to phrase a long answer"
+      ],
+      "answer": 0,
+      "explainVi": "Muốn được gọi lại vẫn phải vào được biểu mẫu."
+    },
+    {
+      "qNum": 16,
+      "id": "c1-03-q11i5",
+      "evidenceId": "c1-03-q11p3",
+      "type": "Reasoning",
+      "stem": "Why did the daughter agree to distribute cards?",
+      "options": [
+        "They removed the need for a receptionist",
+        "They authorised her to decide which cases were urgent",
+        "They allowed private contact without public disclosure at the club",
+        "They required everyone to attend the club"
+      ],
+      "answer": 2,
+      "explainVi": "Phát số riêng tránh phải công khai nhu cầu với hàng xóm."
+    },
+    {
+      "qNum": 17,
+      "id": "c1-03-q11i6",
+      "evidenceId": "c1-03-q11p4",
+      "type": "Method",
+      "stem": "Why record an earlier route as well as the successful one?",
+      "options": [
+        "To bill each relative separately",
+        "To prevent people from using more than one route",
+        "To classify all online bookings as telephone requests",
+        "To reveal work and obstacles hidden by the final channel"
+      ],
+      "answer": 3,
+      "explainVi": "Luồng trước đó cho thấy cuộc gọi thất bại và người thân đã hỗ trợ."
+    },
+    {
+      "qNum": 18,
+      "id": "c1-03-q11i7",
+      "evidenceId": "c1-03-q11p4",
+      "type": "Implication",
+      "stem": "Whose situation is particularly poorly represented by the final-route count?",
+      "options": [
+        "A person who lacks an available helper",
+        "A relative who prefers filling forms",
+        "A receptionist familiar with callers",
+        "A volunteer who owns a tablet"
+      ],
+      "answer": 0,
+      "explainVi": "Không có người giúp thì chuỗi tạo ra lượt đặt thành công có thể biến mất."
+    },
+    {
+      "qNum": 19,
+      "id": "c1-03-q11i8",
+      "evidenceId": "c1-03-q11p5",
+      "type": "Evidence",
+      "stem": "What would help distinguish restored access from slower work?",
+      "options": [
+        "The total number of cards printed",
+        "The length of the newspaper article",
+        "The return of requesters previously missing from the records",
+        "The number of new tablet models available"
+      ],
+      "answer": 2,
+      "explainVi": "Người từng vắng quay lại là dấu hiệu tiếp cận được phục hồi."
+    },
+    {
+      "qNum": 20,
+      "id": "c1-03-q11i9",
+      "evidenceId": "c1-03-q11p5",
+      "type": "Main idea",
+      "stem": "Which interpretation runs through the account?",
+      "options": [
+        "A smaller queue reliably indicates better population health",
+        "Family help is always preferable to professional contact",
+        "All waiting times should be replaced by satisfaction scores",
+        "Administrative totals reflect how needs reach the service"
+      ],
+      "answer": 3,
+      "explainVi": "Số liệu thay đổi theo cách hệ thống ghi nhận nhu cầu, không chỉ theo nhu cầu thực."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-03");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "Where the orchestra keeps its memory",
+  "topicVi": "Ký ức tập thể và việc chuyển giao vai trò",
+  "wordCount": 525,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q21p1\">When the conductor of the Harrow Lane orchestra retired, the committee offered him a comfortable seat in the audience for life. He accepted with gratitude but asked whether anyone had collected the small pencil marks on his old scores. The printed music was already in the orchestra's cupboards. The marks were something else: a reminder to wait for a door at the back of the hall to close, a circle beside an entry that the players tended to rush, and a tiny drawing of spectacles before a passage in which everyone needed to look up. No publisher could have printed those marks in advance. They belonged to the relationship between these particular players and this particular room.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q21p2\">The committee proposed scanning every marked page and placing the images in a shared folder. The new conductor welcomed the gift until she tried to use it. Some circles meant that an entry had once caused trouble; others indicated a passage that the old conductor particularly enjoyed. A mark that had reminded its maker of an entire rehearsal could tell a stranger almost nothing. Worse, a warning that had been useful five years earlier might encourage the new conductor to correct a fault the players had long since overcome. An archive could preserve the physical mark without preserving the occasion on which using it made sense.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q21p3\">A violinist suggested inviting the retired conductor to a rehearsal and asking him to stop the orchestra whenever a mark became relevant. He declined. The new conductor needed the players' attention, and two people competing to interpret every phrase would make her position impossible. Instead he offered to sit beside a student during rehearsals and write down one question per movement. After the players had gone, the student and the new conductor could choose which question, if any, deserved discussion. His experience would remain available without becoming an instruction that the group was obliged to follow.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q21p4\">At first the student selected only questions about difficult music. After several weeks she chose one about the silence before a concert began. The retired conductor had noticed that the front desk now waited for the audience to settle before tuning, whereas the old group had used tuning itself as a signal for the audience to settle. Neither convention was inherently superior. The trouble came when half the orchestra acted on one and half on the other. Remembering how things used to be helped the players identify a disagreement in the present, but it did not decide which convention they ought to adopt.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q21p5\">The committee eventually put fewer scans online than it had intended. Each selected image came with a short account of when the mark had been useful and an invitation to add a later account when circumstances changed. Several marks vanished from the performing copies altogether. The retired conductor regarded their disappearance as a compliment. His purpose had never been to make his handwriting permanent. It had been to help a group notice something at the right moment. If the players could now do that in another way, they had kept more of his work than an untouched shelf of scores would have preserved.</mark></p>",
+  "questions": [
+    {
+      "qNum": 21,
+      "id": "c1-03-q21i0",
+      "evidenceId": "c1-03-q21p1",
+      "type": "Inference",
+      "stem": "What makes the pencil marks different from published notation?",
+      "options": [
+        "They corrected errors in every printed edition",
+        "They replaced the notes played by the orchestra",
+        "Their meaning arose from local experience",
+        "They identified the owners of the instruments"
+      ],
+      "answer": 2,
+      "explainVi": "Ghi chú gắn với nhóm người và căn phòng cụ thể."
+    },
+    {
+      "qNum": 22,
+      "id": "c1-03-q21i1",
+      "evidenceId": "c1-03-q21p1",
+      "type": "Detail",
+      "stem": "What did the spectacles drawing prompt players to do?",
+      "options": [
+        "Attend visually to the conductor",
+        "Read the smaller printed notes",
+        "Wait for a door to close",
+        "Play more slowly throughout"
+      ],
+      "answer": 0,
+      "explainVi": "Hình kính đánh dấu chỗ mọi người phải nhìn lên."
+    },
+    {
+      "qNum": 23,
+      "id": "c1-03-q21i2",
+      "evidenceId": "c1-03-q21p2",
+      "type": "Reasoning",
+      "stem": "Why could an old warning actively mislead?",
+      "options": [
+        "The new conductor could not read music",
+        "The scans changed the order of movements",
+        "The players had never seen the scores",
+        "A difficulty may have ceased to exist"
+      ],
+      "answer": 3,
+      "explainVi": "Sửa lỗi cũ đã hết sẽ hướng sự chú ý sai chỗ."
+    },
+    {
+      "qNum": 24,
+      "id": "c1-03-q21i3",
+      "evidenceId": "c1-03-q21p2",
+      "type": "Reference",
+      "stem": "What is lost when only the physical mark survives?",
+      "options": [
+        "The colour of the printed page",
+        "The circumstances that made it useful",
+        "The identity of the publisher",
+        "The order of the orchestra's concerts"
+      ],
+      "answer": 1,
+      "explainVi": "Bản scan không giữ bối cảnh khiến ghi chú có ý nghĩa."
+    },
+    {
+      "qNum": 25,
+      "id": "c1-03-q21i4",
+      "evidenceId": "c1-03-q21p3",
+      "type": "Attitude",
+      "stem": "Why decline to interrupt rehearsals?",
+      "options": [
+        "To protect the new conductor's authority",
+        "To avoid having to read his old scores",
+        "To prevent students attending rehearsals",
+        "To preserve his remarks as private property"
+      ],
+      "answer": 0,
+      "explainVi": "Hai người cùng điều khiển sẽ làm khó người chỉ huy mới."
+    },
+    {
+      "qNum": 26,
+      "id": "c1-03-q21i5",
+      "evidenceId": "c1-03-q21p3",
+      "type": "Method",
+      "stem": "Who controlled whether the retired conductor's observations were pursued?",
+      "options": [
+        "The publishing committee alone",
+        "The audience at the next concert",
+        "The student and the new conductor",
+        "The retired conductor acting alone"
+      ],
+      "answer": 2,
+      "explainVi": "Họ chọn câu đáng bàn sau buổi tập, kể cả không chọn câu nào."
+    },
+    {
+      "qNum": 27,
+      "id": "c1-03-q21i6",
+      "evidenceId": "c1-03-q21p4",
+      "type": "Inference",
+      "stem": "What actually caused difficulty before tuning?",
+      "options": [
+        "The old conductor insisted on absolute silence",
+        "The audience refused to settle in either arrangement",
+        "The new players could not tune their instruments",
+        "Players expected different signals to initiate the same sequence"
+      ],
+      "answer": 3,
+      "explainVi": "Hai quy ước đều dùng được nhưng phối hợp hỏng khi nhóm theo hai cách."
+    },
+    {
+      "qNum": 28,
+      "id": "c1-03-q21i7",
+      "evidenceId": "c1-03-q21p4",
+      "type": "Function",
+      "stem": "What use did the earlier convention serve?",
+      "options": [
+        "It exposed a present coordination problem",
+        "It determined the only permissible solution",
+        "It showed audiences used to be quieter",
+        "It proved difficult music needed less rehearsal"
+      ],
+      "answer": 0,
+      "explainVi": "Nhớ cách cũ giúp nhận ra bất đồng chứ không quyết định phải chọn cách nào."
+    },
+    {
+      "qNum": 29,
+      "id": "c1-03-q21i8",
+      "evidenceId": "c1-03-q21p5",
+      "type": "Purpose",
+      "stem": "Why invite later accounts beside selected scans?",
+      "options": [
+        "To establish whose handwriting was neatest",
+        "To count how many scores were missing",
+        "To let the interpretation evolve with circumstances",
+        "To prohibit removal from performing copies"
+      ],
+      "answer": 2,
+      "explainVi": "Ghi thêm khi bối cảnh đổi giúp giữ ý nghĩa sử dụng."
+    },
+    {
+      "qNum": 30,
+      "id": "c1-03-q21i9",
+      "evidenceId": "c1-03-q21p5",
+      "type": "Attitude",
+      "stem": "Why could disappearance of a mark count as a compliment?",
+      "options": [
+        "Its author disliked having his work discussed",
+        "It guaranteed the music would never change",
+        "It made the committee's scanning cheaper",
+        "Its practical function could outlive the physical reminder"
+      ],
+      "answer": 3,
+      "explainVi": "Mục tiêu là giúp nhóm nhận biết đúng lúc; làm được bằng cách khác vẫn giữ được giá trị."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-03");
+  exam.reading = [exam.reading].flat().concat({
+  "title": "The street behind the blue line",
+  "topicVi": "Khả năng định hướng và thiết kế đô thị",
+  "wordCount": 523,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q31p1\">In a study of everyday navigation, residents of Alder Hill were asked to trace on a tablet the route they normally took to the post office. The research team was interested in older residents who had lived in the district for decades. To its surprise, several drew untidy lines, sometimes even setting off in what appeared to be the wrong direction. They nonetheless arrived at the post office punctually for the next interview. A junior researcher suggested classifying these cases as poor performance on the tablet rather than poor knowledge of the neighbourhood. Her supervisor agreed that the distinction mattered, but wanted to know what it was about the task that had created it.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q31p2\">They accompanied one participant, Gil, on his usual walk. He left his house by the kitchen door and followed the smell from a bakery before turning beside a wall that caught the morning sun. On the tablet his starting point had been a dot placed at the front entrance, on a different street. The system had given him a precise location, but not the location from which his journey normally began. His apparently incorrect first turn was perfectly sensible if one started from his kitchen. Changing the dot corrected that part of his drawing without teaching him anything new about the town.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q31p3\">Another participant could describe a route accurately while walking yet found it difficult to represent as a line viewed from above. She recognised intersections as sequences of sights: a narrow opening widened, a sign disappeared behind a tree, and a church window came into view. The researchers considered photographing every intersection and presenting the images in order. This made the task easier, but the easier task asked a different question. Recognising the next scene when it was supplied by a researcher was not the same as noticing which scene mattered while walking among passing vehicles, conversations and shop displays.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q31p4\">The town then announced that it would replace the bakery with flats. Some residents worried about losing a familiar cue. A planner suggested leaving a sign with the bakery's name on the new building. Gil appreciated the gesture but pointed out that his useful signal had been a smell arriving before he could see the building at all. The sign might preserve the street's history without preserving its function in his journey. Another resident welcomed the change because the bakery's early deliveries had often blocked a dropped kerb. The same building could be a guide to one traveller and an obstacle to another.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"c1-03-q31p5\">The researchers decided to publish two kinds of account. They kept the tablet results because being able to interpret a map mattered when someone had to find an unfamiliar place. Alongside them they described how people actually used the district, including routes that became less workable after a change in the street. They resisted combining the accounts into one score. A low score would offer little guidance about whether to teach map skills, alter a starting point or reconsider a piece of urban design. Their most informative finding was sometimes the disagreement between the accounts, precisely the detail a single number would have smoothed away.</mark></p>",
+  "questions": [
+    {
+      "qNum": 31,
+      "id": "c1-03-q31i0",
+      "evidenceId": "c1-03-q31p1",
+      "type": "Inference",
+      "stem": "What initially cast doubt on the meaning of the untidy lines?",
+      "options": [
+        "The tablet had displayed the post office twice",
+        "Researchers had forgotten to set a deadline",
+        "Participants navigated successfully to a later appointment",
+        "Most residents had recently moved in"
+      ],
+      "answer": 2,
+      "explainVi": "Họ vẽ sai lệch nhưng vẫn đến bưu điện đúng giờ."
+    },
+    {
+      "qNum": 32,
+      "id": "c1-03-q31i1",
+      "evidenceId": "c1-03-q31p1",
+      "type": "Purpose",
+      "stem": "What did the supervisor want beyond relabelling the result?",
+      "options": [
+        "An explanation of which task features produced the discrepancy",
+        "Proof that no participant had used a map",
+        "A ranking of residents by interview speed",
+        "A new post office in the same district"
+      ],
+      "answer": 0,
+      "explainVi": "Cần biết yếu tố của bài đo tạo khác biệt, không chỉ đổi tên kết quả."
+    },
+    {
+      "qNum": 33,
+      "id": "c1-03-q31i2",
+      "evidenceId": "c1-03-q31p2",
+      "type": "Reasoning",
+      "stem": "Why was the precise starting dot problematic?",
+      "options": [
+        "It lay too near the wall on his usual route",
+        "It concealed the location of the bakery",
+        "It moved whenever the tablet tilted",
+        "It represented a different exit from the one Gil used"
+      ],
+      "answer": 3,
+      "explainVi": "Điểm đặt ở cửa trước khác phố với cửa bếp thường đi."
+    },
+    {
+      "qNum": 34,
+      "id": "c1-03-q31i3",
+      "evidenceId": "c1-03-q31p2",
+      "type": "Implication",
+      "stem": "What did correcting Gil's initial turn demonstrate?",
+      "options": [
+        "He had learned a shorter way to the shops",
+        "Performance could change while knowledge stayed constant",
+        "His sense of smell was becoming stronger",
+        "The morning sun changed the map's orientation"
+      ],
+      "answer": 1,
+      "explainVi": "Dời điểm đầu cải thiện hình vẽ dù ông không học thêm địa lý."
+    },
+    {
+      "qNum": 35,
+      "id": "c1-03-q31i4",
+      "evidenceId": "c1-03-q31p3",
+      "type": "Distinction",
+      "stem": "What demand was reduced in the photograph task?",
+      "options": [
+        "Selecting a relevant cue amid distractions",
+        "Recognising the appearance of a familiar church",
+        "Remembering the sequence of images shown",
+        "Identifying whether a road was narrow"
+      ],
+      "answer": 0,
+      "explainVi": "Trình sẵn cảnh khác với tự nhận ra tín hiệu giữa nhiều tác nhân."
+    },
+    {
+      "qNum": 36,
+      "id": "c1-03-q31i5",
+      "evidenceId": "c1-03-q31p3",
+      "type": "Detail",
+      "stem": "How did the participant primarily describe intersections?",
+      "options": [
+        "Through fixed numerical bearings",
+        "Through the names of shop owners",
+        "Through unfolding visual changes",
+        "Through their distance from the post office"
+      ],
+      "answer": 2,
+      "explainVi": "Cô nhớ chuỗi cảnh mở rộng, biển khuất và cửa sổ xuất hiện."
+    },
+    {
+      "qNum": 37,
+      "id": "c1-03-q31i6",
+      "evidenceId": "c1-03-q31p4",
+      "type": "Inference",
+      "stem": "Why would the proposed sign be an incomplete substitute for Gil?",
+      "options": [
+        "He had never known the bakery's name",
+        "The proposed sign faced his kitchen door",
+        "It would reproduce the wrong smell",
+        "The old cue reached him before the building was visible"
+      ],
+      "answer": 3,
+      "explainVi": "Mùi đến trước khi nhìn thấy nên biển chỉ giữ được ký ức lịch sử."
+    },
+    {
+      "qNum": 38,
+      "id": "c1-03-q31i7",
+      "evidenceId": "c1-03-q31p4",
+      "type": "Function",
+      "stem": "What does the resident's account of deliveries qualify?",
+      "options": [
+        "The assumption that preserving the bakery aids every traveller",
+        "The belief that Gil left by the kitchen",
+        "The reliability of all morning interviews",
+        "The council's estimate of building costs"
+      ],
+      "answer": 0,
+      "explainVi": "Cùng công trình giúp người này định hướng nhưng cản người khác qua lề hạ thấp."
+    },
+    {
+      "qNum": 39,
+      "id": "c1-03-q31i8",
+      "evidenceId": "c1-03-q31p5",
+      "type": "Purpose",
+      "stem": "Why retain the tablet task in the final account?",
+      "options": [
+        "It was the only test yielding consistent scores",
+        "It measured every kind of everyday skill",
+        "Map interpretation has a use beyond familiar journeys",
+        "It identified precisely which street to rebuild"
+      ],
+      "answer": 2,
+      "explainVi": "Đọc bản đồ có ích khi tới nơi lạ."
+    },
+    {
+      "qNum": 40,
+      "id": "c1-03-q31i9",
+      "evidenceId": "c1-03-q31p5",
+      "type": "Main idea",
+      "stem": "Why preserve discrepancies instead of averaging them?",
+      "options": [
+        "They prove the more difficult task invalid",
+        "They remove any need to assess navigation",
+        "They give the council a single design priority",
+        "They point to different kinds of response"
+      ],
+      "answer": 3,
+      "explainVi": "Kết quả lệch nhau gợi hướng dạy kỹ năng, sửa bài đo hoặc thiết kế phố."
+    }
+  ]
+});
+}
+
+{
+  const exam = window.VSTEP_EXAMS_C1.find(e => e.id === "c1-03");
+  const additions = [
+  {
+    "part": 0,
+    "id": "c1-03-ext-l0",
+    "title": "Memory exhibition",
+    "lines": [
+      {
+        "speaker": "Curator",
+        "en": "Dates on the labels are the dates when the speakers recalled each event. In some cases the event itself took place thirty years earlier. Arranging the clips by their labels would give you a history of the interviews, not of the events described.",
+        "vi": "Ngày trên nhãn là ngày người nói hồi tưởng. Có sự kiện xảy ra trước đó ba mươi năm. Xếp theo nhãn cho lịch sử các buổi phỏng vấn, không phải trình tự sự kiện."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 13,
+        "stem": "What chronology can be reconstructed directly from the labels?",
+        "options": [
+          "When the original events occurred",
+          "When speakers first met",
+          "When recollections were recorded",
+          "When the exhibits were acquired"
+        ],
+        "answer": 2,
+        "explainVi": "Nhãn ghi lúc hồi tưởng, khác thời điểm sự kiện."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-03-ext-l1",
+    "title": "Companion ticket",
+    "lines": [
+      {
+        "speaker": "Usher",
+        "en": "A companion place is held beside each reserved seat until noon. Afterwards it joins general sale. If your companion is uncertain about coming, confirming your own seat alone won't extend the hold on the adjacent one.",
+        "vi": "Chỗ người đi cùng được giữ bên cạnh ghế đã đặt tới trưa rồi mở bán chung. Chỉ xác nhận ghế của bạn không kéo dài thời hạn giữ ghế kế."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 14,
+        "stem": "What must a visitor understand about confirming a personal seat?",
+        "options": [
+          "It automatically cancels the companion's place",
+          "It prevents the visitor arriving after noon",
+          "It transfers the main seat to general sale",
+          "It does not secure the neighbouring place beyond noon"
+        ],
+        "answer": 3,
+        "explainVi": "Hai chỗ có điều kiện giữ khác nhau."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-03-ext-l2",
+    "title": "Sound archive loan",
+    "lines": [
+      {
+        "speaker": "Producer",
+        "en": "Headphones may be borrowed during the listening visit. We ask for them back before the discussion because some contributors have agreed to a room conversation but not to having their remarks fed through the recording desk.",
+        "vi": "Có thể mượn tai nghe khi nghe tư liệu. Xin trả trước thảo luận vì một số người chỉ đồng ý trao đổi trong phòng chứ không đồng ý chuyển lời qua bàn ghi âm."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 15,
+        "stem": "What distinction explains the change of arrangement?",
+        "options": [
+          "Discussion requires better-quality headphones",
+          "All contributors have requested anonymous seating",
+          "Consent to discussion differs from consent to audio routing",
+          "Archive recordings can be heard only once"
+        ],
+        "answer": 2,
+        "explainVi": "Đồng ý nói trong phòng không bao hàm đồng ý đưa âm thanh qua thiết bị."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-03-ext-l3",
+    "title": "Volunteer mileage",
+    "lines": [
+      {
+        "speaker": "Treasurer",
+        "en": "Mileage begins at the first passenger pickup, unless we specifically asked you to collect the vehicle elsewhere. That exception covers a journey made on our instruction, not a driver's preference for a more convenient car park.",
+        "vi": "Tính quãng đường từ điểm đón khách đầu, trừ khi chúng tôi yêu cầu đi lấy xe nơi khác. Ngoại lệ dành cho hành trình được chỉ định, không áp dụng vì tài xế thích bãi đỗ tiện hơn."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 16,
+        "stem": "Which earlier journey qualifies under the exception?",
+        "options": [
+          "A route selected for easier parking",
+          "Any journey before the passenger is ready",
+          "Travel to a driver's preferred pickup point",
+          "A detour required by the organiser to obtain the vehicle"
+        ],
+        "answer": 3,
+        "explainVi": "Ngoại lệ cần có yêu cầu đi lấy xe của ban tổ chức."
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "c1-03-ext-l4",
+    "title": "Room survey",
+    "lines": [
+      {
+        "speaker": "Coordinator",
+        "en": "Ticking quiet means you found the room quiet during your visit. It isn't a promise that the next session will be quiet. Please include the time: an empty rehearsal room tells us little about the same room when the choir arrives.",
+        "vi": "Chọn yên tĩnh nghĩa là lúc bạn đến phòng yên, không đảm bảo buổi sau cũng vậy. Xin ghi giờ vì phòng trống khác khi đoàn hợp xướng tới."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 17,
+        "stem": "Why attach a time to the room rating?",
+        "options": [
+          "To reserve the room at that time next week",
+          "To measure how fast visitors complete forms",
+          "To identify which visitor joined the choir",
+          "To qualify the conditions under which it was observed"
+        ],
+        "answer": 3,
+        "explainVi": "Đánh giá phụ thuộc thời điểm và hoạt động trong phòng."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "c1-03-ext-l5",
+    "title": "A course for returners",
+    "lines": [
+      {
+        "speaker": "Vi",
+        "en": "Our digital class has stopped losing members. I'd like to tell the funders everyone can now keep up.",
+        "vi": "Lớp kỹ năng số không còn ai nghỉ. Mình muốn báo nhà tài trợ mọi người giờ theo kịp."
+      },
+      {
+        "speaker": "Hal",
+        "en": "Nobody on this month's list has left. But we started asking applicants to send a document as an attachment before joining. My neighbour couldn't get past that stage.",
+        "vi": "Không ai trong danh sách tháng này nghỉ. Nhưng ta mới yêu cầu gửi tài liệu đính kèm trước khi vào lớp. Hàng xóm tôi không qua nổi bước đó."
+      },
+      {
+        "speaker": "Vi",
+        "en": "We added it because the first lesson uses attachments. I hadn't seen it as a test.",
+        "vi": "Thêm vì buổi đầu dùng tệp đính kèm. Mình không nghĩ nó là bài kiểm tra."
+      },
+      {
+        "speaker": "Hal",
+        "en": "Its purpose doesn't change its effect. Could people bring a printed page instead? Then we'd know how many need help, rather than discovering only how many managed without us.",
+        "vi": "Mục đích không đổi tác động. Họ có thể mang giấy thay thế không? Vậy mới biết bao nhiêu người cần giúp thay vì chỉ biết bao nhiêu người đã tự làm được."
+      },
+      {
+        "speaker": "Vi",
+        "en": "I'll record both enquiries and enrolments next month. A lower completion percentage might actually follow if we reach the people we originally meant to teach.",
+        "vi": "Tháng sau mình ghi cả người hỏi lẫn đăng ký. Nếu tiếp cận đúng nhóm ban đầu, tỷ lệ hoàn thành có thể giảm."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 18,
+        "stem": "What limits Vi's claim about keeping up?",
+        "options": [
+          "Members now attend two classes at once",
+          "The first lesson was cancelled",
+          "Applicants can be screened out before appearing on the list",
+          "Funders have changed the class size"
+        ],
+        "answer": 2,
+        "explainVi": "Điều kiện đính kèm lọc người trước khi thành học viên."
+      },
+      {
+        "qNum": 19,
+        "stem": "How does Vi explain the original attachment request?",
+        "options": [
+          "It was designed to rank their technical ability",
+          "It replaced a printed examination",
+          "It prepared applicants for lesson content",
+          "It reduced the cost of funding applications"
+        ],
+        "answer": 2,
+        "explainVi": "Buổi đầu dùng tệp nên Vi thêm yêu cầu, không coi là thi."
+      },
+      {
+        "qNum": 20,
+        "stem": "What would the printed-page option expose?",
+        "options": [
+          "How quickly enrolled students attach files",
+          "The amount spent on each printer",
+          "Whether funders read paper reports",
+          "Demand concealed by an entry requirement"
+        ],
+        "answer": 3,
+        "explainVi": "Người chưa gửi được tệp vẫn đăng ký được nên nhu cầu hỗ trợ lộ ra."
+      },
+      {
+        "qNum": 21,
+        "stem": "Why might a lower completion rate be compatible with improvement?",
+        "options": [
+          "The teachers would deliberately teach less",
+          "The course would count enquiries as completions",
+          "All existing members would be removed",
+          "The class might reach less prepared intended learners"
+        ],
+        "answer": 3,
+        "explainVi": "Mở rộng tiếp cận nhóm cần dạy có thể khiến tỷ lệ hoàn thành thấp hơn."
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "c1-03-ext-l6",
+    "title": "A family album",
+    "lines": [
+      {
+        "speaker": "Mai",
+        "en": "Grandfather put the fishing trip after the wedding in his album. Should we use that to date it?",
+        "vi": "Ông xếp chuyến câu cá sau đám cưới trong album. Ta dựa vào đó để định ngày nhé?"
+      },
+      {
+        "speaker": "Lin",
+        "en": "Look at the page opposite. It's another picture of the harbour, but the boats have different names. He may have grouped them by place.",
+        "vi": "Nhìn trang đối diện: cũng cảng đó nhưng tên thuyền khác. Có thể ông nhóm theo nơi."
+      },
+      {
+        "speaker": "Mai",
+        "en": "My aunt remembers the wedding dress in the suitcase on the fishing trip. That's independent confirmation, surely?",
+        "vi": "Dì nhớ váy cưới ở trong vali chuyến câu cá. Chắc là xác nhận độc lập?"
+      },
+      {
+        "speaker": "Lin",
+        "en": "Did she describe it before or after seeing the album? I'm not saying she's mistaken. Two accounts may agree because one helped shape the other.",
+        "vi": "Dì kể trước hay sau khi xem album? Mình không nói dì nhớ sai. Hai lời kể có thể giống nhau vì một cái tác động cái kia."
+      },
+      {
+        "speaker": "Mai",
+        "en": "Then I'll label it as her recollection and leave the date open. If a dated postcard turns up, it can test the sequence rather than silently replace her account.",
+        "vi": "Vậy mình ghi đây là hồi ức của dì và để ngỏ ngày. Nếu có bưu thiếp đề ngày, nó giúp kiểm tra trình tự chứ không âm thầm thay lời kể."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 22,
+        "stem": "What assumption underlies Mai's first dating proposal?",
+        "options": [
+          "All photographs show the same boat",
+          "The wedding took place at the harbour",
+          "Page order reflects time order",
+          "Grandfather labelled every suitcase"
+        ],
+        "answer": 2,
+        "explainVi": "Dùng thứ tự trang để định ngày cần giả định album xếp theo thời gian."
+      },
+      {
+        "qNum": 23,
+        "stem": "What alternative does Lin infer from the opposite page?",
+        "options": [
+          "Both journeys occurred on one day",
+          "Boat names provide exact dates",
+          "The album was assembled by the aunt",
+          "Images may be arranged by location"
+        ],
+        "answer": 3,
+        "explainVi": "Cùng cảng dù tên thuyền khác gợi nhóm theo địa điểm."
+      },
+      {
+        "qNum": 24,
+        "stem": "Why ask when the aunt saw the album?",
+        "options": [
+          "To establish whether she attended the wedding",
+          "To determine whether the dress was borrowed",
+          "To assess independence of the two accounts",
+          "To reject relatives as historical sources"
+        ],
+        "answer": 2,
+        "explainVi": "Ký ức có thể chịu ảnh hưởng từ xem album dù không nhất thiết sai."
+      },
+      {
+        "qNum": 25,
+        "stem": "What will Mai do with the recollection?",
+        "options": [
+          "Retain it with its source while withholding a firm date",
+          "Discard it until a postcard appears",
+          "Present it as an official date",
+          "Replace it with the boat names"
+        ],
+        "answer": 0,
+        "explainVi": "Mai ghi nguồn là dì và chưa chốt ngày."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "c1-03-ext-l7",
+    "title": "Who used the bench?",
+    "lines": [
+      {
+        "speaker": "Observer",
+        "en": "A council asked me whether its new benches were serving older residents. For a week I counted people actually sitting on them. The result was modest. Then a resident told me she planned her shopping route around a bench she had never sat on. Knowing it was there made a longer trip seem possible. Another resident used the seat to put down his bag while finding his key; I had counted him as a passer-by. I could have widened the definition until nearly every pedestrian qualified as a user, but then the count would cease to tell the council anything specific. Instead I kept the original count and added walk-along interviews about decisions made before leaving home. Those interviews had a limitation too: someone who stayed at home was unlikely to meet an interviewer walking the route. We therefore asked a neighbourhood newsletter to carry an invitation. The replies gave us reasons to investigate, not a representative estimate of how often each reason occurred. When the council finally asked which bench to keep, we could explain why the least occupied seat might matter. We could not promise that every empty seat did.",
+        "vi": "Hội đồng hỏi ghế mới có phục vụ người lớn tuổi không. Tôi đếm người ngồi một tuần, số ít. Một cư dân chọn tuyến mua sắm dựa trên chiếc ghế chưa từng ngồi vì biết có chỗ nghỉ nên dám đi xa. Người khác đặt túi lên ghế tìm chìa mà tôi tính là đi ngang. Mở rộng định nghĩa quá mức sẽ mất ý nghĩa của số đếm. Tôi giữ số cũ và phỏng vấn khi đi bộ về quyết định trước lúc ra khỏi nhà. Nhưng khó gặp người ở nhà, nên đăng lời mời trên bản tin. Phản hồi cho lý do để khảo sát chứ không đại diện tần suất mỗi lý do. Chúng tôi giải thích được vì sao ghế ít người ngồi có thể quan trọng, không đảm bảo mọi ghế trống đều vậy."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 26,
+        "stem": "Which use was invisible because it occurred at the planning stage?",
+        "options": [
+          "Putting a bag down to find a key",
+          "Sitting on a bench during the count",
+          "Choosing a route knowing rest would be possible",
+          "Reading a newsletter beside the route"
+        ],
+        "answer": 2,
+        "explainVi": "Người phụ nữ lên kế hoạch dựa trên chỗ nghỉ dù chưa từng phải ngồi."
+      },
+      {
+        "qNum": 27,
+        "stem": "Why avoid stretching the definition of use indefinitely?",
+        "options": [
+          "Councillors had banned interviews",
+          "A wider definition would exclude shoppers",
+          "The least used seats would disappear",
+          "The original measure would lose specificity"
+        ],
+        "answer": 3,
+        "explainVi": "Nếu gần mọi người đều thành người dùng thì số đếm ít cung cấp thông tin."
+      },
+      {
+        "qNum": 28,
+        "stem": "Who might still be missed by walk-along interviews?",
+        "options": [
+          "People deterred from setting out at all",
+          "People carrying shopping bags",
+          "People choosing longer routes",
+          "People who sat briefly"
+        ],
+        "answer": 0,
+        "explainVi": "Người ở nhà sẽ không gặp người phỏng vấn dọc đường."
+      },
+      {
+        "qNum": 29,
+        "stem": "What evidential status did newsletter replies have?",
+        "options": [
+          "They established population frequencies",
+          "They superseded all occupancy counts",
+          "They ranked all benches by necessity",
+          "They suggested explanations for further enquiry"
+        ],
+        "answer": 3,
+        "explainVi": "Người tự trả lời không đại diện tần suất các lý do."
+      },
+      {
+        "qNum": 30,
+        "stem": "What qualification accompanies the final advice?",
+        "options": [
+          "Every empty bench should be retained",
+          "A bench matters only if someone sits on it",
+          "Low occupancy alone neither proves nor disproves value",
+          "An interview can predict every route choice"
+        ],
+        "answer": 2,
+        "explainVi": "Có thể ghế ít ngồi hữu ích nhưng không phải mọi ghế trống đều như vậy."
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "c1-03-ext-l8",
+    "title": "A borrowed afternoon",
+    "lines": [
+      {
+        "speaker": "Speaker",
+        "en": "Our time-exchange scheme lets neighbours earn an hour of assistance by giving an hour of their own. The rule was meant to prevent anyone's time being priced below anyone else's. In the accounts, teaching a tune and carrying a box are identical. In a participant's week they may be quite different. One member can teach whenever a visitor drops in, while another must arrange transport before helping with a box. Equal credits do not erase these unequal conditions. We considered giving extra credit for difficult tasks. Who would decide how difficult an hour felt to the particular person doing it? Instead, we kept the equal unit but allowed participants to describe constraints before accepting a match. We also stopped displaying only the balance of hours. A positive balance sometimes belonged to someone whose requests nobody nearby could fulfil. Calling that person rich in time would be rather like admiring a rail ticket on a line where trains no longer stop. The ticket has not lost its printed value. What has changed is the holder's opportunity to use it. Our next report will therefore include waiting times for requests as well as the hours exchanged.",
+        "vi": "Chương trình đổi giờ cho phép giúp hàng xóm một giờ để nhận một giờ hỗ trợ. Quy tắc nhằm định giá thời gian mọi người ngang nhau. Dạy điệu nhạc và khiêng hộp giống trên sổ, nhưng người dạy linh hoạt còn người khiêng cần thu xếp di chuyển. Điểm bằng nhau không xóa điều kiện khác biệt. Chúng tôi cân nhắc thưởng việc khó nhưng ai đánh giá được một giờ khó thế nào với từng người? Vì thế giữ đơn vị ngang nhau, cho khai ràng buộc trước khi ghép. Chúng tôi không chỉ trưng số dư vì người nhiều giờ có thể chẳng tìm được ai đáp ứng nhu cầu gần đó. Giống có vé tuyến tàu không còn dừng: giá in còn nhưng cơ hội dùng đã đổi. Báo cáo tới thêm thời gian chờ bên cạnh số giờ trao đổi."
+      }
+    ],
+    "questions": [
+      {
+        "qNum": 31,
+        "stem": "What principle motivated the equal credit unit?",
+        "options": [
+          "Equal physical effort for every task",
+          "Equal travel distance for every match",
+          "Equal balances at the end of each week",
+          "Equal valuation of participants' time"
+        ],
+        "answer": 3,
+        "explainVi": "Quy tắc ngăn giờ của người này bị định giá thấp hơn người khác."
+      },
+      {
+        "qNum": 32,
+        "stem": "What does the box example demonstrate?",
+        "options": [
+          "Matching credits can conceal different constraints",
+          "Manual work always requires a higher credit",
+          "Music lessons take less than an hour",
+          "Transport should be excluded from discussion"
+        ],
+        "answer": 0,
+        "explainVi": "Di chuyển cần sắp xếp khiến hai giờ bằng nhau trên sổ khác nhau trong thực tế."
+      },
+      {
+        "qNum": 33,
+        "stem": "Why hesitate over bonuses for difficulty?",
+        "options": [
+          "No participant undertakes difficult work",
+          "Every task can be rated from its title",
+          "Difficulty depends partly on the individual participant",
+          "The scheme cannot record a fraction"
+        ],
+        "answer": 2,
+        "explainVi": "Khó xác định một giờ việc đó nặng đến đâu với từng người."
+      },
+      {
+        "qNum": 34,
+        "stem": "What does the rail ticket's printed value correspond to?",
+        "options": [
+          "The number of neighbours available nearby",
+          "The transport cost of delivering a box",
+          "A guarantee of immediate assistance",
+          "A recorded balance that may be hard to redeem"
+        ],
+        "answer": 3,
+        "explainVi": "Vé còn giá danh nghĩa như số dư giờ nhưng chưa chắc dùng được."
+      },
+      {
+        "qNum": 35,
+        "stem": "Which question will the additional reporting help answer?",
+        "options": [
+          "Whether all hours have identical emotional value",
+          "Who deserves the highest hourly rate",
+          "How readily a request turns into actual help",
+          "How many rail services have been withdrawn"
+        ],
+        "answer": 2,
+        "explainVi": "Thời gian chờ phản ánh khả năng nhận hỗ trợ thực từ số giờ có."
+      }
+    ]
+  }
+];
+  for (const {part,...rec} of additions) exam.listening[part].recordings.push(rec);
+  exam.listening.forEach((p,i)=>{p.partLabel=["Part 1 • Thông báo","Part 2 • Hội thoại","Part 3 • Bài nói"][i];});
+}

@@ -718,15 +718,16 @@
       <section class="stack-5">
         <header class="page-header">
           <span class="kicker">Bộ Đề Luyện Tập Bám Sát Đề Cương Thi 729/QĐ-BGDĐT</span>
-          <h1 class="page-title">Bộ 10 Mini Mock B2 &amp; C1 · 4 kỹ năng</h1>
-          <p class="page-lead">Mỗi bậc gồm <strong>05 đề luyện tập rút gọn (Mini Mock)</strong> (Nghe 3 phần · Đọc học thuật tô sáng dẫn chứng · Viết Task 1 &amp; Task 2 · Nói 3 phần Mind-map), với 12 câu Nghe và 10 câu Đọc mỗi đề. Điểm chỉ phục vụ luyện tập, không dự báo chính thức kết quả VSTEP.</p>
+          <a class="btn btn-secondary" href="./exam.html">Lịch sử thi và sổ lỗi sai</a>
+          <h1 class="page-title">Bộ 10 đề B2 &amp; C1 · 4 kỹ năng</h1>
+          <p class="page-lead">Mỗi bậc gồm <strong>05 đề luyện tập</strong> (Nghe 3 phần · Đọc học thuật tô sáng dẫn chứng · Viết Task 1 &amp; Task 2 · Nói 3 phần Mind-map), với số câu thực tế ghi trên từng đề. Giọng đọc tổng hợp phụ thuộc trình duyệt và giọng tiếng Anh đã cài. Điểm chỉ phục vụ luyện tập, không dự báo chính thức kết quả VSTEP.</p>
         </header>
 
         <div class="level-banner-tabs">
           <button type="button" class="level-tab-card ${!isC1 ? 'active-b2' : ''}" data-exlevel="B2" id="btn-exlevel-b2">
             <div class="row-between">
               <span class="badge badge-b2">Bậc 4 • B2 (6.0 – 8.0)</span>
-              <span class="mono small" style="font-weight:700">${b2Count} Mini Mock</span>
+              <span class="mono small" style="font-weight:700">${b2Count} đề</span>
             </div>
             <h2 class="serif" style="font-size:1.25rem;margin-top:4px">Bộ 5 Đề Luyện Tập B2</h2>
             <p class="xs muted">B2-01 đến B2-05 • Chủ đề Giáo dục, Sức khỏe, Năng lượng sạch, Nghề nghiệp &amp; Thương mại số.</p>
@@ -735,7 +736,7 @@
           <button type="button" class="level-tab-card ${isC1 ? 'active-c1' : ''}" data-exlevel="C1" id="btn-exlevel-c1">
             <div class="row-between">
               <span class="badge badge-c1">Bậc 5 • C1 (8.5 – 10.0)</span>
-              <span class="mono small" style="font-weight:700">${c1Count} Mini Mock</span>
+              <span class="mono small" style="font-weight:700">${c1Count} đề</span>
             </div>
             <h2 class="serif" style="font-size:1.25rem;margin-top:4px">Bộ 5 Đề Luyện Tập C1</h2>
             <p class="xs muted">C1-01 đến C1-05 • Chủ đề AI &amp; Đạo đức, Kinh tế tuần hoàn, Già hóa dân số, Tuần làm 4 ngày &amp; Di sản đô thị.</p>
@@ -762,7 +763,7 @@
                       <span class="badge ${ex.level === 'C1' ? 'badge-c1' : 'badge-b2'}">${escapeHtml(ex.code)}</span>
                       <span class="badge badge-neutral">${escapeHtml(ex.themeVi)}</span>
                     </div>
-                    <span class="mono xs muted">${escapeHtml(ex.targetBand)}</span>
+                    <span class="mono xs muted">${st.lTot===35 && st.rTot===40?'Đủ số câu':'Đề rút gọn'}</span>
                   </div>
 
                   <div>
@@ -781,11 +782,12 @@
                 <div class="row-between" style="padding-top:10px;border-top:1px solid var(--line-subtle)">
                   <div class="xs muted">
                     ${st.started
-                      ? `Điểm ước lượng: <strong class="mono" style="color:var(--ink-1)">${formatScore(st.overall)}/10</strong> ${passed ? '<span class="badge badge-ok">Đạt ' + ex.level + '</span>' : ''}`
+                      ? `Điểm ước lượng: <strong class="mono" style="color:var(--ink-1)">${formatScore(st.overall)}/10</strong> `
                       : 'Chưa bắt đầu • Luyện 4 kỹ năng'}
                   </div>
+                  <a class="btn btn-secondary btn-sm" href="./exam.html?exam=${encodeURIComponent(ex.id)}">Thi có giờ</a>
                   <button type="button" class="btn ${ex.level === 'C1' ? 'btn-brass' : 'btn-primary'} btn-sm" data-open-exam="${ex.id}">
-                    Mở đề luyện tập →
+                    Luyện tập không giờ →
                   </button>
                 </div>
               </article>
@@ -836,7 +838,7 @@
             </div>
             <div class="score-tile total-tile ${isC1 ? 'is-c1' : ''}">
               <div class="score-tile-val" id="ex-sb-ov">${formatScore(st.overall)}</div>
-              <div class="score-tile-lbl" id="ex-sb-lvl">${st.overall >= passCut ? '✓ Đạt ' + exam.level : escapeHtml(lvlInfo.code)}</div>
+              <div class="score-tile-lbl" id="ex-sb-lvl">Điểm luyện tập</div>
             </div>
           </div>
 
@@ -866,6 +868,7 @@
   }
 
   function renderExamListening(exam, st) {
+    let displayedNumber = 0;
     const isChecked = !!state.exLChk[exam.id];
     return `
       <div class="stack-5">
@@ -926,7 +929,7 @@
                       const picked = state.exLAns[key];
                       return `
                         <article class="q-card">
-                          <div class="mono xs muted">QUESTION ${q.qNum} / ${st.lTot}</div>
+                          <div class="mono xs muted">QUESTION ${++displayedNumber} / ${st.lTot}</div>
                           <div class="q-stem">${escapeHtml(q.stem)}</div>
                           <div class="choice-list">
                             ${q.options.map((opt, oIdx) => {
@@ -1253,7 +1256,7 @@
     return `
       <div class="score-display-card stack-4" style="max-width:700px;margin:0 auto">
         <div>
-          <span class="badge ${lvlInfo.badgeClass}">${escapeHtml(lvlInfo.label)}</span>
+          <span class="badge badge-neutral">Điểm luyện tập · Viết và Nói tự đánh giá</span>
           <div class="overall-big ${st.overall >= 8.5 ? 'is-c1' : ''}">${formatScore(st.overall)}</div>
           <div class="mono small muted">Trung bình cộng thô 4 kỹ năng: <strong>${st.avgRaw.toFixed(3)}</strong> / 10 (Làm tròn 0.5 chuẩn 729/QĐ-BGDĐT)</div>
         </div>
@@ -1271,9 +1274,7 @@
         </table>
 
         <div class="explain-box" style="text-align:left">
-          ${st.overall >= passCut
-            ? `<strong>Xuất sắc!</strong> Bạn đã đạt mốc chuẩn <strong>${exam.level} (${formatScore(passCut)}+)</strong> cho ${escapeHtml(exam.code)}. Hãy tiếp tục rèn đều các đề còn lại để giữ phong độ ổn định trong phòng thi thật.`
-            : `<strong>Gợi ý cải thiện cho ${escapeHtml(exam.code)}:</strong> Mục tiêu bậc ${exam.level} cần điểm làm tròn tối thiểu <strong>${formatScore(passCut)}</strong> (trung bình thô ≥ ${exam.level === 'C1' ? '8.25' : '5.75'}). Hãy mở lại phần giải thích bẫy Nghe và tô sáng dẫn chứng Đọc để rút kinh nghiệm ngay.`}
+          Xem lại dẫn chứng Nghe và Đọc. Điểm Viết và Nói dựa trên phần tự đánh giá của bạn.
         </div>
 
         <div class="row-between">
@@ -3340,7 +3341,7 @@
           setT('ex-sb-w', formatScore(st.wScore));
           setT('ex-sb-s', formatScore(st.sScore));
           setT('ex-sb-ov', formatScore(st.overall));
-          setT('ex-sb-lvl', st.overall >= passCut ? '✓ Đạt ' + exam.level : lvlInfo.code);
+          setT('ex-sb-lvl', 'Điểm luyện tập');
         }
         return;
       }

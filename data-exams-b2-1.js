@@ -1669,3 +1669,1969 @@ In conclusion, when households sort waste properly and cities match it with sync
   ]
 }];
 })();
+
+// A second talk for the library and learning exam.
+{
+  const part = window.VSTEP_EXAMS_B2[0].listening[2];
+  part.partLabel = 'Part 3 • Bài nói';
+  part.recordings.push({
+    id: 'b201-l6',
+    title: 'Talk — Who gets a quiet desk?',
+    lines: [{
+      speaker: 'Librarian',
+      en: "At nine each morning our booking screen used to show every quiet desk as taken. Yet when I walked upstairs at ten, several chairs were empty. My first thought was to buy more desks. Then a colleague asked me to count people as well as reservations. For a week I did both, and the gap was largest on rainy mornings. Students who missed a bus had no easy way to release their seats. We tried a small change. Your confirmation email now contains a link that gives the desk back with one tap. There is no penalty for using it. We also keep two desks off the booking screen for people who walk in. At first I worried the change had failed: our number of advance reservations actually fell. But the number of hours people spent at the desks rose. That second figure is the one we now report. One problem remains. A student who relies on a screen reader told us the link just says 'here'. Next week she will try a clearer version before we send it to everyone.",
+      vi: "Trước đây cứ chín giờ sáng, màn hình báo tất cả bàn học yên tĩnh đã có người đặt. Vậy mà lúc tôi lên lầu vào mười giờ, vài ghế vẫn trống. Ban đầu tôi định mua thêm bàn. Một đồng nghiệp đề nghị đếm cả người ngồi lẫn lượt đặt. Tôi làm vậy suốt một tuần và thấy chênh lệch lớn nhất vào những sáng mưa. Sinh viên lỡ xe buýt khó trả lại chỗ. Chúng tôi thử thêm vào email xác nhận một liên kết cho phép trả bàn bằng một lần chạm, không bị phạt. Hai bàn được dành cho người đến trực tiếp. Ban đầu tôi lo thay đổi đã thất bại vì số lượt đặt trước giảm. Tuy nhiên, tổng số giờ bàn có người ngồi tăng. Đó là số liệu chúng tôi báo cáo hiện nay. Một sinh viên dùng trình đọc màn hình cho biết liên kết chỉ ghi ‘ở đây’. Tuần sau cô ấy sẽ thử phiên bản có nhãn rõ hơn trước khi chúng tôi gửi cho mọi người."
+    }],
+    questions: [
+      {qNum:13, stem:'What first made the librarian question the booking figures?', options:['Students asked for longer sessions.','She saw vacant chairs despite a fully booked screen.','The upstairs room opened late.','A colleague found duplicate emails.'],answer:1,explainVi:'Lúc chín giờ hệ thống báo kín chỗ, nhưng lúc mười giờ người nói vẫn thấy ghế trống.'},
+      {qNum:14, stem:'What did the colleague suggest measuring alongside reservations?', options:['Bus delays','Rainfall','Actual desk use','Requests for new chairs'],answer:2,explainVi:'Cụm “count people as well as reservations” chỉ việc đếm người thực sự ngồi học.'},
+      {qNum:15, stem:'How can a student free a reserved desk after missing the bus?', options:['Use the link in the confirmation message.','Ask a walk-in visitor to sign in.','Wait for the morning count.','Pay a small cancellation charge.'],answer:0,explainVi:'Email xác nhận có liên kết trả bàn bằng một lần chạm, miễn phí.'},
+      {qNum:16, stem:'Why did the librarian revise her first impression of the trial?', options:['Rain stopped during the second week.','Advance bookings recovered.','Two extra desks were purchased.','People spent more hours at the desks.'],answer:3,explainVi:'Dù lượt đặt trước giảm, số giờ bàn thực sự có người sử dụng lại tăng.'},
+      {qNum:17, stem:'What will the student help test next week?', options:['A booking limit for wet days','Wording that identifies the purpose of a link','A new floor plan for walk-in visitors','An automatic reminder to catch the bus'],answer:1,explainVi:'Trình đọc màn hình chỉ đọc “here”, nên sinh viên sẽ thử phiên bản ghi rõ chức năng của liên kết.'}
+    ]
+  });
+}
+
+{
+  const parts = window.VSTEP_EXAMS_B2[0].listening;
+  let number = 18;
+  function add(part, slug, title, lines, items) {
+    parts[part].recordings.push({
+      id: 'b201-' + slug, title,
+      lines: lines.map(([speaker,en,vi]) => ({speaker,en,vi})),
+      questions: items.map(([stem,options,answer,explainVi]) => ({qNum:number++,stem,options,answer,explainVi}))
+    });
+  }
+  parts[0].partLabel = 'Part 1 • Thông báo ngắn';
+  parts[1].partLabel = 'Part 2 • Hội thoại';
+  add(0,'prints','Collecting prints',[['Assistant','If your print job says complete but the tray is empty, please check the shelf behind reception. We move unclaimed work there at lunchtime. Sending the same file again will charge your account twice.','Nếu máy báo in xong mà khay trống, hãy xem kệ sau quầy. Buổi trưa chúng tôi chuyển bản in chưa nhận lên đó. Gửi lại tệp sẽ bị tính phí lần hai.']],[
+    ['Where should students look for prints moved at midday?',['Inside the printer','On the shelf behind reception','At the accounts office','Beside the lunch counter'],1,'Nhân viên nói rõ “shelf behind reception” là nơi cất bản in chưa nhận.']]);
+  add(0,'keys','Returning a workshop key',[['Tutor','Tomorrow the porter leaves before our workshop finishes. Instead of handing the key to him as usual, slide it through the slot in the blue door. That door is beside the lifts, not beside the workshop.','Ngày mai bác bảo vệ về trước khi buổi thực hành kết thúc. Thay vì đưa chìa cho bác như thường lệ, hãy bỏ qua khe ở cánh cửa xanh cạnh thang máy, không phải cạnh xưởng.']],[
+    ['How should the last participant return the key tomorrow?',['Leave it in the workshop lock','Hand it to the porter','Place it in the lift','Drop it through the blue door'],3,'Bảo vệ về sớm nên dùng khe ở cửa xanh cạnh thang máy.']]);
+  add(0,'maps','A walk along the canal',[['Guide','The map in your welcome pack shows a footbridge half way along the route. It is open again, so the walk will go ahead. The muddy path after it is another matter. Please wear shoes you can wash.','Cầu đi bộ giữa tuyến đã mở lại nên chuyến đi vẫn diễn ra. Tuy nhiên, đoạn đường sau cầu nhiều bùn. Hãy mang giày có thể giặt được.']],[
+    ['What does the guide advise walkers to do?',['Choose washable footwear','Bring a replacement map','Avoid the footbridge','Wait for a new walking date'],0,'Lời dặn về giày xuất phát từ đoạn đường bùn sau cầu.']]);
+  add(0,'captions','Film society screening',[['Host','Our guest director is joining us by video after the film. Although the film has English subtitles, her interview will not. If you miss something she says, write it on the card at your seat and our host will ask her to repeat it.','Đạo diễn sẽ tham gia qua video sau phim. Phim có phụ đề tiếng Anh, còn phỏng vấn thì không. Nếu nghe chưa rõ, hãy viết lên tấm thẻ tại ghế để người dẫn yêu cầu đạo diễn nhắc lại.']],[
+    ['What is the card at each seat for?',['Voting for a film','Ordering a subtitled copy','Requesting clarification','Choosing an interview time'],2,'Khán giả ghi phần nghe chưa rõ để người dẫn nhờ đạo diễn nhắc lại.']]);
+  add(0,'seed','Seed library',[['Volunteer','You can take seeds home today without bringing any in exchange. We do ask you to tell us later which varieties survived on your balcony. A photo is welcome, but a short note is enough.','Hôm nay bạn có thể mang hạt giống về mà không cần đổi hạt khác. Sau đó hãy báo giống nào sống được trên ban công. Có thể gửi ảnh, nhưng một ghi chú ngắn là đủ.']],[
+    ['What do volunteers want from people who take seeds?',['An equal number of seeds','News about which varieties grew','A photograph before planting','Payment for balcony space'],1,'Người nhận cần báo lại giống nào sống được; ảnh chỉ là tùy chọn.']]);
+  add(1,'voices','Recording the market',[['Mai','For our market exhibition I recorded ten stallholders. I planned to play all their stories through one speaker at the entrance.','Cho triển lãm về chợ, mình đã thu lời kể của mười tiểu thương. Mình định phát tất cả qua một loa ở lối vào.'],['Ben','I tried listening there yesterday. Every time the doors opened, a delivery trolley drowned out the voices. Could visitors borrow headphones?','Hôm qua mình nghe thử ở đó. Mỗi lần cửa mở, tiếng xe đẩy hàng át hết lời kể. Có thể cho khách mượn tai nghe chăng?'],['Mai','Perhaps, but we would need someone to collect them. The pottery room has a quiet bench and already has a listening station. We could move the stories there.','Có thể, nhưng phải có người thu lại. Phòng đồ gốm có ghế yên tĩnh và trạm nghe sẵn rồi. Mình có thể chuyển chuyện kể vào đó.'],['Ben','Good. And ten recordings in a row is a lot. Could people choose one by looking at a photograph of a stall?','Hay đấy. Nghe liền mười bản khá dài. Liệu khách có thể chọn một bản qua ảnh quầy hàng không?'],['Mai','Yes, provided the sellers agree to the photos. Their forms only covered sound. I will take prints to the market on Friday so they can see exactly what would go on display.','Được, nếu người bán đồng ý cho dùng ảnh. Giấy đồng ý trước chỉ áp dụng cho âm thanh. Thứ Sáu mình sẽ mang ảnh in tới chợ để họ xem đúng tấm sẽ trưng bày.']],[
+    ['Why does Ben object to the entrance location?',['The entrance closes early.','Visitors cannot find it.','Deliveries interrupt listening.','It is too far from the market.'],2,'Ben nói tiếng xe đẩy hàng át giọng khi cửa mở.'],
+    ['What advantage does the pottery room already offer?',['Equipment for listening','Free photographs','Staff to collect headphones','Space for actual stalls'],0,'Mai nhắc phòng gốm có sẵn “a listening station”.'],
+    ['How does Ben want visitors to choose a story?',['By entering the seller’s name','By voting on their phones','By following a fixed sequence','By selecting a stall photograph'],3,'Ben đề nghị cho khách chọn bằng ảnh quầy hàng.'],
+    ['What must Mai obtain before displaying the photographs?',['Another sound recording','Separate consent from the sellers','A larger printer','Permission to visit on Friday'],1,'Giấy cũ chỉ cho dùng âm thanh, nên Mai cần xin phép dùng ảnh.']]);
+  add(1,'bikes','A fairer bicycle loan',[['Linh','Our bicycle loans are free, yet almost everyone who uses one lives on campus. Students commuting by train tell me they would like a bike too.','Dịch vụ mượn xe đạp miễn phí nhưng hầu hết người mượn sống trong trường. Sinh viên đi tàu cũng muốn mượn xe.'],['Sam','I thought the deposit put them off.','Mình tưởng họ ngại tiền đặt cọc.'],['Linh','I asked. The problem is collection. By the time the first train arrives, people from the halls have taken every bike.','Mình đã hỏi. Vấn đề là giờ nhận xe. Khi chuyến tàu đầu tiên đến thì người ở ký túc đã lấy hết xe.'],['Sam','What if half were set aside until ten? I would hate to see them standing idle all morning though.','Hay dành một nửa số xe đến mười giờ? Nhưng mình không muốn chúng nằm không suốt buổi sáng.'],['Linh','Let commuters reserve the evening before. At ten any uncollected bike goes back into the general pool. We can use the desk diary for a fortnight before paying for software.','Hãy cho người đi tàu đặt từ tối hôm trước. Đến mười giờ xe chưa nhận sẽ trở lại cho mọi người mượn. Có thể dùng sổ ở quầy trong hai tuần trước khi trả tiền mua phần mềm.'],['Sam','Agreed. Count how many reservations actually turn into rides. A full diary by itself proves very little.','Đồng ý. Hãy đếm số lượt đặt biến thành chuyến đi thực. Chỉ ghi kín sổ thì chẳng chứng minh được mấy.']],[
+    ['Which explanation did Linh rule out by asking commuters?',['The deposit discouraged them.','The first train arrived too late for collection.','Campus residents reached the desk first.','There were no bikes left after the train arrived.'],0,'Sam đoán do tiền cọc, nhưng Linh đã hỏi và xác định nguyên nhân là thời điểm nhận xe.'],
+    ['What happens at ten to a reserved bicycle that nobody collects?',['It stays at the station.','It is returned to its owner.','Other students can borrow it.','The desk charges a fee.'],2,'Xe chưa nhận sẽ vào lại “general pool”, tức ai cũng có thể mượn.'],
+    ['Why use the desk diary during the trial?',['Commuters requested paper receipts.','It avoids buying software immediately.','Station staff have no electricity.','It guarantees that every bike is used.'],1,'Linh đề nghị thử bằng sổ hai tuần trước khi mua phần mềm.'],
+    ['Which measure would convince Sam that the trial works?',['The number of pages filled','The time the first train arrives','The size of the deposit','How many bookings lead to actual rides'],3,'Sam muốn biết bao nhiêu lượt đặt trở thành chuyến đi thật.']]);
+  add(2,'museum','Labels that visitors read',[['Curator','When our museum reopened, we replaced several long labels with shorter ones. Colleagues expected complaints from regular visitors. Instead, the first complaint came from a school pupil: the letters were so small that she had to lean over the rope. We enlarged the type but kept the short text. To see whether this helped, I watched visitors at two similar cases on alternate afternoons. Counting the seconds they stood there seemed sensible until I noticed one family waiting by a case simply because it was near the exit. After that, I asked departing visitors to describe one object in their own words. A boy described a cracked bowl as a thing somebody had loved enough to repair. He could not remember the date on the label, but he had understood why we displayed the bowl. That answer changed the way I write. Now I begin with one question I want a visitor to take away. Dates still appear when they help answer it. Next winter we plan to invite people who rarely visit museums to try the labels; most of the people we have spoken to so far already enjoy exhibitions.','Khi bảo tàng mở lại, chúng tôi rút gọn vài nhãn dài. Đồng nghiệp lo khách quen phàn nàn. Thế nhưng người phản ánh đầu tiên là một học sinh: chữ bé đến mức em phải nghiêng qua dây chắn. Chúng tôi tăng cỡ chữ và giữ phần lời ngắn. Tôi quan sát hai tủ tương tự vào các buổi chiều xen kẽ. Ban đầu tôi đếm thời gian khách dừng, cho đến khi thấy một gia đình chỉ đứng chờ vì tủ gần lối ra. Sau đó tôi nhờ khách ra về tự mô tả một hiện vật. Một em nói chiếc bát nứt được ai đó yêu quý đến mức chịu sửa lại. Em quên niên đại nhưng hiểu lý do trưng bày bát. Câu trả lời ấy thay đổi cách tôi viết: giờ tôi bắt đầu bằng một câu hỏi muốn khách nhớ khi ra về. Tôi vẫn ghi niên đại khi nó giúp trả lời câu hỏi. Mùa đông tới chúng tôi sẽ mời những người ít đi bảo tàng thử nhãn mới vì đa số người được hỏi vốn đã thích triển lãm.']],[
+    ['What prompted the first change after the museum reopened?',['Regulars missed the longer texts.','A pupil could barely read the small print.','A rope had fallen across a case.','Dates were missing from every label.'],1,'Học sinh phải nghiêng qua dây vì chữ quá nhỏ nên bảo tàng tăng cỡ chữ.'],
+    ['What did the family near the exit reveal about the curator’s method?',['Families prefer cases near doors.','Afternoon visitors read faster.','Time spent beside a case can be misleading.','Visitors avoid speaking to staff.'],2,'Gia đình đứng chờ cạnh lối ra chứ không đọc nhãn dù thời gian dừng dài.'],
+    ['What impressed the curator about the boy’s description?', ['He understood the significance of the repair.','He identified the exact date.','He knew the owner’s name.','He recognised the artist’s signature.'],0,'Em hiểu việc sửa chiếc bát cho thấy nó được trân quý.'],
+    ['When does the curator now include dates?', ['Only on labels aimed at pupils','Whenever a visitor requests them','Only for objects that have been repaired','When they help explain the main question'],3,'Người nói vẫn ghi niên đại khi nó giúp trả lời câu hỏi trung tâm.'],
+    ['Why invite infrequent museum visitors next winter?', ['To find people willing to work at the exit','To hear views missing from the feedback so far','To replace the school group entirely','To select new objects for the cases'],1,'Phần lớn ý kiến hiện nay đến từ người vốn thích triển lãm; nhóm ít đi sẽ bổ sung góc nhìn.']]);
+}
+
+{
+  const exam = window.VSTEP_EXAMS_B2[0];
+  function passage(slug,title,topicVi,paragraphs,items) {
+    const offset = exam.reading.reduce((count,p)=>count+p.questions.length,0);
+    const anchor = i => 'b201-' + slug + '-p' + i;
+    exam.reading.push({
+      title, topicVi,
+      wordCount: paragraphs.join(' ').split(/\s+/).length,
+      passageHtml: paragraphs.map((p,i)=>'<p><span class="para-tag">['+(i+1)+']</span> <mark class="ev-mark" data-ev="'+anchor(i+1)+'">'+p+'</mark></p>').join('\n'),
+      questions:items.map(([p,type,stem,options,answer,explainVi],i)=>({
+        id:'b201-'+slug+'-q'+i,qNum:offset+i+1,type,stem,options,answer,explainVi,evidenceId:anchor(p)
+      }))
+    });
+  }
+  passage('atlas','An atlas you can hear','Bản đồ âm thanh và ký ức địa phương',[
+    'Visitors to the town of Harton used to collect a paper map from the railway station. It showed buildings of historical interest, but somebody who followed it on a Sunday morning would have found several locked doors. When a group of students offered to make a new map, the station manager expected them to add opening hours. Instead, they asked a stranger question. What could a visitor discover about a place without going inside it at all? Their answer was a series of short recordings which people could hear while walking through the town. Each recording was linked to a point on a map that fitted on a phone screen.',
+    'The students began by standing near the places marked on the old map. Outside the former factory they recorded traffic and a dog that would not stop barking. The result could have come from almost any street. A woman waiting for her bus suggested they come back just before six on Tuesday. At that hour a baker in the next street wheeled trays across the same stones on which her father had once pushed his bicycle to work. The students kept the sound of the trays and invited the woman to explain why it mattered to her. A recording did not have to be old, they realised, to carry a memory.',
+    'Their first version played the memories automatically as walkers approached each point. On a trial walk this feature worked perfectly until two friends stopped outside a closed shop to talk. Their conversation was interrupted three times as the phone lost and then recovered its position. One friend put the phone away. The other suggested a play button beside each point. The students worried that visitors might miss something if they had to decide when to listen. But nobody on the second trial complained about missing a story. Several walkers liked being able to finish their conversation before starting the next one.',
+    'One recording proved more difficult to share. It featured two brothers remembering the night a local dance hall closed. They agreed on the final song but disagreed about the year. An early draft of the introduction gave a single date, taken from a newspaper report. When the brothers heard it, one felt that his memory was being marked like a school exercise. The students changed the introduction. It now says when the newspaper reported the closure and lets listeners hear both accounts. They also sent the brothers the final recording before putting it online. The brothers could still remove a detail that they felt should stay in the family.',
+    'The station manager wanted to know whether the recordings brought more visitors into town. The students could count how often a file began to play, but a visitor could play it twice, and a resident could listen from home. Instead of promising a figure for new visitors, they left postcards at the station asking people to describe something they had noticed on their walk. One card mentioned the polished stones in front of the bakery. Another described listening from a kitchen hundreds of miles away and remembering the same street. That second card did little to answer the manager’s question. It did, however, suggest a use for the map which the students had never planned: helping former residents revisit a place they could no longer easily reach.'
+  ],[
+    [1,'Detail','What improvement had the station manager originally expected?',['A larger phone screen','A list of opening times','A new walking route','Photographs of locked doors'],1,'Quản lý tưởng nhóm sẽ thêm giờ mở cửa vào bản đồ.'],
+    [1,'Purpose','What question guided the students’ alternative project?',['How could historic buildings earn more?','Which streets had no phone coverage?','What could people learn while remaining outside?','Which doors needed to be unlocked?'],2,'Nhóm hỏi khách có thể khám phá điều gì mà không cần vào trong.'],
+    [2,'Inference','Why were the traffic and barking disappointing as a recording?', ['They did little to distinguish Harton from other places.','The microphone failed to pick them up.','The former factory was still operating.','Passengers objected to the noise.'],0,'Âm thanh này có thể xuất hiện trên hầu hết mọi con phố.'],
+    [2,'Detail','How did the baker’s trays relate to the woman’s story?', ['Her father had made the trays.','She used them to carry a bicycle.','They had belonged to the factory.','They crossed stones her father used to travel over.'],3,'Xe đẩy đi qua chính mặt đá nơi cha bà từng dắt xe đi làm.'],
+    [3,'Cause','Why did one conversation trigger repeated interruptions?', ['The friends kept choosing new tracks.','The phone repeatedly lost its location.','The shopkeeper played music.','The same interview appeared on three maps.'],1,'Điện thoại mất rồi lại xác định được vị trí nên phát lại.'],
+    [3,'Attitude','What concern did the students have about manual playback?', ['Walkers might overlook some recordings.','Visitors would lose their maps.','The friends would have to separate.','The interviews would need shortening.'],0,'Nhóm lo người nghe phải tự bấm nên có thể bỏ lỡ nội dung.'],
+    [4,'Reference','In “When the brothers heard it”, what did they hear?', ['The final song','Their father’s bicycle','An introduction giving one date','A telephone conversation'],2,'“It” chỉ lời dẫn phiên bản đầu, trong đó chốt một năm.'],
+    [4,'Inference','What principle does the revised dance-hall introduction illustrate?', ['All personal accounts have to agree.','A newspaper should be kept anonymous.','Memories must replace written records.','Different sources can be presented side by side.'],3,'Lời dẫn mới nêu thông tin báo chí rồi cho nghe cả hai ký ức.'],
+    [5,'Detail','Why could play counts give a misleading picture of tourism?', ['The station had stopped distributing maps.','Listeners could replay a file or listen from home.','Visitors avoided the bakery.','Postcards recorded only negative feedback.'],1,'Lượt phát bao gồm phát lại hoặc nghe ở nhà nên không bằng số khách mới.'],
+    [5,'Inference','What new audience did the distant kitchen listener suggest?', ['Former residents unable to travel back easily','Bakers looking for equipment','Researchers comparing phone models','Students seeking train timetables'],0,'Tấm thiệp gợi ý bản đồ giúp người từng sống ở đây trở về qua âm thanh.']
+  ]);
+  passage('lunch','What the empty trays could not tell us','Đo lường và cải tiến bữa trưa học đường',[
+    'On a Monday in October the cooks at Bell Lane College put two dishes on the lunch counter: a familiar vegetable pie and a new bean stew. By half past twelve the stew tray was empty. From the kitchen door this looked like an easy victory for a cheaper dish which the cooks had spent weeks developing. The next day they made twice as much and had to throw nearly half of it away. Before taking the stew off the menu altogether, the catering supervisor, Rosa, asked two students to help her find out what an empty tray actually meant. They agreed to watch the counter on three different days. Neither student worked in the kitchen, so both could observe the queue from the same side as their classmates.',
+    'The first student noticed that the tray nearest the entrance always emptied first, whatever it contained. People carrying heavy bags rarely walked to the far end before deciding what to eat. The second student timed the queue. When a class ended late, the last students had less than fifteen minutes for lunch. Many took whatever was ready to serve, even if they would normally have preferred something else. These observations did not prove that nobody liked the stew. They simply made it harder to claim that an empty tray was evidence of a strong preference. Other details of the service could produce the same result.',
+    'Rosa proposed moving the dishes halfway through each lunch. This sounded fair until a cook pointed out that the front of the counter was beside a cold door. A thick pie could stand there longer than a shallow tray of stew without losing much heat. Switching them might solve a problem with position while creating a new one with temperature. Instead, they put a large card outside the entrance showing both dishes, their ingredients and the waiting time for each. A student could then decide before picking up a tray. The cooks continued to record what they served, but they also weighed what came back on plates.',
+    'Weighing leftovers brought its own surprises. One student returned almost a full serving and told Rosa that the stew tasted fine. She had asked for half a portion because she had eaten breakfast late, but the server had already filled the bowl. Another student finished his entire bowl and said he would never choose the stew again: he simply disliked wasting food. Their stories showed how risky it was to translate the weight of food into a judgement about taste. Yet the weight still mattered to the cooks, who had to order ingredients and pay to dispose of waste. They decided to keep the scales and add a short, optional conversation.',
+    'By the end of the month the most popular change was surprisingly ordinary. A small bowl became a standard choice, available without having to explain why one wanted less food. Students could return for more if any stew remained. The cooks bought fewer beans per lunch, even though the number of people trying the stew went up. Rosa refused a suggestion to advertise the experiment as proof that students preferred beans to pie. Her notes showed something narrower and more practical. When students knew what was available and could choose a suitable amount, the kitchen could feed more people with less waste. Another college hoping to copy the idea would have to look at its own queue, portions and timetable before expecting the same result.'
+  ],[
+    [1,'Sequence','What happened after the cooks doubled the quantity of stew?', ['Both dishes sold out earlier.','The pie disappeared from the menu.','Much of the stew was discarded.','The lunch counter opened later.'],2,'Ngày thứ hai gần nửa số món hầm bị bỏ đi.'],
+    [2,'Detail','What did students with heavy bags tend to do?', ['Pick food close to the entrance','Leave their bags in the kitchen','Wait for a later lunch','Ask for a second serving'],0,'Họ ít đi tới cuối quầy trước khi chọn món.'],
+    [2,'Inference','What was the effect of a late class on lunch decisions?', ['Students ordered more expensive food.','The cooks removed hot dishes.','The queue moved to another door.','Speed of service mattered more.'],3,'Còn chưa tới 15 phút, nhiều người lấy món có thể phục vụ ngay.'],
+    [2,'Reference','What does “the same result” refer to?', ['A late end to a class','A tray becoming empty','A drop in ingredient costs','A heavy bag falling over'],1,'Vị trí và tốc độ phục vụ cũng có thể làm khay hết món.'],
+    [3,'Cause','Why did a cook question the proposed exchange of positions?', ['The printed card would need updating.','The pie needed a smaller tray.','Cold air affected the dishes differently.','Students could not see the back counter.'],2,'Ở gần cửa lạnh, bánh dày giữ nhiệt tốt hơn món hầm trong khay nông.'],
+    [3,'Purpose','What decision did the card allow students to make earlier?', ['Which dish to select','How much food to order for tomorrow','Whether to move the door','Who would clear the tables'],0,'Thẻ ngoài lối vào ghi món, thành phần và thời gian chờ để chọn trước.'],
+    [4,'Contrast','What do the two students’ experiences jointly demonstrate?', ['Everyone prefers a small bowl.','Late breakfasts reduce waste.','Empty bowls indicate a successful recipe.','Leftovers alone reveal little about enjoyment.'],3,'Một người để thừa dù thấy ngon, người kia ăn hết dù không muốn chọn lại.'],
+    [4,'Detail','Why did the cooks continue weighing returned food?', ['To find out who ate breakfast','To manage purchasing and waste costs','To give students marks','To compare the weight of two bowls'],1,'Khối lượng vẫn liên quan đến đặt nguyên liệu và chi phí xử lý phần bỏ đi.'],
+    [5,'Inference','What was convenient about the new small-bowl option?', ['It came with free pie.','It guaranteed an extra bowl later.','It could be chosen without a personal explanation.','It was reserved for late arrivals.'],2,'Khẩu phần nhỏ thành lựa chọn thông thường nên không cần giải thích.'],
+    [5,'Main idea','Which conclusion is closest to Rosa’s?', ['Better information and portions helped this kitchen reduce waste.','Beans were generally more popular than pie.','All colleges should use the same lunch timetable.','Weighing food was enough to explain student choices.'],0,'Rosa giới hạn kết luận ở cách cung cấp thông tin và khẩu phần phù hợp tại trường mình.']
+  ]);
+}
+
+{
+  const exam = window.VSTEP_EXAMS_B2.find(e => e.id === "b2-02");
+  const recordings = [
+  {
+    "part": 0,
+    "id": "b2-02-extra0",
+    "title": "Pool lockers",
+    "lines": [
+      {
+        "speaker": "Receptionist",
+        "en": "The pool is open during the changing-room repairs. Leave valuables with reception before you go downstairs. The spare lockers by the showers have doors, but their locks haven't been fitted yet.",
+        "vi": "Hồ bơi vẫn mở. Hãy gửi đồ quý ở quầy trước khi xuống tầng vì tủ cạnh vòi sen chưa lắp khóa."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Where should swimmers leave valuables today?",
+        "options": [
+          "At reception",
+          "Beside the showers",
+          "In a spare locker",
+          "Downstairs by the pool"
+        ],
+        "answer": 0,
+        "explainVi": "Tủ mới có cửa nhưng chưa có khóa nên cần gửi ở quầy.",
+        "qNum": 13
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-02-extra1",
+    "title": "Walking group",
+    "lines": [
+      {
+        "speaker": "Guide",
+        "en": "Tomorrow's walk ends at the station as usual. Meet by the fountain instead of the station entrance; the market stalls will block our usual starting point until midday.",
+        "vi": "Ngày mai chuyến đi vẫn kết thúc ở ga nhưng tập trung ở đài phun nước vì quầy chợ chắn điểm xuất phát cũ tới trưa."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What has changed about tomorrow's walk?",
+        "options": [
+          "Its finish time",
+          "Its final stop",
+          "Its length",
+          "Its meeting place"
+        ],
+        "answer": 3,
+        "explainVi": "Điểm cuối giữ nguyên; nhóm đổi nơi tập trung sang đài phun nước.",
+        "qNum": 14
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-02-extra2",
+    "title": "Kitchen scales",
+    "lines": [
+      {
+        "speaker": "Tutor",
+        "en": "For the evening cookery class bring an empty jar with a lid. We have scales for weighing ingredients and enough aprons for everyone, but nothing to carry the soup home in.",
+        "vi": "Lớp nấu ăn tối cần mang lọ rỗng có nắp. Lớp đủ cân và tạp dề nhưng thiếu vật đựng súp mang về."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Which item must participants supply?",
+        "options": [
+          "A lidded container",
+          "A kitchen scale",
+          "An apron",
+          "Soup ingredients"
+        ],
+        "answer": 0,
+        "explainVi": "Cần lọ có nắp để mang súp về.",
+        "qNum": 15
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-02-extra3",
+    "title": "Borrowed poles",
+    "lines": [
+      {
+        "speaker": "Volunteer",
+        "en": "If you borrowed walking poles on Sunday, keep them until our next session. The centre is taking inventory this week and the returns cupboard is locked. Your loan date has been extended automatically.",
+        "vi": "Ai mượn gậy đi bộ hôm Chủ nhật hãy giữ đến buổi sau. Trung tâm kiểm kê nên tủ trả đồ đang khóa, hạn mượn đã tự gia hạn."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What should borrowers do about Sunday's poles?",
+        "options": [
+          "Email for an extension",
+          "Return them to reception",
+          "Pay for another week",
+          "Bring them to the next session"
+        ],
+        "answer": 3,
+        "explainVi": "Thông báo yêu cầu giữ đến buổi kế và đã tự gia hạn.",
+        "qNum": 16
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-02-extra4",
+    "title": "The garden gate",
+    "lines": [
+      {
+        "speaker": "Gardener",
+        "en": "The herb garden will open at ten on Saturday. Anyone bringing a box of seedlings may use the side gate at nine to unload. Early access is for deliveries only; the plant exchange still begins at ten.",
+        "vi": "Vườn mở mười giờ thứ Bảy. Người chở hộp cây giống được vào cổng bên lúc chín giờ để dỡ hàng; đổi cây vẫn bắt đầu lúc mười giờ."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Who may use the garden gate before opening?",
+        "options": [
+          "People unloading seedlings",
+          "People wanting first choice of plants",
+          "All exchange members",
+          "Visitors buying tickets"
+        ],
+        "answer": 0,
+        "explainVi": "Quyền vào sớm chỉ dành cho người giao cây giống.",
+        "qNum": 17
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "b2-02-extra5",
+    "title": "Choosing a water stop",
+    "lines": [
+      {
+        "speaker": "Nora",
+        "en": "Shall we put our water table at the top of the hill? Everybody stops for a breath there anyway.",
+        "vi": "Hay đặt bàn nước trên đỉnh dốc? Ai cũng dừng thở ở đó."
+      },
+      {
+        "speaker": "Huy",
+        "en": "I tried carrying a full container up there yesterday. Half the water splashed out. The gate near the playground has a tap and it's still on the walking route.",
+        "vi": "Hôm qua mình mang can đầy lên đó và bị sóng ra nửa can. Cổng gần sân chơi có vòi và vẫn nằm trên đường đi."
+      },
+      {
+        "speaker": "Nora",
+        "en": "But isn't the playground locked before ten?",
+        "vi": "Nhưng trước mười giờ sân chơi đóng cửa mà?"
+      },
+      {
+        "speaker": "Huy",
+        "en": "The gate is. The tap faces the street. We should take a folding table, though. The stone wall beside the tap is too narrow for cups.",
+        "vi": "Cổng khóa nhưng vòi quay ra phố. Cần mang bàn gấp vì tường cạnh vòi quá hẹp để đặt cốc."
+      },
+      {
+        "speaker": "Nora",
+        "en": "I'll bring mine. Last year people kept throwing away half-full cups. Could we put out smaller ones, with a sign saying they can refill?",
+        "vi": "Mình mang bàn. Năm ngoái nhiều người vứt cốc còn nửa nước. Hay dùng cốc nhỏ kèm bảng nhắc được lấy thêm?"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Why does Nora initially favour the hilltop?",
+        "options": [
+          "There is a tap there.",
+          "It is nearer her house.",
+          "Walkers already pause there.",
+          "A folding table is stored there."
+        ],
+        "answer": 2,
+        "explainVi": "Nora nói mọi người vốn đã dừng ở đó để nghỉ.",
+        "qNum": 18
+      },
+      {
+        "stem": "What difficulty did Huy experience on the hill?",
+        "options": [
+          "He missed the gate.",
+          "The cups blew away.",
+          "Water spilled during transport.",
+          "The tap was turned off."
+        ],
+        "answer": 2,
+        "explainVi": "Nửa can nước bị sóng ra khi mang lên dốc.",
+        "qNum": 19
+      },
+      {
+        "stem": "Why can the tap be used before ten?",
+        "options": [
+          "It is accessible from the street.",
+          "Huy has a key.",
+          "Visitors can climb the wall.",
+          "The playground opens early for walkers."
+        ],
+        "answer": 0,
+        "explainVi": "Vòi hướng ra phố dù cổng sân chơi khóa.",
+        "qNum": 20
+      },
+      {
+        "stem": "What is the purpose of Nora's smaller cups?",
+        "options": [
+          "Reduce the walking distance",
+          "Avoid using a table",
+          "Limit each person to one drink",
+          "Reduce waste while allowing refills"
+        ],
+        "answer": 3,
+        "explainVi": "Cốc nhỏ giảm nước thừa và người đi vẫn được lấy thêm.",
+        "qNum": 21
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "b2-02-extra6",
+    "title": "Cooking on the radio",
+    "lines": [
+      {
+        "speaker": "An",
+        "en": "You asked me to explain my lentil dish on the radio. Should I bring the finished dish to the studio?",
+        "vi": "Bạn mời mình lên đài giới thiệu món đậu lăng. Có cần mang món đã nấu tới không?"
+      },
+      {
+        "speaker": "Jo",
+        "en": "A photo would be useful for the website, but on air we need details listeners can hear. What tells you the onions are ready?",
+        "vi": "Trang web dùng được ảnh nhưng trên sóng cần dấu hiệu người nghe hiểu được. Làm sao biết hành đã đạt?"
+      },
+      {
+        "speaker": "An",
+        "en": "My grandmother said to wait until the sharp smell softens. She never used a timer because our old stove heated unevenly.",
+        "vi": "Bà mình bảo đợi đến khi hành hết mùi hăng. Bếp cũ nóng không đều nên bà chẳng dùng đồng hồ."
+      },
+      {
+        "speaker": "Jo",
+        "en": "That's exactly the sort of detail we need. One listener wrote that recipes often assume everyone owns a blender. Does yours need one?",
+        "vi": "Đúng kiểu chi tiết mình cần. Thính giả nói công thức hay mặc định ai cũng có máy xay. Món bạn có cần không?"
+      },
+      {
+        "speaker": "An",
+        "en": "Only if you want it completely smooth. A fork works for a rougher texture. I'll demonstrate that version, and mention the blender at the end.",
+        "vi": "Chỉ cần nếu muốn thật mịn. Dĩa nghiền được kiểu thô hơn. Mình sẽ trình bày cách dùng dĩa và nhắc máy xay ở cuối."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Where would a photograph be useful according to Jo?",
+        "options": [
+          "On the studio wall",
+          "In the listener's letter",
+          "On the programme website",
+          "On the recipe timer"
+        ],
+        "answer": 2,
+        "explainVi": "Jo nói ảnh phù hợp cho website.",
+        "qNum": 22
+      },
+      {
+        "stem": "Why did An's grandmother avoid timing the onions?",
+        "options": [
+          "Her stove did not heat consistently.",
+          "She preferred uncooked onions.",
+          "She lost her timer.",
+          "The radio signal was poor."
+        ],
+        "answer": 0,
+        "explainVi": "Bếp cũ tỏa nhiệt không đều nên bà dựa vào mùi.",
+        "qNum": 23
+      },
+      {
+        "stem": "What point did the listener make about recipes?",
+        "options": [
+          "They use too many onions.",
+          "They take too little time.",
+          "They need clearer photographs.",
+          "They assume access to particular equipment."
+        ],
+        "answer": 3,
+        "explainVi": "Thính giả phàn nàn về việc mặc định ai cũng có máy xay.",
+        "qNum": 24
+      },
+      {
+        "stem": "Which version will An demonstrate?",
+        "options": [
+          "A chilled version",
+          "A mixture made in advance",
+          "One with no lentils",
+          "One mashed with a fork"
+        ],
+        "answer": 3,
+        "explainVi": "An chọn phiên bản nghiền dĩa, máy xay chỉ được nhắc cuối bài.",
+        "qNum": 25
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "b2-02-extra7",
+    "title": "The borrowed allotment",
+    "lines": [
+      {
+        "speaker": "Speaker",
+        "en": "I used to advertise our community garden as a place to grow your own dinner. Then a visitor asked when exactly she would receive her dinner. She thought her membership bought a weekly box of vegetables. We changed the notice to say that members share the work as well as the harvest. That solved one misunderstanding but exposed another. People with free Saturdays could come to the big digging sessions, while people working weekends felt they had nothing to offer. We began keeping a list of small jobs on the gate. Someone passing on Wednesday could tie up a leaning plant or record the water level in the tank. Nobody needed to wait for a supervisor. To my surprise the most popular job was recording the water level. It took a minute and made the next person's decision about watering easier. At harvest time we asked members what they valued. I expected them to mention the tomatoes. One woman showed me a page of names in her pocket diary: neighbours she could now ask for help when she went away. Next season I will still count the vegetables, because we have to plan what to plant, but I will leave room for answers I hadn't thought to count.",
+        "vi": "Tôi từng quảng cáo vườn là nơi tự trồng bữa tối. Một khách lại tưởng phí hội viên mua được hộp rau mỗi tuần. Chúng tôi sửa thông báo, nói rõ cùng lao động và chia thu hoạch. Người rảnh thứ Bảy đi đào đất được còn người làm cuối tuần thấy mình chẳng giúp được gì. Chúng tôi treo danh sách việc nhỏ trên cổng: ai qua thứ Tư có thể buộc cây nghiêng hay ghi mực nước bể, không cần chờ giám sát. Ghi mực nước được thích nhất vì chỉ tốn một phút và giúp người kế quyết định tưới. Khi thu hoạch tôi tưởng mọi người sẽ nhắc cà chua. Một phụ nữ cho xem danh sách hàng xóm có thể nhờ giúp lúc đi xa. Mùa tới tôi vẫn đếm rau để lên kế hoạch trồng nhưng cũng ghi những giá trị bất ngờ."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What did the first visitor expect her membership to provide?",
+        "options": [
+          "Regular deliveries of vegetables",
+          "A private garden gate",
+          "A Saturday gardening course",
+          "A water tank"
+        ],
+        "answer": 0,
+        "explainVi": "Bà tưởng phí hội viên mua một hộp rau hằng tuần.",
+        "qNum": 26
+      },
+      {
+        "stem": "Who felt left out of the digging sessions?",
+        "options": [
+          "Neighbours going on holiday",
+          "People without diaries",
+          "Members working weekends",
+          "Visitors growing tomatoes"
+        ],
+        "answer": 2,
+        "explainVi": "Lịch đào đất thứ Bảy loại người phải đi làm cuối tuần.",
+        "qNum": 27
+      },
+      {
+        "stem": "How did the list on the gate change participation?",
+        "options": [
+          "It let members help at convenient times.",
+          "It guaranteed personal supervision.",
+          "It assigned everyone a fixed weekday.",
+          "It replaced all group sessions."
+        ],
+        "answer": 0,
+        "explainVi": "Người qua vườn ngày khác có thể tự làm việc nhỏ.",
+        "qNum": 28
+      },
+      {
+        "stem": "Why was recording the tank level helpful?",
+        "options": [
+          "It measured tomato quality.",
+          "It earned an extra harvest share.",
+          "It identified the supervisor.",
+          "It informed the next watering decision."
+        ],
+        "answer": 3,
+        "explainVi": "Mực nước giúp người tới sau quyết định việc tưới.",
+        "qNum": 29
+      },
+      {
+        "stem": "What did the pocket diary illustrate?",
+        "options": [
+          "A need for stricter attendance",
+          "The exact value of produce",
+          "Relationships formed through the garden",
+          "The best date for planting"
+        ],
+        "answer": 2,
+        "explainVi": "Danh sách là hàng xóm bà có thể nhờ giúp khi đi xa.",
+        "qNum": 30
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "b2-02-extra8",
+    "title": "Learning to lead a walk",
+    "lines": [
+      {
+        "speaker": "Trainer",
+        "en": "When I trained as a volunteer walk leader, I spent an evening memorising the names of trees. On my first outing nobody asked about a tree. Instead, a man at the back wanted to know whether the path had another bench before the bridge. I didn't know. I had checked the distance and ignored the places where someone might need a break. The next week I walked the route again with a notebook. I marked seats, toilets and places where a person could leave early without getting lost. I used to think telling people about an early exit would encourage them to give up. In practice it helped one nervous newcomer join us: knowing she could leave made starting easier. At a busy junction I now stop on the near side and wait for everyone, instead of leading half the group across and waving the others after me. Finally, I always ask another volunteer to walk last. That person's job is to notice changes of pace, not to pressure slow walkers. The best report I received was that two strangers at the back had been talking so happily they hadn't noticed the hill.",
+        "vi": "Khi học dẫn nhóm đi bộ, tôi dành cả tối học tên cây. Buổi đầu chẳng ai hỏi về cây; một người cuối đoàn hỏi trước cầu còn ghế nào không. Tôi chỉ kiểm tra khoảng cách mà quên chỗ nghỉ. Tuần sau tôi ghi ghế, nhà vệ sinh và điểm có thể rời nhóm sớm mà không lạc. Từng lo nói về lối ra sẽ khiến người ta bỏ cuộc, tôi thấy một người mới yên tâm tham gia vì biết có thể rời sớm. Ở giao lộ đông, tôi đợi cả đoàn bên này đường thay vì dẫn nửa nhóm qua rồi vẫy nhóm sau. Tôi nhờ một tình nguyện viên đi cuối để nhận biết thay đổi tốc độ, không thúc ép ai. Báo cáo thú vị nhất là hai người lạ cuối đoàn nói chuyện vui đến mức quên cả dốc."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Which information had the trainer overlooked on the first outing?",
+        "options": [
+          "The distance to the bridge",
+          "The names of trees",
+          "The date of the walk",
+          "Opportunities to rest"
+        ],
+        "answer": 3,
+        "explainVi": "Người dẫn biết khoảng cách nhưng không biết có ghế trước cầu không.",
+        "qNum": 31
+      },
+      {
+        "stem": "Why did the newcomer join after hearing about an early exit?",
+        "options": [
+          "She planned to guide the group.",
+          "She wanted a shorter hill.",
+          "She knew the route already.",
+          "She could leave if necessary."
+        ],
+        "answer": 3,
+        "explainVi": "Biết có thể rời sớm khiến người mới bớt lo khi bắt đầu.",
+        "qNum": 32
+      },
+      {
+        "stem": "What does the trainer do before crossing a busy junction?",
+        "options": [
+          "Waits for the entire group on the starting side",
+          "Sends slow walkers first",
+          "Waves from across the road",
+          "Asks strangers to lead"
+        ],
+        "answer": 0,
+        "explainVi": "Người dẫn dừng bên này và đợi mọi người.",
+        "qNum": 33
+      },
+      {
+        "stem": "What is the final volunteer meant to monitor?",
+        "options": [
+          "Which tree attracts attention",
+          "How many seats are empty",
+          "Changes in walking speed",
+          "How long everyone speaks"
+        ],
+        "answer": 2,
+        "explainVi": "Đi cuối để phát hiện thay đổi nhịp đi của đoàn.",
+        "qNum": 34
+      },
+      {
+        "stem": "Why end the talk with the story of the two strangers?",
+        "options": [
+          "To warn against missing junctions",
+          "To encourage faster walking",
+          "To show the hill was unusually low",
+          "To illustrate an enjoyable experience at the back"
+        ],
+        "answer": 3,
+        "explainVi": "Họ mải trò chuyện vui đến quên dốc, minh họa giá trị của việc đi theo nhịp thoải mái.",
+        "qNum": 35
+      }
+    ]
+  }
+];
+  for (const {part, ...recording} of recordings) exam.listening[part].recordings.push(recording);
+  exam.listening.forEach((p,i)=>{ p.partLabel = ["Part 1 • Thông báo ngắn","Part 2 • Hội thoại","Part 3 • Bài nói"][i]; });
+  exam.reading = [exam.reading, ...[
+  {
+    "title": "The long way to the corner shop",
+    "topicVi": "Đường đi bộ tiếp cận được",
+    "wordCount": 542,
+    "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r0p1\">When Ellen moved into a flat above a bakery, the owner told her that the corner shop was five minutes away. He was right for a person who could take the steps beside the railway bridge. Ellen was pushing her father in a wheelchair. By the time they reached the shop, the bread they had brought from downstairs was cold. A map on the council website showed that both streets had pavements. What it failed to show was that a pavement could exist on paper and still lead a traveller to a dead end. Ellen sent the council a photograph of the steps and a description of the longer journey.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r0p2\">The reply came from a transport planner called Jo. She had a budget to improve just one crossing, and a drawer full of requests for changes across town. She asked Ellen whether local people might help her compare the routes. Rather than inviting them to a meeting in the town hall, Ellen suggested that they meet outside their own front doors. The first volunteer was a retired postman. He could name almost every street in the area, yet he had never noticed the missing section of pavement beside the bridge. On his rounds he had always crossed the road before reaching it.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r0p3\">Over the following fortnight, volunteers walked beside people making ordinary trips. Their instructions were to let the traveller choose the route. At first a volunteer wanted to steer a mother towards a smooth new crossing, until she explained that it added a busy road to her son's walk to school. A flat surface mattered less to her than staying on the same side of the traffic. The volunteers began marking decisions on their maps as well as physical features. A line turning away from a crossing might now carry a note explaining who had avoided it and why.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r0p4\">One suggestion attracted more signatures than any other. Residents wanted a crossing outside the railway station, where commuters often hurried into traffic. Jo agreed that the site deserved attention. But the busiest hour there was also the hour when most volunteers had been collecting signatures. At a quieter junction near a clinic, several people said they had stopped walking there altogether. Counting people who still crossed the road would leave those residents out of the picture. Jo therefore visited the clinic during an afternoon appointment session and asked how patients had arrived and whether they would have preferred another route.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r0p5\">In the end the council chose the clinic junction. It published both the decision and the evidence for it, including the station petition. Some commuters were disappointed, but several offered to help plan a later project after they saw how their request had been considered. Ellen still takes the long way to the corner shop. She regards the map as a promise to keep asking better questions, rather than a list of problems the town has already solved. Its most useful feature, she says, is a blank space beside each route where somebody can write about a journey they wanted to make but never began. Jo now keeps a copy at the clinic reception as well as at the station, so that people who rarely walk outside can add their experience too.</mark></p>",
+    "questions": [
+      {
+        "stem": "Whose journey did the bakery owner's estimate fit?",
+        "options": [
+          "A walker able to use the steps",
+          "A parent using a buggy",
+          "A cyclist avoiding the bridge",
+          "A wheelchair user taking a detour"
+        ],
+        "answer": 0,
+        "explainVi": "Năm phút chỉ đúng với người đi được bậc thang cạnh cầu.",
+        "id": "b2-02-q11",
+        "qNum": 11,
+        "type": "Detail",
+        "evidenceId": "b2-02-r0p1"
+      },
+      {
+        "stem": "What did Ellen's photograph help explain?",
+        "options": [
+          "Why the shop had closed",
+          "Where the railway line ended",
+          "Why a mapped pavement did not ensure access",
+          "How a bakery received deliveries"
+        ],
+        "answer": 2,
+        "explainVi": "Bậc thang chặn xe lăn dù bản đồ thể hiện có vỉa hè.",
+        "id": "b2-02-q12",
+        "qNum": 12,
+        "type": "Inference",
+        "evidenceId": "b2-02-r0p1"
+      },
+      {
+        "stem": "Why did Jo need to compare routes?",
+        "options": [
+          "Funding covered only one crossing.",
+          "The clinic was moving.",
+          "All petitions had expired.",
+          "The council needed a new railway map."
+        ],
+        "answer": 0,
+        "explainVi": "Jo chỉ có kinh phí cải tạo một điểm qua đường.",
+        "id": "b2-02-q13",
+        "qNum": 13,
+        "type": "Purpose",
+        "evidenceId": "b2-02-r0p2"
+      },
+      {
+        "stem": "Why had the postman missed the gap?",
+        "options": [
+          "He delivered only by bicycle.",
+          "He worked after dark.",
+          "He avoided the whole district.",
+          "He usually crossed earlier."
+        ],
+        "answer": 3,
+        "explainVi": "Ông thường sang đường trước khi tới đoạn thiếu vỉa hè.",
+        "id": "b2-02-q14",
+        "qNum": 14,
+        "type": "Detail",
+        "evidenceId": "b2-02-r0p2"
+      },
+      {
+        "stem": "Why did the mother avoid the new crossing?",
+        "options": [
+          "Its surface was uneven.",
+          "The school gate there was locked.",
+          "It introduced another busy road to negotiate.",
+          "Her son preferred the station."
+        ],
+        "answer": 2,
+        "explainVi": "Điểm qua đường phẳng nhưng khiến hai mẹ con phải qua thêm đường đông.",
+        "id": "b2-02-q15",
+        "qNum": 15,
+        "type": "Inference",
+        "evidenceId": "b2-02-r0p3"
+      },
+      {
+        "stem": "What does “steer” mean in the volunteer's proposal?",
+        "options": [
+          "Record",
+          "Block",
+          "Guide",
+          "Warn against"
+        ],
+        "answer": 2,
+        "explainVi": "Tình nguyện viên muốn hướng người mẹ tới điểm qua đường mới.",
+        "id": "b2-02-q16",
+        "qNum": 16,
+        "type": "Vocabulary",
+        "evidenceId": "b2-02-r0p3"
+      },
+      {
+        "stem": "What weakened a simple comparison based on signatures?",
+        "options": [
+          "Collection times favoured station users.",
+          "Patients signed twice.",
+          "Station users all lived elsewhere.",
+          "Volunteers lost the clinic petition."
+        ],
+        "answer": 0,
+        "explainVi": "Giờ thu chữ ký trùng lúc nhà ga đông nhất.",
+        "id": "b2-02-q17",
+        "qNum": 17,
+        "type": "Evidence",
+        "evidenceId": "b2-02-r0p4"
+      },
+      {
+        "stem": "Who would disappear from a count of current walkers?",
+        "options": [
+          "Children accompanied by parents",
+          "People carrying bags",
+          "Volunteers at the station",
+          "Residents who had given up that journey"
+        ],
+        "answer": 3,
+        "explainVi": "Người đã bỏ đi bộ không xuất hiện trong lượt qua đường hiện tại.",
+        "id": "b2-02-q18",
+        "qNum": 18,
+        "type": "Inference",
+        "evidenceId": "b2-02-r0p4"
+      },
+      {
+        "stem": "What encouraged some commuters to help again?",
+        "options": [
+          "A guarantee of immediate funding",
+          "A shorter route to the station",
+          "An invitation to work for the clinic",
+          "Seeing the reasons behind the decision"
+        ],
+        "answer": 3,
+        "explainVi": "Công khai bằng chứng giúp họ thấy kiến nghị đã được xem xét.",
+        "id": "b2-02-q19",
+        "qNum": 19,
+        "type": "Attitude",
+        "evidenceId": "b2-02-r0p5"
+      },
+      {
+        "stem": "What does the blank space on the map invite people to record?",
+        "options": [
+          "The price of future crossings",
+          "The time trains arrive",
+          "Trips prevented by barriers",
+          "Projects already completed"
+        ],
+        "answer": 2,
+        "explainVi": "Ellen muốn ghi cả hành trình mong muốn nhưng chưa thể bắt đầu.",
+        "id": "b2-02-q20",
+        "qNum": 20,
+        "type": "Main idea",
+        "evidenceId": "b2-02-r0p5"
+      }
+    ]
+  },
+  {
+    "title": "A choir between shifts",
+    "topicVi": "Âm nhạc và đời sống ca kíp",
+    "wordCount": 540,
+    "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r1p1\">At the end of a night shift, the last thing Mina expected to do was sing. A colleague had left a note on her locker inviting her to a new workplace choir. The first rehearsal was at six on Thursday evening. For people in offices upstairs that was the end of the day. For Mina it was the middle of her sleep. She nearly threw the invitation away. Instead, she wrote the hours of her next three shifts on the back and slid it under the organiser's door. Two days later a second note appeared. This time it asked a question: when could she reasonably come?</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r1p2\">The organiser, Luis, had borrowed a hall for a fixed hour each week and had already printed fifty song sheets. He could not afford to hire another room. What he could offer was fifteen minutes in a staff kitchen on Tuesday mornings, after one team finished and before another began. There was no piano there, and the fridge made a low buzzing sound. The first singers kept stopping because they thought one of them was singing the wrong note. Once somebody pointed at the fridge, they laughed and carried on. For their purposes the kitchen was good enough.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r1p3\">Luis had planned to teach everybody the same four songs for a public concert. The kitchen group changed his mind. Two members were happy to sing but did not want to stand on a stage. A third wanted to bring a song she remembered from childhood, although she could write down neither its words nor its tune. Luis recorded her singing it slowly and sent the recording to the group with her permission. A colleague from a different country recognised the melody but knew different words. At the next meeting the group tried both versions, and the concert programme became a less urgent subject.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r1p4\">When the building manager heard that the choir had grown, he asked for numbers to include in a staff report. The Thursday group had a regular list of twenty names. The kitchen group had only eight names on its list, but the names changed as work schedules moved. Counting the people in the room on one particular Tuesday would make the activity look smaller than it was. Adding up every visit would create the opposite impression because regular singers would appear several times. Luis decided to report two figures, the number of different singers in a month and the number of sessions each group had managed to hold.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r1p5\">By spring the choir had given one short performance in the entrance hall. Some members sang, others chose the songs, and Mina quietly arranged chairs before going home to bed. On the printed programme all these jobs were listed together. Nobody claimed that singing had solved the difficulties of shift work. The lasting change was smaller: a few people who previously knew one another only by the initials on a duty sheet could now greet each other by name. When a new manager offered the choir a brighter room at a less convenient time, both groups asked to keep the kitchen. They had learned that a fine room is of limited value if the people who want to use it cannot be there together.</mark></p>",
+    "questions": [
+      {
+        "stem": "Why was the Thursday invitation inconvenient for Mina?",
+        "options": [
+          "It arrived after the concert.",
+          "She worked in a different building.",
+          "She normally slept at that hour.",
+          "It required her to organise rehearsals."
+        ],
+        "answer": 2,
+        "explainVi": "Sáu giờ tối rơi vào giữa giấc ngủ của người làm ca đêm.",
+        "id": "b2-02-q21",
+        "qNum": 21,
+        "type": "Detail",
+        "evidenceId": "b2-02-r1p1"
+      },
+      {
+        "stem": "What did Mina communicate by returning her shift times?",
+        "options": [
+          "Her schedule was a barrier to joining.",
+          "She wished to work in the office.",
+          "She could lend the group a hall.",
+          "She wanted to conduct on Thursdays."
+        ],
+        "answer": 0,
+        "explainVi": "Ghi giờ ca làm là cách cho Luis thấy trở ngại thời gian.",
+        "id": "b2-02-q22",
+        "qNum": 22,
+        "type": "Inference",
+        "evidenceId": "b2-02-r1p1"
+      },
+      {
+        "stem": "What limited Luis's choice of an extra venue?",
+        "options": [
+          "The piano was broken.",
+          "Nobody would print more songs.",
+          "The kitchen was locked at night.",
+          "His budget could not cover another rental."
+        ],
+        "answer": 3,
+        "explainVi": "Luis không đủ tiền thuê phòng thứ hai.",
+        "id": "b2-02-q23",
+        "qNum": 23,
+        "type": "Detail",
+        "evidenceId": "b2-02-r1p2"
+      },
+      {
+        "stem": "Why did the singers initially keep pausing?",
+        "options": [
+          "They mistook a noise for a singer's error.",
+          "They had lost their words.",
+          "The other team needed the room.",
+          "Luis was recording each attempt."
+        ],
+        "answer": 0,
+        "explainVi": "Tiếng tủ lạnh khiến họ nghĩ có người hát sai nốt.",
+        "id": "b2-02-q24",
+        "qNum": 24,
+        "type": "Cause",
+        "evidenceId": "b2-02-r1p2"
+      },
+      {
+        "stem": "How did Luis share the childhood song?",
+        "options": [
+          "He asked its writer to post the words.",
+          "He copied it from the concert programme.",
+          "He made an authorised recording.",
+          "He sent a photograph of its music."
+        ],
+        "answer": 2,
+        "explainVi": "Luis xin phép ghi âm người nhớ bài hát rồi gửi cho nhóm.",
+        "id": "b2-02-q25",
+        "qNum": 25,
+        "type": "Detail",
+        "evidenceId": "b2-02-r1p3"
+      },
+      {
+        "stem": "What did the two sets of lyrics demonstrate?",
+        "options": [
+          "One singer had memorised the wrong tune.",
+          "The concert needed a single language.",
+          "A melody could connect different experiences.",
+          "The older version had to be discarded."
+        ],
+        "answer": 2,
+        "explainVi": "Hai người từ hai nước nhận ra cùng giai điệu nhưng biết lời khác nhau.",
+        "id": "b2-02-q26",
+        "qNum": 26,
+        "type": "Inference",
+        "evidenceId": "b2-02-r1p3"
+      },
+      {
+        "stem": "Why would adding all visits misrepresent participation?",
+        "options": [
+          "The kitchen had no sign-in sheet.",
+          "Some sessions occurred on Thursdays.",
+          "New singers attended only in spring.",
+          "One regular could be counted repeatedly."
+        ],
+        "answer": 3,
+        "explainVi": "Tổng lượt tính lại cùng người nhiều lần.",
+        "id": "b2-02-q27",
+        "qNum": 27,
+        "type": "Comparison",
+        "evidenceId": "b2-02-r1p4"
+      },
+      {
+        "stem": "Which figure accompanied monthly unique singer counts?",
+        "options": [
+          "Sessions held by each group",
+          "Money spent on printing",
+          "Songs performed without a piano",
+          "Average shift length"
+        ],
+        "answer": 0,
+        "explainVi": "Luis báo thêm số buổi mỗi nhóm tổ chức được.",
+        "id": "b2-02-q28",
+        "qNum": 28,
+        "type": "Detail",
+        "evidenceId": "b2-02-r1p4"
+      },
+      {
+        "stem": "What did listing all the jobs on the programme suggest?",
+        "options": [
+          "Only trained singers could perform.",
+          "Every member attended every session.",
+          "Contributions away from the stage mattered.",
+          "The manager chose the songs."
+        ],
+        "answer": 2,
+        "explainVi": "Mina kê ghế và người chọn bài đều được ghi tên bên cạnh người hát.",
+        "id": "b2-02-q29",
+        "qNum": 29,
+        "type": "Attitude",
+        "evidenceId": "b2-02-r1p5"
+      },
+      {
+        "stem": "Why did the groups turn down the brighter room?",
+        "options": [
+          "It was too small for a piano.",
+          "They disliked the new manager.",
+          "It had no entrance hall.",
+          "Its timetable made meeting harder."
+        ],
+        "answer": 3,
+        "explainVi": "Căn phòng tốt hơn nhưng thời gian kém phù hợp khiến thành viên khó có mặt cùng nhau.",
+        "id": "b2-02-q30",
+        "qNum": 30,
+        "type": "Inference",
+        "evidenceId": "b2-02-r1p5"
+      }
+    ]
+  },
+  {
+    "title": "Waiting for shade",
+    "topicVi": "Không gian công cộng mùa nóng",
+    "wordCount": 536,
+    "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r2p1\">A small square in Westmere had six benches and no shortage of people passing through it. Nevertheless, on summer afternoons most of the benches were empty. A councillor suggested moving three of them to a nearby sports ground, where parents often had to stand during matches. Before the move went ahead, an apprentice gardener named Ruth asked for a week to watch the square. She had spent several lunch breaks standing in the narrow shadow of a building while an empty bench shone in the sunshine just a few steps away. From her point of view, the square had plenty of seats but very few places to sit.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r2p2\">At first Ruth marked the position of each patch of shade on a map at noon. The picture looked encouraging because two benches lay entirely inside a shadow. By the time an afternoon bus arrived with shoppers returning from town, however, that shadow had moved across the paving stones and halfway up a wall. A photograph taken at noon could therefore answer a different question from the one the councillor needed to ask. Ruth returned at the times the buses arrived. This time she wrote down where people waited as well as whether they sat down. Several stood behind a tall noticeboard, although they could not see the bus stop from there.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r2p3\">Planting trees seemed an obvious response, and the local newspaper published a drawing of the square with six mature trees. A nursery owner gently pointed out that the drawing showed the square as it might look in fifteen years. Young trees would need water and protection long before their branches were wide enough to shelter a family. The council could still plant them, she said, but a person arriving next July would need a different answer. An offer from a local café to lend two large umbrellas for the summer gave Ruth a way to test a temporary arrangement.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r2p4\">The first umbrella was set over a bench beside the noticeboard. The second went next to the path leading to the shops. People immediately used both, but a delivery worker pointed out that the second umbrella forced him to push his trolley onto the grass. Moving it closer to the bench solved that problem and created another: a person sitting at one end could no longer see an approaching bus. After several small adjustments, the workers painted a mark where the stand should go. Staff could then put it back in the same place each morning without having to repeat the whole experiment.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"b2-02-r2p5\">In September the councillor visited again. None of the benches had moved to the sports ground. Instead of announcing that the problem there had been solved, the council opened a separate discussion with the parents who used it. In the square, two young trees were planted and the café agreed to lend its umbrellas again the following year. Ruth's notebook remained in the parks office. The first page contained her original map of the square at noon; the last listed the times of buses, deliveries and watering rounds. Between those pages an argument about the number of benches had become a practical question about who could use a particular seat at a particular time.</mark></p>",
+    "questions": [
+      {
+        "stem": "What did Ruth mean by having seats but few places to sit?",
+        "options": [
+          "Sun exposure made the seats unattractive.",
+          "Most benches needed repairs.",
+          "The seats were reserved for parents.",
+          "Shoppers preferred standing on buses."
+        ],
+        "answer": 0,
+        "explainVi": "Ruth đứng trong bóng râm dù ghế ngay gần đó vì ghế ở ngoài nắng.",
+        "id": "b2-02-q31",
+        "qNum": 31,
+        "type": "Contrast",
+        "evidenceId": "b2-02-r2p1"
+      },
+      {
+        "stem": "Who was expected to benefit if benches were removed?",
+        "options": [
+          "People waiting behind the noticeboard",
+          "Nursery workers",
+          "Parents at sports matches",
+          "Shoppers in the square"
+        ],
+        "answer": 2,
+        "explainVi": "Phụ huynh phải đứng xem trận đấu ở sân thể thao.",
+        "id": "b2-02-q32",
+        "qNum": 32,
+        "type": "Detail",
+        "evidenceId": "b2-02-r2p1"
+      },
+      {
+        "stem": "Why did Ruth start visiting at bus arrival times?",
+        "options": [
+          "Noon shade did not represent conditions shoppers met.",
+          "Bus drivers had requested interviews.",
+          "The map had no noticeboard.",
+          "Deliveries took place only at noon."
+        ],
+        "answer": 0,
+        "explainVi": "Bóng mát đã dời khi khách mua sắm đi xe buýt về.",
+        "id": "b2-02-q33",
+        "qNum": 33,
+        "type": "Method",
+        "evidenceId": "b2-02-r2p2"
+      },
+      {
+        "stem": "What did waiting behind the noticeboard reveal?",
+        "options": [
+          "People wanted to read notices.",
+          "The buses arrived too early.",
+          "The pavement had been closed.",
+          "Some people accepted a poorer view for shade."
+        ],
+        "answer": 3,
+        "explainVi": "Họ đứng nơi có bóng dù không nhìn thấy trạm.",
+        "id": "b2-02-q34",
+        "qNum": 34,
+        "type": "Inference",
+        "evidenceId": "b2-02-r2p2"
+      },
+      {
+        "stem": "Why mention fifteen years in discussing the drawing?",
+        "options": [
+          "To date an old newspaper photograph",
+          "To estimate the cost of moving benches",
+          "To distinguish mature shade from immediate relief",
+          "To set a deadline for planting"
+        ],
+        "answer": 2,
+        "explainVi": "Tranh vẽ cây đã lớn; cây mới trồng chưa thể che cho người đến mùa hè sau.",
+        "id": "b2-02-q35",
+        "qNum": 35,
+        "type": "Purpose",
+        "evidenceId": "b2-02-r2p3"
+      },
+      {
+        "stem": "What did the café's offer allow Ruth to do?",
+        "options": [
+          "Buy mature trees",
+          "Move the sports ground",
+          "Try an interim source of shade",
+          "Employ a gardener for fifteen years"
+        ],
+        "answer": 2,
+        "explainVi": "Hai ô che cho phép thử giải pháp tạm thời trong mùa hè.",
+        "id": "b2-02-q36",
+        "qNum": 36,
+        "type": "Detail",
+        "evidenceId": "b2-02-r2p3"
+      },
+      {
+        "stem": "Which problem came to light after the second umbrella was moved?",
+        "options": [
+          "It blocked a seated person's view of a bus.",
+          "The trolley could no longer reach the grass.",
+          "People stopped using both benches.",
+          "The noticeboard fell over."
+        ],
+        "answer": 0,
+        "explainVi": "Dời ô xử lý lối xe đẩy nhưng che tầm nhìn từ đầu ghế.",
+        "id": "b2-02-q37",
+        "qNum": 37,
+        "type": "Sequence",
+        "evidenceId": "b2-02-r2p4"
+      },
+      {
+        "stem": "What was the pavement mark for?",
+        "options": [
+          "Reserving space for an extra tree",
+          "Guiding shoppers to the bus",
+          "Showing the width of a trolley",
+          "Restoring the tested position each day"
+        ],
+        "answer": 3,
+        "explainVi": "Nhân viên đặt chân ô đúng chỗ đã thử mà không phải điều chỉnh lại.",
+        "id": "b2-02-q38",
+        "qNum": 38,
+        "type": "Purpose",
+        "evidenceId": "b2-02-r2p4"
+      },
+      {
+        "stem": "How did the council respond to parents at the sports ground?",
+        "options": [
+          "It sent all six benches.",
+          "It began a separate discussion with them.",
+          "It offered them the café umbrellas.",
+          "It told them to use the square."
+        ],
+        "answer": 1,
+        "explainVi": "Nhu cầu ở sân vẫn còn nên hội đồng mở cuộc trao đổi riêng.",
+        "id": "b2-02-q39",
+        "qNum": 39,
+        "type": "Detail",
+        "evidenceId": "b2-02-r2p5"
+      },
+      {
+        "stem": "Which description best captures the change in Ruth's investigation?",
+        "options": [
+          "From transport planning to growing trees",
+          "From a shopping survey to a sports petition",
+          "From counting furniture to understanding when it is usable",
+          "From hiring staff to reducing bus fares"
+        ],
+        "answer": 2,
+        "explainVi": "Sổ ban đầu ghi ghế và bóng râm, cuối cùng xét cả lịch xe, giao hàng và sử dụng thực tế.",
+        "id": "b2-02-q40",
+        "qNum": 40,
+        "type": "Main idea",
+        "evidenceId": "b2-02-r2p5"
+      }
+    ]
+  }
+]];
+}
+
+{
+  const exam = window.VSTEP_EXAMS_B2.find(e => e.id === "b2-03");
+  const recordings = [
+  {
+    "part": 0,
+    "id": "b2-03-extra0",
+    "title": "Charging bay",
+    "lines": [
+      {
+        "speaker": "Attendant",
+        "en": "Bay four is out of use until tomorrow. If you booked it, the same code opens bay six, on the other side of the ramp. Your reservation time hasn't changed.",
+        "vi": "Ô số bốn ngừng dùng tới mai. Nếu đã đặt ô đó, mã cũ mở được ô sáu bên kia dốc, giờ đặt giữ nguyên."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What should the driver change?",
+        "options": [
+          "The booking code",
+          "The arrival time",
+          "The reservation date",
+          "The bay used"
+        ],
+        "answer": 3,
+        "explainVi": "Giữ mã và giờ nhưng chuyển từ ô bốn sang ô sáu.",
+        "qNum": 13
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-03-extra1",
+    "title": "Bus ticket trial",
+    "lines": [
+      {
+        "speaker": "Driver",
+        "en": "Tap your trial pass when you get on and again when you leave. You won't pay twice. The second tap tells our planners where passengers finish their journeys.",
+        "vi": "Chạm thẻ thử nghiệm cả lúc lên lẫn lúc xuống. Không bị tính phí hai lần; lần sau cho biết khách kết thúc hành trình ở đâu."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Why is a second tap requested?",
+        "options": [
+          "To request the next stop",
+          "To collect a return fare",
+          "To renew the pass",
+          "To identify where passengers get off"
+        ],
+        "answer": 3,
+        "explainVi": "Lần chạm khi xuống ghi điểm kết thúc chuyến.",
+        "qNum": 14
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-03-extra2",
+    "title": "Window samples",
+    "lines": [
+      {
+        "speaker": "Host",
+        "en": "The window display in our energy centre is hands-on. Try opening each sample, but leave the coloured stickers in place. The numbers on them match the descriptions in your booklet.",
+        "vi": "Khu mẫu cửa sổ cho phép mở thử từng mẫu nhưng đừng bóc nhãn màu. Số trên nhãn khớp mô tả trong tập hướng dẫn."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Why must the stickers remain attached?",
+        "options": [
+          "They keep the windows shut.",
+          "They show the selling price.",
+          "They identify the visitors.",
+          "They link samples to written descriptions."
+        ],
+        "answer": 3,
+        "explainVi": "Số nhãn tương ứng phần mô tả trong sách.",
+        "qNum": 15
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-03-extra3",
+    "title": "Evening train",
+    "lines": [
+      {
+        "speaker": "Conductor",
+        "en": "Passengers with folding bicycles may stay in this carriage once the bikes are folded. Full-size bicycles belong at the rear today; the usual cycle space at the front is carrying replacement seats.",
+        "vi": "Khách có xe gấp được ở toa này nếu gấp xe. Xe cỡ thường hôm nay phải để cuối tàu vì chỗ đầu tàu đang chở ghế thay thế."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Where should an unfolded full-size bicycle go today?",
+        "options": [
+          "In the front cycle space",
+          "In the station building",
+          "Beside any empty seat",
+          "At the rear of the train"
+        ],
+        "answer": 3,
+        "explainVi": "Chỗ thường dùng phía trước đang chở ghế nên xe lớn để cuối tàu.",
+        "qNum": 16
+      }
+    ]
+  },
+  {
+    "part": 0,
+    "id": "b2-03-extra4",
+    "title": "Lamp exchange",
+    "lines": [
+      {
+        "speaker": "Organiser",
+        "en": "For our lamp exchange, bring the old bulb in its box if you still have it. No box? A photo of the writing on its base will help us choose the right replacement. Please leave your lamp at home.",
+        "vi": "Khi đổi bóng hãy mang bóng trong hộp cũ nếu còn. Nếu mất hộp, ảnh chụp chữ ở đế giúp chọn đúng loại. Để đèn ở nhà."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What will help identify a bulb when its box is missing?",
+        "options": [
+          "A photograph of its base markings",
+          "The whole lamp",
+          "A picture of the room",
+          "A copy of the electricity bill"
+        ],
+        "answer": 0,
+        "explainVi": "Chụp chữ trên đế bóng để xác định loại thay thế.",
+        "qNum": 17
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "b2-03-extra5",
+    "title": "An electric delivery round",
+    "lines": [
+      {
+        "speaker": "Mai",
+        "en": "The new van still had plenty of charge after my morning round. I think we could add the hill district tomorrow.",
+        "vi": "Xe mới chạy tuyến sáng xong vẫn dư điện. Mai mình có thể thêm khu đồi."
+      },
+      {
+        "speaker": "Jon",
+        "en": "Today the boxes were mostly empty jars going back to the supplier. Tomorrow we're delivering full jars. I'd try the old route once with that load before promising another district.",
+        "vi": "Hôm nay chủ yếu chở lọ rỗng trả nhà cung cấp. Mai chở lọ đầy. Nên thử tuyến cũ với tải đó rồi mới hứa đi thêm khu."
+      },
+      {
+        "speaker": "Mai",
+        "en": "Fair point. At least the quiet motor means we can start earlier without waking anyone.",
+        "vi": "Cũng đúng. Ít nhất động cơ êm cho phép khởi hành sớm mà không đánh thức ai."
+      },
+      {
+        "speaker": "Jon",
+        "en": "The motor isn't what Mrs Lane hears. It's the metal ramp hitting the pavement. She was nice about it, but she did ask us to lower it by hand.",
+        "vi": "Bà Lane không nghe động cơ mà nghe tiếng dốc kim loại đập vỉa hè. Bà nói nhẹ nhàng nhưng nhờ mình hạ dốc bằng tay."
+      },
+      {
+        "speaker": "Mai",
+        "en": "Right. I'll note the charge at the start and finish, and the weight we carried. Then we'll have something firmer than my impression.",
+        "vi": "Được. Mình ghi mức điện lúc đi và lúc về cùng trọng lượng hàng để có cơ sở hơn cảm giác của mình."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Why is Mai optimistic about adding another district?",
+        "options": [
+          "The road has been widened.",
+          "The hill route has fewer stops.",
+          "The supplier offered another van.",
+          "The van finished with charge to spare."
+        ],
+        "answer": 3,
+        "explainVi": "Sau vòng sáng xe còn dư điện nên Mai lạc quan.",
+        "qNum": 18
+      },
+      {
+        "stem": "What makes tomorrow's round different?",
+        "options": [
+          "The jars will contain goods.",
+          "The supplier will drive.",
+          "The district will be closed.",
+          "The van will lose its ramp."
+        ],
+        "answer": 0,
+        "explainVi": "Hôm nay lọ rỗng, ngày mai lọ đầy nên tải khác.",
+        "qNum": 19
+      },
+      {
+        "stem": "What disturbed Mrs Lane?",
+        "options": [
+          "Early voices",
+          "A warning bell",
+          "The van motor",
+          "The ramp striking the pavement"
+        ],
+        "answer": 3,
+        "explainVi": "Bà nghe tiếng dốc kim loại đập xuống.",
+        "qNum": 20
+      },
+      {
+        "stem": "What information will Mai add to the battery readings?",
+        "options": [
+          "The number of sleeping residents",
+          "The cost of the jars",
+          "The load weight",
+          "The height of every pavement"
+        ],
+        "answer": 2,
+        "explainVi": "Mai sẽ ghi cả trọng lượng đã chở.",
+        "qNum": 21
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "id": "b2-03-extra6",
+    "title": "A sign for the cycle lane",
+    "lines": [
+      {
+        "speaker": "Tom",
+        "en": "Visitors keep turning into the staff car park instead of following our cycle lane. I can order a bigger sign.",
+        "vi": "Khách cứ rẽ vào bãi xe nhân viên thay vì theo làn xe đạp. Mình có thể đặt biển lớn hơn."
+      },
+      {
+        "speaker": "Lea",
+        "en": "I rode here yesterday. The sign is perfectly readable once you've turned. Before the turn a hedge hides it. Why not move it back towards the corner?",
+        "vi": "Hôm qua mình đạp tới. Rẽ xong thì biển rõ; trước chỗ rẽ bị hàng rào cây che. Hay dời biển về gần góc?"
+      },
+      {
+        "speaker": "Tom",
+        "en": "That corner belongs to the bakery. We can't dig a post in without asking. Could we test the position first?",
+        "vi": "Góc đó thuộc tiệm bánh. Không thể đào cột khi chưa hỏi. Mình thử vị trí trước được không?"
+      },
+      {
+        "speaker": "Lea",
+        "en": "The baker offered to put a paper arrow in his window for a week. I would count wrong turns before and after, at the same time of day.",
+        "vi": "Chủ tiệm đề nghị dán mũi tên giấy ở cửa sổ một tuần. Mình sẽ đếm lượt rẽ nhầm trước và sau vào cùng giờ."
+      },
+      {
+        "speaker": "Tom",
+        "en": "Let's avoid Saturday. There's a street fair, and people will be using the car park entrance to reach the stalls on purpose.",
+        "vi": "Tránh thứ Bảy vì có hội chợ, khách sẽ cố ý đi lối bãi xe để đến quầy."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What does Lea identify as the problem with the present sign?",
+        "options": [
+          "Its lettering is too small.",
+          "It points to the wrong street.",
+          "It is hidden before the decision point.",
+          "Its colours match the bakery."
+        ],
+        "answer": 2,
+        "explainVi": "Hàng rào che biển trước khi người đi xe phải quyết định rẽ.",
+        "qNum": 22
+      },
+      {
+        "stem": "Why can't Tom immediately install a new post?",
+        "options": [
+          "The land belongs to the bakery.",
+          "The cycle lane is unfinished.",
+          "The sign has not been printed.",
+          "He has no accurate counts."
+        ],
+        "answer": 0,
+        "explainVi": "Đất của tiệm bánh nên cần được phép đào.",
+        "qNum": 23
+      },
+      {
+        "stem": "What would the paper arrow test?",
+        "options": [
+          "Whether an earlier visible cue reduces wrong turns",
+          "Whether visitors like street fairs",
+          "Whether the hedge grows quickly",
+          "Whether the car park needs more places"
+        ],
+        "answer": 0,
+        "explainVi": "Đặt mũi tên ở vị trí mới và so lượt rẽ nhầm.",
+        "qNum": 24
+      },
+      {
+        "stem": "Why exclude Saturday's traffic from the comparison?",
+        "options": [
+          "The baker closes every Saturday.",
+          "The hedge will be cut.",
+          "The cycle lane will be painted.",
+          "Some apparent wrong turns will be intentional."
+        ],
+        "answer": 3,
+        "explainVi": "Khách hội chợ cố ý dùng lối bãi xe để tới quầy.",
+        "qNum": 25
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "b2-03-extra7",
+    "title": "A warm room above the shop",
+    "lines": [
+      {
+        "speaker": "Speaker",
+        "en": "Our first winter in the room above the bookshop was uncomfortable. The thermometer on the wall said twenty degrees, yet anyone sitting by the window reached for a coat. I assumed we needed a larger heater. The shop owner suggested moving the thermometer instead. Beside the window it gave a much lower reading. That didn't tell us exactly how to fix the room, but it explained why two people could disagree honestly about how warm it was. We borrowed a heavy curtain and closed it before sunset. For a week I recorded the reading at the same chair each evening. I nearly announced that the curtain had solved everything, until I noticed that the outdoor temperature had risen during the trial. We kept recording when the cold weather returned. The chair still felt better with the curtain closed, though mornings remained chilly. Our next change cost nothing: we moved the reading group to the far table and used the cooler corner for storing books. My advice is to describe the activity you want to make comfortable before buying equipment. A room may have several different climates at once.",
+        "vi": "Mùa đông đầu trong phòng trên tiệm sách rất khó chịu. Nhiệt kế trên tường chỉ hai mươi độ nhưng ai ngồi cạnh cửa sổ đều cần áo khoác. Tôi định mua máy sưởi lớn hơn. Chủ tiệm bảo dời nhiệt kế; gần cửa sổ số đo thấp hơn nhiều. Vậy nên hai người có thể cảm thấy khác nhau. Chúng tôi mượn rèm dày, đóng trước hoàng hôn và đo ở cùng ghế mỗi tối một tuần. Tôi suýt kết luận rèm đã giải quyết tất cả thì nhận ra ngoài trời cũng ấm lên. Khi trời lạnh lại chúng tôi tiếp tục ghi. Đóng rèm ghế vẫn dễ chịu hơn dù buổi sáng còn lạnh. Rồi chúng tôi dời nhóm đọc tới bàn phía xa và để sách ở góc lạnh hơn. Nên xác định hoạt động cần được thoải mái trước khi mua thiết bị vì trong một phòng có thể có nhiều mức nhiệt."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What did the speaker first think the room required?",
+        "options": [
+          "New shelves",
+          "A smaller table",
+          "A more powerful heater",
+          "Another window"
+        ],
+        "answer": 2,
+        "explainVi": "Người nói ban đầu cho rằng phải mua máy sưởi lớn hơn.",
+        "qNum": 26
+      },
+      {
+        "stem": "What did moving the thermometer demonstrate?",
+        "options": [
+          "The instrument was broken.",
+          "The wall needed repair.",
+          "Temperature depended on location in the room.",
+          "Coats prevented accurate readings."
+        ],
+        "answer": 2,
+        "explainVi": "Ở cửa sổ số đo thấp hơn hẳn trên tường.",
+        "qNum": 27
+      },
+      {
+        "stem": "Why hesitate to credit the curtain after the first week?",
+        "options": [
+          "The weather outdoors had also become warmer.",
+          "The chair had been moved each night.",
+          "The thermometer had disappeared.",
+          "Nobody had closed the curtain."
+        ],
+        "answer": 0,
+        "explainVi": "Nhiệt ngoài trời tăng là một lời giải thích khác.",
+        "qNum": 28
+      },
+      {
+        "stem": "What was moved to the colder corner?",
+        "options": [
+          "A heater",
+          "The reading group",
+          "The far table",
+          "Books for storage"
+        ],
+        "answer": 3,
+        "explainVi": "Nhóm đọc chuyển ra xa, góc mát dùng chứa sách.",
+        "qNum": 29
+      },
+      {
+        "stem": "Which advice best reflects the speaker's experience?",
+        "options": [
+          "Buy a heater before collecting data.",
+          "Use the same furniture in every season.",
+          "Take readings only at sunset.",
+          "Start by considering how the space is used."
+        ],
+        "answer": 3,
+        "explainVi": "Cần xác định hoạt động và vị trí cần thoải mái trước khi mua thiết bị.",
+        "qNum": 30
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "id": "b2-03-extra8",
+    "title": "Counting journeys on market day",
+    "lines": [
+      {
+        "speaker": "Planner",
+        "en": "When our town introduced a small electric shuttle on market days, we counted every passenger boarding it. In the first month we recorded a thousand boardings. The local newsletter called that a thousand car trips saved. I wish it were that simple. One woman told me she used to walk to the market and now took the shuttle home with her shopping. Another used to drive her father there, return home, and drive back later to collect him. If he could manage the shuttle both ways, the family might avoid several car journeys in one day. We needed to ask about the trip people would otherwise have made. Even that question needed care. A man who answered 'car' was a passenger in a neighbour's car which would go to market anyway. We added a question about whether the vehicle itself would stay at home. A few people found the survey too long, so we interviewed a different small group each week rather than questioning everyone on every ride. Our report still gives the boarding total. It shows use of the service and helps us choose a suitable vehicle size. We now publish a separate estimate of car travel avoided, with an explanation of how uncertain it is.",
+        "vi": "Khi thị trấn mở xe trung chuyển điện ngày họp chợ, tháng đầu có nghìn lượt lên xe. Bản tin gọi đó là nghìn chuyến ô tô giảm được. Một phụ nữ trước kia đi bộ nay đi xe về cùng hàng mua. Người khác thường lái đưa bố tới, về nhà rồi lái lại đón. Nếu bố đi xe trung chuyển hai chiều, gia đình có thể bớt nhiều lượt xe. Chúng tôi cần hỏi trước đó người ta sẽ đi thế nào. Một người trả lời đi ô tô nhưng thực ra đi nhờ xe hàng xóm vốn vẫn ra chợ. Chúng tôi hỏi thêm liệu chiếc xe có ở nhà không. Có người thấy khảo sát dài nên mỗi tuần chỉ hỏi một nhóm nhỏ khác nhau. Báo cáo vẫn ghi lượt khách để biết mức sử dụng và chọn kích cỡ xe, còn ước tính đi ô tô tránh được ghi riêng kèm mức độ không chắc chắn."
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What did the newsletter assume about each boarding?",
+        "options": [
+          "It occurred on a return trip.",
+          "It represented a new visitor.",
+          "It paid for a whole ticket.",
+          "It replaced a car journey."
+        ],
+        "answer": 3,
+        "explainVi": "Bản tin đồng nhất nghìn lượt lên xe với nghìn chuyến ô tô được tránh.",
+        "qNum": 31
+      },
+      {
+        "stem": "Which passenger previously made the trip on foot?",
+        "options": [
+          "The woman taking shopping home",
+          "The man's father",
+          "The neighbour driving to market",
+          "The newsletter editor"
+        ],
+        "answer": 0,
+        "explainVi": "Người phụ nữ trước đây đi bộ, nay đi xe khi mang đồ về.",
+        "qNum": 32
+      },
+      {
+        "stem": "Why ask whether a vehicle would stay at home?",
+        "options": [
+          "To measure parking fees",
+          "To select interview times",
+          "A shared car might still make the trip.",
+          "Every passenger owned a car."
+        ],
+        "answer": 2,
+        "explainVi": "Xe hàng xóm vẫn đi chợ dù người đi nhờ đổi phương tiện.",
+        "qNum": 33
+      },
+      {
+        "stem": "How did the planners reduce the burden of the survey?",
+        "options": [
+          "They interviewed different small groups over time.",
+          "They stopped asking about cars.",
+          "They questioned only drivers' relatives.",
+          "They asked everyone only on return trips."
+        ],
+        "answer": 0,
+        "explainVi": "Mỗi tuần hỏi một nhóm nhỏ thay vì mọi khách trên mọi lượt.",
+        "qNum": 34
+      },
+      {
+        "stem": "What use remains for the boarding total?",
+        "options": [
+          "Proving precise emissions savings",
+          "Calculating the price of cars",
+          "Predicting every passenger's route",
+          "Choosing an appropriate shuttle capacity"
+        ],
+        "answer": 3,
+        "explainVi": "Lượt lên cho biết mức sử dụng và hỗ trợ chọn kích cỡ xe.",
+        "qNum": 35
+      }
+    ]
+  }
+];
+  for (const {part, ...recording} of recordings) exam.listening[part].recordings.push(recording);
+  exam.listening.forEach((p,i)=>{ p.partLabel = ["Part 1 • Thông báo ngắn","Part 2 • Hội thoại","Part 3 • Bài nói"][i]; });
+  exam.reading = [exam.reading, ...[
+  {
+    "title": "The ferry that waited for a bicycle",
+    "topicVi": "Kết nối phà và xe đạp",
+    "wordCount": 517,
+    "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r0p1\">In the harbour town of Linwell, a narrow ferry crossed the river every twenty minutes. The journey took only four minutes, but the road bridge was six kilometres upstream. For someone cycling to work on the opposite bank, the ferry could turn a long, noisy ride into a short and pleasant one. Yet few passengers brought bicycles. When the operator offered a week of free bicycle tickets, the number rose on Saturday and immediately fell again on Monday. A poster celebrating the Saturday figures was ready for printing when the ticket clerk asked whether anybody had spoken to a person who actually worked across the river.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r0p2\">The clerk introduced the manager to Bea, who cleaned offices in a building close to the opposite landing. Bea had tried the ferry once. Her shift began at seven, and the first boat was due to reach the far bank at ten minutes to seven. That looked generous on a timetable. In practice cyclists had to wait for foot passengers to leave before they could turn their bikes around on the narrow deck. By the time Bea unlocked the office door she was late. Paying less for the crossing would not solve that problem. She needed to know when she could be on the road again.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r0p3\">The crew suggested boarding bicycles last so that they would be nearest the exit. A trial showed that this worked when there were one or two bikes. With six bikes, however, handlebars caught on each other, and a parent carrying a folded pushchair found the doorway blocked. Rather than making all passengers learn a complicated order, a deckhand drew two outlines on the floor to show how the first pair of bicycles should face. The next pair faced the opposite way. Cyclists could see the pattern before they stepped aboard, and the crew could still leave a clear route to the door.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r0p4\">The operator also tried moving the first departure five minutes earlier. This helped Bea, but a passenger arriving on the first inland bus missed the connection by a minute. On paper the bus and ferry now offered faster journeys separately. Together they had made one person's journey twenty minutes longer. The two operators eventually agreed to keep the original departure on days when the early bus ran. On those days the crew opened the boarding gate sooner and used the marked spaces to speed up unloading. Bea tried the service for another week before deciding whether to buy a monthly ticket.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r0p5\">When the figures were published, Saturday remained the busiest day for bicycles. That was hardly surprising: families going to the beach were more numerous than office cleaners travelling before seven. A smaller number mattered more to the manager. Of the nine cyclists who tried the early ferry in the final week, seven returned at least three times. Their repeat journeys did not prove the new arrangements would suit every commuter. They did suggest that a link in a daily journey must be judged by how it fits the parts on either side of it, not simply by the minutes spent on board.</mark></p>",
+    "questions": [
+      {
+        "stem": "Why was the ferry attractive in principle to a cyclist?",
+        "options": [
+          "The bridge required a considerable detour.",
+          "It operated throughout the night.",
+          "Bicycles were always carried free.",
+          "The town had no road crossing."
+        ],
+        "answer": 0,
+        "explainVi": "Cầu đường bộ cách sáu kilômét về thượng nguồn.",
+        "id": "b2-03-q11",
+        "qNum": 11,
+        "type": "Detail",
+        "evidenceId": "b2-03-r0p1"
+      },
+      {
+        "stem": "Why did the clerk question the Saturday poster?",
+        "options": [
+          "The ferry did not run on Saturdays.",
+          "It showed the wrong price.",
+          "Weekend demand might not reflect commuting needs.",
+          "Office staff had asked for a larger poster."
+        ],
+        "answer": 2,
+        "explainVi": "Số xe tăng cuối tuần nhưng giảm ngay thứ Hai nên chưa giải thích nhu cầu đi làm.",
+        "id": "b2-03-q12",
+        "qNum": 12,
+        "type": "Inference",
+        "evidenceId": "b2-03-r0p1"
+      },
+      {
+        "stem": "Why did the scheduled arrival time mislead Bea?",
+        "options": [
+          "The office had changed its shift.",
+          "The timetable referred to buses.",
+          "Cyclists needed extra time to get off.",
+          "She had to buy a ticket on arrival."
+        ],
+        "answer": 2,
+        "explainVi": "Cô phải đợi người đi bộ xuống rồi mới xoay xe trên boong hẹp.",
+        "id": "b2-03-q13",
+        "qNum": 13,
+        "type": "Detail",
+        "evidenceId": "b2-03-r0p2"
+      },
+      {
+        "stem": "What mattered more to Bea than a cheaper fare?",
+        "options": [
+          "A seat near a window",
+          "A later start at the harbour",
+          "A sheltered deck",
+          "Predictable arrival at work"
+        ],
+        "answer": 3,
+        "explainVi": "Giảm giá không khắc phục chuyện vào ca trễ.",
+        "id": "b2-03-q14",
+        "qNum": 14,
+        "type": "Inference",
+        "evidenceId": "b2-03-r0p2"
+      },
+      {
+        "stem": "Why did boarding bicycles last have limited success?",
+        "options": [
+          "Several handlebars could become tangled.",
+          "The first two cyclists missed the boat.",
+          "Pushchairs had to be unfolded.",
+          "The deck was slippery in rain."
+        ],
+        "answer": 0,
+        "explainVi": "Sáu xe làm tay lái mắc nhau và chắn lối ra.",
+        "id": "b2-03-q15",
+        "qNum": 15,
+        "type": "Cause",
+        "evidenceId": "b2-03-r0p3"
+      },
+      {
+        "stem": "What did the outlines help cyclists do?",
+        "options": [
+          "Buy the right ticket",
+          "Choose a later crossing",
+          "Position bikes in alternating directions",
+          "Identify seats reserved for families"
+        ],
+        "answer": 2,
+        "explainVi": "Cặp xe kế tiếp quay ngược chiều cặp trước để không vướng nhau.",
+        "id": "b2-03-q16",
+        "qNum": 16,
+        "type": "Purpose",
+        "evidenceId": "b2-03-r0p3"
+      },
+      {
+        "stem": "Why did one passenger lose twenty minutes?",
+        "options": [
+          "The bus took a longer road.",
+          "The operator cancelled all early buses.",
+          "Boarding was delayed by twenty minutes.",
+          "A slightly earlier ferry broke a connection."
+        ],
+        "answer": 3,
+        "explainVi": "Người đi chuyến buýt đầu lỡ phà một phút và phải đợi chuyến sau.",
+        "id": "b2-03-q17",
+        "qNum": 17,
+        "type": "Inference",
+        "evidenceId": "b2-03-r0p4"
+      },
+      {
+        "stem": "What happened on days with an early connecting bus?",
+        "options": [
+          "Cyclists travelled without tickets.",
+          "The bus left five minutes sooner.",
+          "The ferry skipped an intermediate stop.",
+          "The original sailing time was retained."
+        ],
+        "answer": 3,
+        "explainVi": "Hai đơn vị giữ giờ phà cũ, mở cổng lên sớm hơn.",
+        "id": "b2-03-q18",
+        "qNum": 18,
+        "type": "Detail",
+        "evidenceId": "b2-03-r0p4"
+      },
+      {
+        "stem": "What did the seven returning cyclists indicate?",
+        "options": [
+          "Some early riders found the service usable repeatedly.",
+          "Seven people had bought monthly tickets.",
+          "Most weekend visitors cleaned offices.",
+          "Every early passenger arrived on time."
+        ],
+        "answer": 0,
+        "explainVi": "Bảy trong chín người quay lại ít nhất ba lần; đây là dấu hiệu sử dụng thường xuyên.",
+        "id": "b2-03-q19",
+        "qNum": 19,
+        "type": "Evidence",
+        "evidenceId": "b2-03-r0p5"
+      },
+      {
+        "stem": "How should this transport link be assessed?",
+        "options": [
+          "By the speed of the boat alone",
+          "By the largest daily passenger count",
+          "By its fit with the whole journey",
+          "By the distance to the beach"
+        ],
+        "answer": 2,
+        "explainVi": "Kết bài nhấn mạnh cả chặng trước và sau khi lên phà.",
+        "id": "b2-03-q20",
+        "qNum": 20,
+        "type": "Main idea",
+        "evidenceId": "b2-03-r0p5"
+      }
+    ]
+  },
+  {
+    "title": "Whose sunshine is it?",
+    "topicVi": "Điện mặt trời trong nhà thuê",
+    "wordCount": 533,
+    "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r1p1\">The residents of Orchard Court could see the flat roof of their building from the hill behind it. On a clear afternoon it was the brightest part of the street. When their landlord announced plans to cover it with solar panels, the drawing in the entrance hall showed yellow arrows leading down towards the flats. Several residents naturally assumed that their own electricity bills would fall. At the first meeting, however, the engineer explained that the wires in the drawing ended at a different meter. The panels would supply the lights in the stairs, the shared laundry and the lift. The arrows were accurate enough as a picture of the building, but less useful as a picture of the bills.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r1p2\">For the landlord, the arrangement had a practical advantage. Installing a separate connection to every flat would mean extra work inside people's homes. Supplying shared equipment could be done largely from outside. For residents, the benefit was less direct. They paid for shared electricity through a yearly service charge which also covered cleaning and repairs. Even if the electricity part fell, the whole charge might rise in a year when the lift needed expensive work. A tenant called Sara asked the landlord to list the cost of shared electricity separately so that people could see what the panels were doing.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r1p3\">During the first sunny month, the new display in the entrance hall showed a disappointing result. At midday the panels were producing plenty of power, but the building was using very little of it. The lift was quiet, the stair lights were off and most laundry cycles took place after dinner. Someone proposed asking residents to stay at home and wash clothes at noon. Sara pointed out that many people worked away from the building, including the people most concerned about their bills. A scheme that depended on them changing their working hours was unlikely to be popular.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r1p4\">The caretaker offered another idea. He normally washed the heavy cloths used for cleaning the building at the end of his shift. Moving that job to lunchtime was easy because he was already there. Residents who wanted to use a machine during the day could still book one; only one of the three machines was needed for the cloths. A notice beside the display explained the change and invited suggestions. One resident asked whether the new arrangement meant running a machine half empty whenever the sun came out. The caretaker replied that he would wait until there was a full load: using available sunlight was not a reason to wash clean cloths.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r1p5\">At the end of the year the landlord sent two figures to each household. One showed the amount spent on shared electricity. The other was an estimate of what that electricity would have cost at the same prices without the panels. Sara preferred this comparison to the old habit of comparing one year's bill with the previous year's, because prices could change between years. She still wanted the next drawing in the entrance hall to show the meter. The project had made better use of the roof, but the residents' most difficult task had been learning which questions to ask about the arrows.</mark></p>",
+    "questions": [
+      {
+        "stem": "What impression did the yellow arrows initially create?",
+        "options": [
+          "Individual flats would receive solar power.",
+          "Only the lift would use electricity.",
+          "The roof would be painted yellow.",
+          "The landlord would remove the meters."
+        ],
+        "answer": 0,
+        "explainVi": "Mũi tên hướng về căn hộ khiến cư dân tưởng hóa đơn riêng sẽ giảm.",
+        "id": "b2-03-q21",
+        "qNum": 21,
+        "type": "Inference",
+        "evidenceId": "b2-03-r1p1"
+      },
+      {
+        "stem": "Which facility was connected to the solar meter?",
+        "options": [
+          "Every resident's cooker",
+          "The shops across the street",
+          "The communal laundry",
+          "Only flats on the top floor"
+        ],
+        "answer": 2,
+        "explainVi": "Đồng hồ chung cấp điện cho cầu thang, thang máy và phòng giặt.",
+        "id": "b2-03-q22",
+        "qNum": 22,
+        "type": "Detail",
+        "evidenceId": "b2-03-r1p1"
+      },
+      {
+        "stem": "Why did the landlord prefer the shared connection?",
+        "options": [
+          "Less work would be needed inside flats.",
+          "It eliminated all repair costs.",
+          "Tenants would pay no service charge.",
+          "The stairs needed lighting all day."
+        ],
+        "answer": 0,
+        "explainVi": "Kết nối chung có thể thi công chủ yếu từ bên ngoài.",
+        "id": "b2-03-q23",
+        "qNum": 23,
+        "type": "Detail",
+        "evidenceId": "b2-03-r1p2"
+      },
+      {
+        "stem": "How might the total charge rise despite solar savings?",
+        "options": [
+          "The drawing could change.",
+          "Fewer residents could attend meetings.",
+          "Each flat could need a second meter.",
+          "An unrelated repair might be costly."
+        ],
+        "answer": 3,
+        "explainVi": "Phí chung còn có sửa chữa, ví dụ đại tu thang máy.",
+        "id": "b2-03-q24",
+        "qNum": 24,
+        "type": "Inference",
+        "evidenceId": "b2-03-r1p2"
+      },
+      {
+        "stem": "Why was little solar output being used at midday?",
+        "options": [
+          "Panels were shaded at noon.",
+          "The lift ran only on batteries.",
+          "Demand for shared equipment was low then.",
+          "Residents were washing too many clothes."
+        ],
+        "answer": 2,
+        "explainVi": "Thang máy ít chạy, đèn tắt, người dân giặt sau bữa tối.",
+        "id": "b2-03-q25",
+        "qNum": 25,
+        "type": "Cause",
+        "evidenceId": "b2-03-r1p3"
+      },
+      {
+        "stem": "What was Sara's objection to asking tenants to wash at noon?",
+        "options": [
+          "It used more detergent.",
+          "It would damage the machines.",
+          "It ignored residents' working schedules.",
+          "It required booking all three machines."
+        ],
+        "answer": 2,
+        "explainVi": "Nhiều người đi làm bên ngoài không thể đổi giờ làm.",
+        "id": "b2-03-q26",
+        "qNum": 26,
+        "type": "Attitude",
+        "evidenceId": "b2-03-r1p3"
+      },
+      {
+        "stem": "Why was moving the caretaker's washing more feasible?",
+        "options": [
+          "He was already on site at lunchtime.",
+          "He owned all three machines.",
+          "He lived on the roof.",
+          "He had fewer cloths in the evening."
+        ],
+        "answer": 0,
+        "explainVi": "Người quản lý tòa nhà đã có mặt tại chỗ lúc trưa.",
+        "id": "b2-03-q27",
+        "qNum": 27,
+        "type": "Detail",
+        "evidenceId": "b2-03-r1p4"
+      },
+      {
+        "stem": "What limit did the caretaker place on the new routine?",
+        "options": [
+          "It applied only on Sundays.",
+          "Residents could not reserve a machine.",
+          "The lift must be idle first.",
+          "A full load must be ready."
+        ],
+        "answer": 3,
+        "explainVi": "Ông sẽ đợi đủ mẻ giặt, không giặt đồ sạch chỉ vì có nắng.",
+        "id": "b2-03-q28",
+        "qNum": 28,
+        "type": "Inference",
+        "evidenceId": "b2-03-r1p4"
+      },
+      {
+        "stem": "Why did Sara prefer the final estimate?",
+        "options": [
+          "It excluded every maintenance expense.",
+          "Both sides used the same electricity prices.",
+          "It predicted next year's weather.",
+          "It measured each flat's energy use."
+        ],
+        "answer": 1,
+        "explainVi": "So với cùng mức giá tránh nhiễu do giá giữa hai năm thay đổi.",
+        "id": "b2-03-q29",
+        "qNum": 29,
+        "type": "Comparison",
+        "evidenceId": "b2-03-r1p5"
+      },
+      {
+        "stem": "Why did Sara still want the meter in the next drawing?",
+        "options": [
+          "To show how to reset it",
+          "To identify which tenant used the most",
+          "To clarify where the financial benefit arose",
+          "To advertise a different installer"
+        ],
+        "answer": 2,
+        "explainVi": "Vẽ đồng hồ giúp hiểu rõ điện cấp vào phần chung và khoản chi nào có thể giảm.",
+        "id": "b2-03-q30",
+        "qNum": 30,
+        "type": "Purpose",
+        "evidenceId": "b2-03-r1p5"
+      }
+    ]
+  },
+  {
+    "title": "Keeping yesterday's timetable",
+    "topicVi": "Lịch trình giao thông và thông tin công cộng",
+    "wordCount": 537,
+    "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r2p1\">On the last Friday of every month, a small printing firm used to deliver fresh bus timetables to the villages around Greyford. By Monday the sheets were pinned inside the shelters and stacked beside the till in the village shops. When the bus company launched a phone application, printing suddenly looked like an expensive habit. A manager proposed stopping the deliveries and putting a square code in each shelter instead. A passenger pointing a phone at the code would see the latest timetable, including changes made after the Friday print run. As a final test, the company tried the idea on one rural route for a month.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r2p2\">Within a week the company received three complaints from the same village. One was from a woman with an old phone, as the manager had expected. The other two were harder to predict. A shopkeeper used a new phone for his business, but his customers often asked him when the last bus left. Opening the application for each person took him away from the till. A teenager had a suitable phone and knew how to use it, but the shelter stood below a hill where the signal was poor. He could read messages on the road above and lose the connection before reaching the stop.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r2p3\">The company responded by allowing people to save a timetable on their phones. This helped the teenager on ordinary days. It did little for a visitor arriving in the village for the first time, who could hardly be expected to know in advance that a file should be saved. It also introduced an old problem in a new form. A saved timetable might continue to look perfectly clear after the service had changed. A passenger who had carefully prepared for the trip could be less aware of a change than somebody who arrived without any information and asked at the shop.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r2p4\">At a meeting in the village hall, the shopkeeper brought out a small sheet he had made himself. It listed just the first and last buses and the telephone number of the depot. He did not claim that this was enough for every passenger. It answered the questions people most often asked him, and it could be read while he served someone else. The company decided to print a sheet of its own, adding the dates for which the times applied. In the shelter the code stayed in place beside the printed times. A visitor could start with the paper and check for changes when a connection became available.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"b2-03-r2p5\">A month later the manager counted fewer openings of the application at that stop. In his original proposal this would have looked like a disappointing result. Now he had another piece of information: fewer people were missing the last bus and returning to the shop to ask for help. He could not be sure how many had read the sheet or spoken to the driver. Nor could he assume that a village with a strong signal would need exactly the same arrangement. He could say that the aim had been to help people catch a bus. The number of times they opened a particular screen was only one possible sign of progress towards that aim.</mark></p>",
+    "questions": [
+      {
+        "stem": "What practical advantage did the code promise?",
+        "options": [
+          "Free bus tickets",
+          "Faster journeys between villages",
+          "Access to changes made after printing",
+          "Better shelter from rain"
+        ],
+        "answer": 2,
+        "explainVi": "Mã dẫn tới lịch mới nhất kể cả điều chỉnh sau đợt in thứ Sáu.",
+        "id": "b2-03-q31",
+        "qNum": 31,
+        "type": "Detail",
+        "evidenceId": "b2-03-r2p1"
+      },
+      {
+        "stem": "What did “the deliveries” carry?",
+        "options": [
+          "New printed bus times",
+          "Parcels for passengers",
+          "Replacement telephones",
+          "Shelter building materials"
+        ],
+        "answer": 0,
+        "explainVi": "Công ty in định kỳ giao lịch giấy cho các làng.",
+        "id": "b2-03-q32",
+        "qNum": 32,
+        "type": "Reference",
+        "evidenceId": "b2-03-r2p1"
+      },
+      {
+        "stem": "What distinguished the shopkeeper's difficulty from the old-phone complaint?",
+        "options": [
+          "He could not afford a device.",
+          "His device worked but checking interrupted his work.",
+          "He never received a signal anywhere.",
+          "He needed different bus routes."
+        ],
+        "answer": 1,
+        "explainVi": "Ông dùng điện thoại mới nhưng liên tục mở ứng dụng làm gián đoạn việc bán hàng.",
+        "id": "b2-03-q33",
+        "qNum": 33,
+        "type": "Contrast",
+        "evidenceId": "b2-03-r2p2"
+      },
+      {
+        "stem": "Where did the teenager have a better connection?",
+        "options": [
+          "Inside the shelter",
+          "Beside the till",
+          "At the bus depot",
+          "On the road above the stop"
+        ],
+        "answer": 3,
+        "explainVi": "Trên đường cao hơn cậu còn đọc được tin, xuống trạm thì mất sóng.",
+        "id": "b2-03-q34",
+        "qNum": 34,
+        "type": "Detail",
+        "evidenceId": "b2-03-r2p2"
+      },
+      {
+        "stem": "Who would benefit least from advice to save the file ahead of time?",
+        "options": [
+          "Someone visiting the village without prior local knowledge",
+          "A teenager returning to the same stop",
+          "A regular passenger with evening internet",
+          "A worker planning repeated trips"
+        ],
+        "answer": 0,
+        "explainVi": "Khách mới khó biết trước phải lưu tệp vì ở trạm yếu sóng.",
+        "id": "b2-03-q35",
+        "qNum": 35,
+        "type": "Inference",
+        "evidenceId": "b2-03-r2p3"
+      },
+      {
+        "stem": "How could advance preparation hide a service change?",
+        "options": [
+          "It would prevent the bus from stopping.",
+          "The depot might withhold its number.",
+          "An outdated saved file might still look reliable.",
+          "The application would erase all dates."
+        ],
+        "answer": 2,
+        "explainVi": "Lịch đã lưu vẫn rõ ràng dù giờ xe thực tế đã thay đổi.",
+        "id": "b2-03-q36",
+        "qNum": 36,
+        "type": "Cause",
+        "evidenceId": "b2-03-r2p3"
+      },
+      {
+        "stem": "Why did the shopkeeper choose a short list?",
+        "options": [
+          "To publish every stop",
+          "To cover frequent questions without leaving the till",
+          "To make the code unnecessary everywhere",
+          "To advertise his printing business"
+        ],
+        "answer": 1,
+        "explainVi": "Tờ ngắn trả lời điều khách hay hỏi và tự đọc được khi ông bán hàng.",
+        "id": "b2-03-q37",
+        "qNum": 37,
+        "type": "Purpose",
+        "evidenceId": "b2-03-r2p4"
+      },
+      {
+        "stem": "What did the company add to its own printed sheet?",
+        "options": [
+          "The teenager's address",
+          "The number of complaints",
+          "A map of the road above",
+          "The period when the times were valid"
+        ],
+        "answer": 3,
+        "explainVi": "Công ty thêm ngày áp dụng của giờ xe.",
+        "id": "b2-03-q38",
+        "qNum": 38,
+        "type": "Detail",
+        "evidenceId": "b2-03-r2p4"
+      },
+      {
+        "stem": "Which observation suggested improvement despite fewer app openings?",
+        "options": [
+          "Fewer stranded passengers came back to the shop.",
+          "The depot received more calls.",
+          "All villagers bought new phones.",
+          "The company printed a longer sheet."
+        ],
+        "answer": 0,
+        "explainVi": "Ít người lỡ chuyến cuối rồi quay lại cửa hàng hỏi giúp đỡ.",
+        "id": "b2-03-q39",
+        "qNum": 39,
+        "type": "Evidence",
+        "evidenceId": "b2-03-r2p5"
+      },
+      {
+        "stem": "What did the manager ultimately use to judge the arrangement?",
+        "options": [
+          "Whether every stop used one format",
+          "Whether passengers liked the screen colours",
+          "Whether people could actually catch the bus",
+          "Whether printed sheets cost less than phones"
+        ],
+        "answer": 2,
+        "explainVi": "Mục đích là đón được xe, số lần mở ứng dụng chỉ là chỉ dấu gián tiếp.",
+        "id": "b2-03-q40",
+        "qNum": 40,
+        "type": "Main idea",
+        "evidenceId": "b2-03-r2p5"
+      }
+    ]
+  }
+]];
+}
