@@ -441,6 +441,14 @@
     };
   }
 
+  function getExamReadingPassages(exam) {
+    return Array.isArray(exam.reading) ? exam.reading : [exam.reading];
+  }
+
+  function getExamReadingQuestions(exam) {
+    return getExamReadingPassages(exam).flatMap(p => p.questions);
+  }
+
   function getExamScoreBundle(exam) {
     const lQs = exam.listening.flatMap(p => p.recordings.flatMap(r => r.questions));
     let lAns = 0;
@@ -454,7 +462,7 @@
     });
     const lScore = roundVstepHalf((lCor / lQs.length) * 10);
 
-    const rQs = exam.reading.questions;
+    const rQs = getExamReadingQuestions(exam);
     let rAns = 0;
     let rCor = 0;
     rQs.forEach(q => {
@@ -952,20 +960,9 @@
   }
 
   function renderExamReading(exam, st) {
-    const passage = exam.reading;
     const isChecked = !!state.exRChk[exam.id];
     return `
-      <div class="reading-workspace">
-        <article class="surface surface-pad passage-sticky">
-          <div class="row-between" style="margin-bottom:12px">
-            <span class="badge ${exam.level === 'C1' ? 'badge-c1' : 'badge-b2'}">${escapeHtml(exam.code)} • Reading (${exam.level})</span>
-            <span class="xs muted mono">~${passage.wordCount} words • ${escapeHtml(passage.topicVi)}</span>
-          </div>
-          <h2 class="serif" style="font-size:1.4rem;margin-bottom:16px;line-height:1.28">${escapeHtml(passage.title)}</h2>
-          <div class="passage-prose">${passage.passageHtml}</div>
-        </article>
-
-        <div class="stack-4">
+      <div class="stack-4">
           <div class="surface-subtle row-between">
             <div>
               <strong>${st.rTot} câu hỏi luyện Đọc hiểu ${exam.level}</strong>
@@ -979,6 +976,19 @@
             </div>
           </div>
 
+
+        ${getExamReadingPassages(exam).map(passage => `
+      <div class="reading-workspace">
+        <article class="surface surface-pad passage-sticky">
+          <div class="row-between" style="margin-bottom:12px">
+            <span class="badge ${exam.level === 'C1' ? 'badge-c1' : 'badge-b2'}">${escapeHtml(exam.code)} • Reading (${exam.level})</span>
+            <span class="xs muted mono">~${passage.wordCount} words • ${escapeHtml(passage.topicVi)}</span>
+          </div>
+          <h2 class="serif" style="font-size:1.4rem;margin-bottom:16px;line-height:1.28">${escapeHtml(passage.title)}</h2>
+          <div class="passage-prose">${passage.passageHtml}</div>
+        </article>
+
+        <div class="stack-4">
           ${passage.questions.map(q => {
             const picked = state.exRAns[q.id];
             return `
@@ -1017,6 +1027,8 @@
             `;
           }).join('')}
         </div>
+      </div>
+        `).join('')}
       </div>
     `;
   }
@@ -3192,7 +3204,7 @@
         const exam = getExamById(state.exActiveId);
         if (exam) {
           delete state.exRChk[exam.id];
-          exam.reading.questions.forEach(q => delete state.exRAns[q.id]);
+          getExamReadingQuestions(exam).forEach(q => delete state.exRAns[q.id]);
           state.exActiveEv = null;
           persist();
           render();
