@@ -710,26 +710,26 @@
       <section class="stack-5">
         <header class="page-header">
           <span class="kicker">Bộ Đề Luyện Tập Bám Sát Đề Cương Thi 729/QĐ-BGDĐT</span>
-          <h1 class="page-title">Bộ 10 Đề Thực Chiến B2 &amp; C1 Đủ 4 Kỹ Năng</h1>
-          <p class="page-lead">Mỗi bậc gồm <strong>05 đề luyện tập hoàn chỉnh</strong> (Nghe 3 phần · Đọc học thuật tô sáng dẫn chứng · Viết Task 1 &amp; Task 2 · Nói 3 phần Mind-map), chấm điểm tự động và tổng hợp kết quả theo đúng quy tắc làm tròn 0.5 của Bộ GD&amp;ĐT.</p>
+          <h1 class="page-title">Bộ 10 Mini Mock B2 &amp; C1 · 4 kỹ năng</h1>
+          <p class="page-lead">Mỗi bậc gồm <strong>05 đề luyện tập rút gọn (Mini Mock)</strong> (Nghe 3 phần · Đọc học thuật tô sáng dẫn chứng · Viết Task 1 &amp; Task 2 · Nói 3 phần Mind-map), với 12 câu Nghe và 10 câu Đọc mỗi đề. Điểm chỉ phục vụ luyện tập, không dự báo chính thức kết quả VSTEP.</p>
         </header>
 
         <div class="level-banner-tabs">
           <button type="button" class="level-tab-card ${!isC1 ? 'active-b2' : ''}" data-exlevel="B2" id="btn-exlevel-b2">
             <div class="row-between">
               <span class="badge badge-b2">Bậc 4 • B2 (6.0 – 8.0)</span>
-              <span class="mono small" style="font-weight:700">${b2Count} Đề hoàn chỉnh</span>
+              <span class="mono small" style="font-weight:700">${b2Count} Mini Mock</span>
             </div>
-            <h2 class="serif" style="font-size:1.25rem;margin-top:4px">Bộ 5 Đề Luyện Tập Chuẩn B2</h2>
+            <h2 class="serif" style="font-size:1.25rem;margin-top:4px">Bộ 5 Đề Luyện Tập B2</h2>
             <p class="xs muted">B2-01 đến B2-05 • Chủ đề Giáo dục, Sức khỏe, Năng lượng sạch, Nghề nghiệp &amp; Thương mại số.</p>
           </button>
 
           <button type="button" class="level-tab-card ${isC1 ? 'active-c1' : ''}" data-exlevel="C1" id="btn-exlevel-c1">
             <div class="row-between">
               <span class="badge badge-c1">Bậc 5 • C1 (8.5 – 10.0)</span>
-              <span class="mono small" style="font-weight:700">${c1Count} Đề hoàn chỉnh</span>
+              <span class="mono small" style="font-weight:700">${c1Count} Mini Mock</span>
             </div>
-            <h2 class="serif" style="font-size:1.25rem;margin-top:4px">Bộ 5 Đề Luyện Tập Chuẩn C1</h2>
+            <h2 class="serif" style="font-size:1.25rem;margin-top:4px">Bộ 5 Đề Luyện Tập C1</h2>
             <p class="xs muted">C1-01 đến C1-05 • Chủ đề AI &amp; Đạo đức, Kinh tế tuần hoàn, Già hóa dân số, Tuần làm 4 ngày &amp; Di sản đô thị.</p>
           </button>
         </div>
@@ -774,10 +774,10 @@
                   <div class="xs muted">
                     ${st.started
                       ? `Điểm ước lượng: <strong class="mono" style="color:var(--ink-1)">${formatScore(st.overall)}/10</strong> ${passed ? '<span class="badge badge-ok">Đạt ' + ex.level + '</span>' : ''}`
-                      : 'Chưa bắt đầu • Đủ 4 kỹ năng chuẩn 729'}
+                      : 'Chưa bắt đầu • Luyện 4 kỹ năng'}
                   </div>
                   <button type="button" class="btn ${ex.level === 'C1' ? 'btn-brass' : 'btn-primary'} btn-sm" data-open-exam="${ex.id}">
-                    Mở đề thi →
+                    Mở đề luyện tập →
                   </button>
                 </div>
               </article>
@@ -870,7 +870,7 @@
           </div>
           <div class="row-wrap">
             <button type="button" class="btn btn-primary btn-sm" id="ex-check-listen-btn">
-              ${ICONS.check} ${isChecked ? 'Đã chấm ' + st.lCor + '/' + st.lTot + ' câu (' + formatScore(st.lScore) + '/10)' : 'Chấm toàn bộ 12 câu Nghe'}
+              ${ICONS.check} ${isChecked ? 'Đã chấm ' + st.lCor + '/' + st.lTot + ' câu (' + formatScore(st.lScore) + '/10)' : 'Chấm toàn bộ ' + st.lTot + ' câu Nghe'}
             </button>
             ${isChecked ? `<button type="button" class="btn btn-ghost btn-sm" id="ex-reset-listen-btn">Làm lại phần Nghe</button>` : ''}
           </div>
@@ -968,12 +968,12 @@
         <div class="stack-4">
           <div class="surface-subtle row-between">
             <div>
-              <strong>10 câu hỏi Đọc hiểu chuẩn ${exam.level}</strong>
-              <div class="xs muted">${isChecked ? `Kết quả: Đúng ${st.rCor}/10 câu · Quy đổi ${formatScore(st.rScore)}/10` : 'Chọn A, B, C hoặc D rồi bấm Chấm bài để mở dẫn chứng.'}</div>
+              <strong>${st.rTot} câu hỏi luyện Đọc hiểu ${exam.level}</strong>
+              <div class="xs muted">${isChecked ? `Kết quả: Đúng ${st.rCor}/${st.rTot} câu · Quy đổi ${formatScore(st.rScore)}/10` : 'Chọn A, B, C hoặc D rồi bấm Chấm bài để mở dẫn chứng.'}</div>
             </div>
             <div class="row-wrap">
               <button type="button" class="btn btn-primary btn-sm" id="ex-check-read-btn">
-                ${ICONS.check} ${isChecked ? 'Đã chấm Đọc' : 'Chấm 10 câu Đọc'}
+                ${ICONS.check} ${isChecked ? 'Đã chấm Đọc' : 'Chấm ' + st.rTot + ' câu Đọc'}
               </button>
               ${isChecked ? `<button type="button" class="btn btn-ghost btn-sm" id="ex-reset-read-btn">Làm lại</button>` : ''}
             </div>
@@ -985,7 +985,7 @@
               <article class="q-card">
                 <div class="row-between">
                   <div class="row-wrap">
-                    <span class="mono xs muted">Q${q.qNum} / 10</span>
+                    <span class="mono xs muted">Q${q.qNum} / ${st.rTot}</span>
                     <span class="badge badge-neutral">${escapeHtml(q.type)}</span>
                   </div>
                   ${isChecked ? `
