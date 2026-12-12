@@ -1504,3 +1504,168 @@ In conclusion, when households sort waste properly and cities match it with sync
     }
   }
 ];
+
+
+// V2: original supplementary reading passage, draft for review.
+(function () {
+  const exam = window.VSTEP_EXAMS_B2.find(e => e.id === 'b2-01');
+  if (!exam) return;
+  exam.reading = [exam.reading, {
+  "title": "Learning through Repair",
+  "topicVi": "Giáo dục thực hành và cộng đồng sinh viên",
+  "wordCount": 449,
+  "passageHtml": "<p><span class=\"para-tag\">[1]</span> <mark class=\"ev-mark\" data-ev=\"b201repairp1\">At the beginning of the autumn term, a university in the fictional town of Mereton introduced a repair workshop in an unused room beside its library. Students had previously complained that replacing small household appliances was expensive, particularly for those living on a limited budget. The organisers did not intend to establish a commercial repair service. Instead, they wanted to give students enough practical knowledge to decide whether a damaged object could be restored safely, or whether professional assistance was necessary. Attendance was free, but participants had to reserve a place because the room could accommodate only twelve people at a time.</mark></p>\n<p><span class=\"para-tag\">[2]</span> <mark class=\"ev-mark\" data-ev=\"b201repairp2\">During the first month, volunteers concentrated on simple tasks such as sewing torn bags, tightening loose bicycle fittings and replacing worn buttons. Electrical equipment was accepted only for visual inspection, and any item suspected of having damaged wiring was referred to a qualified technician. This restriction initially disappointed some visitors, who had expected the workshop to fix everything. However, the organisers argued that demonstrating the limits of amateur repair was just as important as teaching practical skills. They also refused to guarantee that every object would leave the room in working order.</mark></p>\n<p><span class=\"para-tag\">[3]</span> <mark class=\"ev-mark\" data-ev=\"b201repairp3\">An unexpected benefit emerged when students from different academic departments began working together. Engineering students could explain how a mechanism operated, while design students sometimes suggested ways of adapting an existing object for a different purpose. Neither group possessed all the relevant knowledge. Rather than assigning each visitor a permanent mentor, the volunteers encouraged participants to exchange advice whenever they recognised a problem they had encountered before. This flexible arrangement helped newcomers feel that they could contribute even when they lacked formal qualifications.</mark></p>\n<p><span class=\"para-tag\">[4]</span> <mark class=\"ev-mark\" data-ev=\"b201repairp4\">The university initially evaluated the scheme by counting the number of repaired objects. After several weeks, the coordinator questioned whether this measure captured its educational value. A student who learned to identify a dangerous defect, for instance, might leave with an unusable appliance but make a better decision about purchasing or repairing equipment in the future. The evaluation therefore began to include short interviews about confidence and decision-making. The interviews also revealed that some participants had returned to help others, rather than to repair their own belongings.</mark></p>\n<p><span class=\"para-tag\">[5]</span> <mark class=\"ev-mark\" data-ev=\"b201repairp5\">Despite these encouraging observations, expansion remained uncertain. A larger room would allow more participants to attend, but it could also make individual supervision harder. The coordinator proposed training additional volunteers before increasing capacity, arguing that a workshop should not sacrifice its educational character in pursuit of impressive attendance figures. The proposal was accepted for the following term. For the time being, the project remained small, and its organisers viewed its modest scale as an opportunity to refine their approach rather than as evidence of failure.</mark></p>",
+  "questions": [
+    {
+      "id": "b201r11",
+      "qNum": 11,
+      "type": "Main idea",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        "A university's attempt to establish a profitable repair company",
+        "The educational development of a small university repair workshop",
+        "The reasons students should replace old appliances",
+        "A disagreement between university academic departments"
+      ],
+      "answer": 1,
+      "evidenceId": "b201repairp1",
+      "explainVi": "Toàn bài mô tả mục tiêu giáo dục, hoạt động, đánh giá và kế hoạch phát triển của xưởng sửa chữa."
+    },
+    {
+      "id": "b201r12",
+      "qNum": 12,
+      "type": "Detail",
+      "stem": "Why were participants required to reserve a place?",
+      "options": [
+        "The workshop charged different prices for different repairs",
+        "Only engineering students could attend",
+        "The room had limited capacity",
+        "The library needed to record students' examination results"
+      ],
+      "answer": 2,
+      "evidenceId": "b201repairp1",
+      "explainVi": "Phòng chỉ chứa được 12 người cùng lúc."
+    },
+    {
+      "id": "b201r13",
+      "qNum": 13,
+      "type": "Detail",
+      "stem": "What happened to items that might have damaged wiring?",
+      "options": [
+        "Students replaced the wiring themselves",
+        "They were automatically thrown away",
+        "Volunteers guaranteed a complete repair",
+        "They were referred to a qualified technician"
+      ],
+      "answer": 3,
+      "evidenceId": "b201repairp2",
+      "explainVi": "Thiết bị nghi hỏng dây điện được chuyển cho kỹ thuật viên đủ chuyên môn."
+    },
+    {
+      "id": "b201r14",
+      "qNum": 14,
+      "type": "Inference",
+      "stem": "What does the policy on electrical equipment suggest?",
+      "options": [
+        "Safety and awareness of limitations were priorities",
+        "The organisers believed electrical appliances were never repairable",
+        "The organisers were unwilling to teach practical skills",
+        "The workshop was designed mainly for professional electricians"
+      ],
+      "answer": 0,
+      "evidenceId": "b201repairp2",
+      "explainVi": "Việc giới hạn kiểm tra và chuyển chuyên gia cho thấy an toàn được ưu tiên."
+    },
+    {
+      "id": "b201r15",
+      "qNum": 15,
+      "type": "Vocabulary",
+      "stem": "The word 'possessed' in paragraph 3 is closest in meaning to:",
+      "options": [
+        "borrowed",
+        "had",
+        "rejected",
+        "required"
+      ],
+      "answer": 1,
+      "evidenceId": "b201repairp3",
+      "explainVi": "Possessed trong ngữ cảnh này nghĩa là có, sở hữu kiến thức."
+    },
+    {
+      "id": "b201r16",
+      "qNum": 16,
+      "type": "Detail",
+      "stem": "How did volunteers encourage students to support one another?",
+      "options": [
+        "By assigning every student a permanent mentor",
+        "By separating participants according to their academic departments",
+        "By asking students to share advice when they recognised familiar problems",
+        "By requiring everyone to obtain a formal qualification first"
+      ],
+      "answer": 2,
+      "evidenceId": "b201repairp3",
+      "explainVi": "Người tham gia được khuyến khích chia sẻ kinh nghiệm khi nhận ra vấn đề quen thuộc."
+    },
+    {
+      "id": "b201r17",
+      "qNum": 17,
+      "type": "Purpose",
+      "stem": "Why does the author mention a student leaving with an unusable appliance?",
+      "options": [
+        "To show that interviews are unreliable",
+        "To suggest the workshop should stop accepting appliances",
+        "To argue that students dislike practical education",
+        "To illustrate why successful repairs alone are an inadequate measure"
+      ],
+      "answer": 3,
+      "evidenceId": "b201repairp4",
+      "explainVi": "Ví dụ cho thấy giá trị học tập có thể xuất hiện ngay cả khi đồ vật chưa sửa được."
+    },
+    {
+      "id": "b201r18",
+      "qNum": 18,
+      "type": "Reference",
+      "stem": "In paragraph 4, 'its educational value' refers to the educational value of:",
+      "options": [
+        "the repair scheme",
+        "the appliance",
+        "the number of objects",
+        "the coordinator's interview"
+      ],
+      "answer": 0,
+      "evidenceId": "b201repairp4",
+      "explainVi": "Its quy chiếu đến the scheme ở câu đầu đoạn."
+    },
+    {
+      "id": "b201r19",
+      "qNum": 19,
+      "type": "Detail",
+      "stem": "What did the coordinator recommend before increasing capacity?",
+      "options": [
+        "Charging an entrance fee",
+        "Training more volunteers",
+        "Ending individual supervision",
+        "Moving the project outside the university"
+      ],
+      "answer": 1,
+      "evidenceId": "b201repairp5",
+      "explainVi": "Đề xuất đào tạo thêm tình nguyện viên trước khi mở rộng."
+    },
+    {
+      "id": "b201r20",
+      "qNum": 20,
+      "type": "Attitude",
+      "stem": "Which best describes the organisers' attitude towards the project's small size?",
+      "options": [
+        "Embarrassed and unwilling to continue",
+        "Indifferent to educational outcomes",
+        "Constructive and cautious about expansion",
+        "Convinced that further evaluation was unnecessary"
+      ],
+      "answer": 2,
+      "evidenceId": "b201repairp5",
+      "explainVi": "Họ xem quy mô nhỏ là cơ hội hoàn thiện phương pháp và thận trọng trước khi mở rộng."
+    }
+  ]
+}];
+})();
